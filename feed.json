@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T00:11:05.325072+00:00",
+  "generatedAt": "2026-11-29T14:58:35.791518+00:00",
   "windowsDays": {
     "football": 3,
     "news": 7,
@@ -9,24 +9,65 @@
   "tabs": {
     "football": [
       {
+        "id": "39293356cb3b",
+        "category": "football",
+        "lang": "en",
+        "title": "Brighton v Newcastle, Sunderland v Tottenham, and more: Premier League – live",
+        "summary": "️⚽️ Premier League updates from the 2.05pm GMT kick-offs ⚽️ Live match centre | Latest table | Follow us on BlueSky Dominic Booth is here and the football is not far away – kick-off is in 15 minutes’ time. Manchester United will be bottom of the Premier…",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.theguardian.com/football/live/2026/nov/29/brighton-v-newcastle-sunderland-v-tottenham-and-more-premier-league-live",
+        "publishedAt": "2026-11-29T14:50:14+00:00",
+        "subtopics": [
+          "Premier League",
+          "Results"
+        ],
+        "sources": [
+          {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/football/live/2026/nov/29/brighton-v-newcastle-sunderland-v-tottenham-and-more-premier-league-live",
+            "publishedAt": "2026-11-29T14:50:14+00:00",
+            "tier": 2
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": true,
+        "score": 7.986,
+        "firstSeen": "2026-11-29T14:58:35.791518+00:00"
+      },
+      {
         "id": "6c90241239ee",
         "category": "football",
         "lang": "en",
-        "title": "Jude Bellingham sent off for diving as Real Madrid slip to shock loss against Alavés",
+        "title": "Real Madrid suffer shock defeat as Bellingham is sent off",
         "summary": "Jude Bellingham was sent off as Real Madrid were ⁠stunned 2-1 by Alavés in La Liga, ⁠their 10-game ⁠winning ​run in all competitions ending with their first home ⁠defeat this season. Toni ⁠Martínez scored in the first half ​and Ángel Pérez struck in ‌the…",
         "needsSummary": true,
         "readMore": null,
-        "url": "https://www.theguardian.com/football/2026/nov/28/jude-bellingham-sent-off-for-diving-real-madrid-alaves-la-liga",
-        "publishedAt": "2026-11-28T22:35:08+00:00",
+        "url": "https://www.skysports.com/watch/video/13617849/real-madrid-1-2-alaves-la-liga-highlights",
+        "publishedAt": "2026-11-28T22:44:00+00:00",
         "subtopics": [
           "La Liga",
           "Results"
         ],
         "sources": [
           {
+            "name": "Sky Sports",
+            "url": "https://www.skysports.com/watch/video/13617849/real-madrid-1-2-alaves-la-liga-highlights",
+            "publishedAt": "2026-11-28T22:44:00+00:00",
+            "tier": 2
+          },
+          {
             "name": "The Guardian",
             "url": "https://www.theguardian.com/football/2026/nov/28/jude-bellingham-sent-off-for-diving-real-madrid-alaves-la-liga",
             "publishedAt": "2026-11-28T22:35:08+00:00",
+            "tier": 2
+          },
+          {
+            "name": "Sky Sports",
+            "url": "https://www.skysports.com/football/live-blog/11095/13575723/european-football-news-and-transfers-barcelona-real-madrid-psg-bayern-munich-latest-and-more",
+            "publishedAt": "2026-11-28T21:59:00+00:00",
             "tier": 2
           }
         ],
@@ -34,7 +75,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 7.838,
+        "score": 7.507,
         "firstSeen": "2026-11-28T23:18:21.935088+00:00"
       },
       {
@@ -63,37 +104,8 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 7.83,
+        "score": 6.693,
         "firstSeen": "2026-11-28T23:18:21.935088+00:00"
-      },
-      {
-        "id": "e1098a4af2c1",
-        "category": "football",
-        "lang": "en",
-        "title": "Bellingham sent off as Alaves beat Real Madrid, Kimmich dismissed in Bayern draw",
-        "summary": "",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.skysports.com/football/live-blog/11095/13575723/european-football-news-and-transfers-barcelona-real-madrid-psg-bayern-munich-latest-and-more",
-        "publishedAt": "2026-11-28T21:59:00+00:00",
-        "subtopics": [
-          "La Liga",
-          "Results"
-        ],
-        "sources": [
-          {
-            "name": "Sky Sports",
-            "url": "https://www.skysports.com/football/live-blog/11095/13575723/european-football-news-and-transfers-barcelona-real-madrid-psg-bayern-munich-latest-and-more",
-            "publishedAt": "2026-11-28T21:59:00+00:00",
-            "tier": 2
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 7.779,
-        "firstSeen": "2026-10-10T21:05:58.317689+00:00"
       },
       {
         "id": "4fa1fbfc3fd5",
@@ -121,7 +133,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 7.595,
+        "score": 6.553,
         "firstSeen": "2026-11-28T23:18:21.935088+00:00"
       },
       {
@@ -129,7 +141,7 @@
         "category": "football",
         "lang": "en",
         "title": "European football: Kimmich red card for hair pull in goalless draw caps Bayern’s bad week",
-        "summary": "Munich captain sent off in 0-0 at Hamburg Lazio beat Torino to maintain Serie A title charge Bayern Munich were held to a scoreless draw at Hamburg in the Bundesliga on Saturday, with their captain, Joshua Kimmich, sent off in the first half for a hair pull,…",
+        "summary": "Munich captain sent off in 0-0 draw at Hamburg Lazio beat Torino to maintain Serie A title charge Bayern Munich were held to a scoreless draw at Hamburg in the Bundesliga on Saturday, with their captain, Joshua Kimmich, sent off in the first half for a hair…",
         "needsSummary": true,
         "readMore": null,
         "url": "https://www.theguardian.com/football/2026/nov/28/european-football-hamburg-bayern-munich-lazio-inter-real-madrid-psg",
@@ -151,124 +163,8 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 7.594,
+        "score": 6.552,
         "firstSeen": "2026-11-28T23:18:21.935088+00:00"
-      },
-      {
-        "id": "a8610e31765b",
-        "category": "football",
-        "lang": "en",
-        "title": "Poch suffers nightmare Old Trafford debut as brilliant Brentford pile on misery",
-        "summary": "Manchester United sank to another frightening low in Mauricio Pochettino's first home game in charge, thrashed 4-0 by Champions League-chasing Brentford at Old Trafford.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.skysports.com/football/manchester-united-vs-brentford/report/559561",
-        "publishedAt": "2026-11-28T17:00:00+00:00",
-        "subtopics": [
-          "Champions League",
-          "Results"
-        ],
-        "sources": [
-          {
-            "name": "Sky Sports",
-            "url": "https://www.skysports.com/football/manchester-united-vs-brentford/report/559561",
-            "publishedAt": "2026-11-28T17:00:00+00:00",
-            "tier": 2
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 7.338,
-        "firstSeen": "2026-11-28T23:18:21.935088+00:00"
-      },
-      {
-        "id": "ef4b25d4322f",
-        "category": "football",
-        "lang": "en",
-        "title": "Basque to the future: Andoni Iraola fired up for first Merseyside derby",
-        "summary": "Liverpool head coach sees parallels with Athletic v Sociedad derby as he comes up against his old foe David Moyes “I haven’t lived this derby,” Andoni Iraola acknowledged, and yet he already feels it. A former Athletic Bilbao captain coming up against an…",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.theguardian.com/football/2026/nov/28/andoni-iraola-first-merseyside-derby-liverpool-everton-premier-league",
-        "publishedAt": "2026-11-28T08:00:34+00:00",
-        "subtopics": [
-          "La Liga",
-          "Results"
-        ],
-        "sources": [
-          {
-            "name": "The Guardian",
-            "url": "https://www.theguardian.com/football/2026/nov/28/andoni-iraola-first-merseyside-derby-liverpool-everton-premier-league",
-            "publishedAt": "2026-11-28T08:00:34+00:00",
-            "tier": 2
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 6.711,
-        "firstSeen": "2026-11-28T14:58:39.492873+00:00"
-      },
-      {
-        "id": "3ef4b65c1974",
-        "category": "football",
-        "lang": "en",
-        "title": "What Farke is doing right at Leeds United",
-        "summary": "Kasper Schmeichel and Danny Murphy talk about how Daniel Farke has got Leeds United playing so well as they get another good win in the Premier League.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.bbc.co.uk/sport/football/videos/cq7420v0ene3o?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-11-29T00:02:04+00:00",
-        "subtopics": [
-          "Premier League",
-          "Results"
-        ],
-        "sources": [
-          {
-            "name": "BBC Sport",
-            "url": "https://www.bbc.co.uk/sport/football/videos/cq7420v0ene3o?at_medium=RSS&at_campaign=rss",
-            "publishedAt": "2026-11-29T00:02:04+00:00",
-            "tier": 2
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": true,
-        "score": 6.484,
-        "firstSeen": "2026-11-29T00:11:05.325072+00:00"
-      },
-      {
-        "id": "da40a3f6c421",
-        "category": "football",
-        "lang": "en",
-        "title": "How 'clever' Damsgaard picked apart Man Utd",
-        "summary": "Danny Murphy and Kasper Schmeichel break down the starring role Mikkel Damsgaard played for Brentford in their 4-0 win at Manchester United in the Premier League.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.bbc.co.uk/sport/football/videos/crlyeqw8ve0lo?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-11-29T00:02:01+00:00",
-        "subtopics": [
-          "Premier League",
-          "Results"
-        ],
-        "sources": [
-          {
-            "name": "BBC Sport",
-            "url": "https://www.bbc.co.uk/sport/football/videos/crlyeqw8ve0lo?at_medium=RSS&at_campaign=rss",
-            "publishedAt": "2026-11-29T00:02:01+00:00",
-            "tier": 2
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": true,
-        "score": 6.484,
-        "firstSeen": "2026-11-29T00:11:05.325072+00:00"
       },
       {
         "id": "36576ec7f946",
@@ -296,8 +192,96 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.216,
+        "score": 5.728,
         "firstSeen": "2026-11-28T01:01:11.902869+00:00"
+      },
+      {
+        "id": "8705632841bb",
+        "category": "football",
+        "lang": "en",
+        "title": "Tarik Muharemovic: ‘Dad is at every Leeds game. I sometimes hear him shouting from the stands’",
+        "summary": "Bosnia centre-half on learning from Chiellini and Bonucci, his club’s European ambitions and the debt he owes his refugee parents Tarik Muharemovic is proving one of the best signings of this Premier League season and there will be special resonance when his…",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.theguardian.com/football/2026/nov/27/tarik-muharemovic-leeds-bosnia-dad-parents",
+        "publishedAt": "2026-11-27T09:57:44+00:00",
+        "subtopics": [
+          "Premier League",
+          "Transfers"
+        ],
+        "sources": [
+          {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/football/2026/nov/27/tarik-muharemovic-leeds-bosnia-dad-parents",
+            "publishedAt": "2026-11-27T09:57:44+00:00",
+            "tier": 2
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": false,
+        "score": 5.476,
+        "firstSeen": "2026-11-27T16:03:13.044839+00:00",
+        "transfer": "RUMOUR"
+      },
+      {
+        "id": "3ef4b65c1974",
+        "category": "football",
+        "lang": "en",
+        "title": "What Farke is doing right at Leeds United",
+        "summary": "Kasper Schmeichel and Danny Murphy talk about how Daniel Farke has got Leeds United playing so well as they get another good win in the Premier League.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.bbc.co.uk/sport/football/videos/cq7420v0ene3o?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-11-29T00:02:04+00:00",
+        "subtopics": [
+          "Premier League",
+          "Results"
+        ],
+        "sources": [
+          {
+            "name": "BBC Sport",
+            "url": "https://www.bbc.co.uk/sport/football/videos/cq7420v0ene3o?at_medium=RSS&at_campaign=rss",
+            "publishedAt": "2026-11-29T00:02:04+00:00",
+            "tier": 2
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": false,
+        "score": 5.286,
+        "firstSeen": "2026-11-29T00:11:05.325072+00:00"
+      },
+      {
+        "id": "da40a3f6c421",
+        "category": "football",
+        "lang": "en",
+        "title": "How 'clever' Damsgaard picked apart Man Utd",
+        "summary": "Danny Murphy and Kasper Schmeichel break down the starring role Mikkel Damsgaard played for Brentford in their 4-0 win at Manchester United in the Premier League.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.bbc.co.uk/sport/football/videos/crlyeqw8ve0lo?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-11-29T00:02:01+00:00",
+        "subtopics": [
+          "Premier League",
+          "Results"
+        ],
+        "sources": [
+          {
+            "name": "BBC Sport",
+            "url": "https://www.bbc.co.uk/sport/football/videos/crlyeqw8ve0lo?at_medium=RSS&at_campaign=rss",
+            "publishedAt": "2026-11-29T00:02:01+00:00",
+            "tier": 2
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": false,
+        "score": 5.286,
+        "firstSeen": "2026-11-29T00:11:05.325072+00:00"
       },
       {
         "id": "b63a87beae37",
@@ -325,7 +309,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.095,
+        "score": 5.052,
         "firstSeen": "2026-11-28T23:18:21.935088+00:00"
       },
       {
@@ -354,65 +338,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.094,
-        "firstSeen": "2026-11-28T23:18:21.935088+00:00"
-      },
-      {
-        "id": "f05affa20c8e",
-        "category": "football",
-        "lang": "en",
-        "title": "Ipswich twice fight back in exciting draw with Villa",
-        "summary": "Ipswich came from behind twice to pick up a 2-2 draw with Aston Villa, who extended their run of unbeaten Premier League games to eight.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.skysports.com/football/ipswich-town-vs-aston-villa/report/559559",
-        "publishedAt": "2026-11-28T19:30:00+00:00",
-        "subtopics": [
-          "Premier League",
-          "Results"
-        ],
-        "sources": [
-          {
-            "name": "Sky Sports",
-            "url": "https://www.skysports.com/football/ipswich-town-vs-aston-villa/report/559559",
-            "publishedAt": "2026-11-28T19:30:00+00:00",
-            "tier": 2
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 6.05,
-        "firstSeen": "2026-11-28T23:18:21.935088+00:00"
-      },
-      {
-        "id": "40235aec0975",
-        "category": "football",
-        "lang": "en",
-        "title": "'Not fit to wear the shirt!' - Poch leads Man Utd players in lap of angry Old Trafford",
-        "summary": "Mauricio Pochettino led his players in a lap of an Old Trafford as fans sang: 'You're not fit to wear the shirt' after Brentford's 4-0 win over Manchester United in the Premier League.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.skysports.com/watch/video/13617679/mauricio-pochettino-leads-man-utd-players-in-lap-of-old-trafford-after-4-0-brentford-defeat-not-fit-to-wear-the-shirt",
-        "publishedAt": "2026-11-28T17:14:00+00:00",
-        "subtopics": [
-          "Premier League",
-          "Results"
-        ],
-        "sources": [
-          {
-            "name": "Sky Sports",
-            "url": "https://www.skysports.com/watch/video/13617679/mauricio-pochettino-leads-man-utd-players-in-lap-of-old-trafford-after-4-0-brentford-defeat-not-fit-to-wear-the-shirt",
-            "publishedAt": "2026-11-28T17:14:00+00:00",
-            "tier": 2
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 5.857,
+        "score": 5.052,
         "firstSeen": "2026-11-28T23:18:21.935088+00:00"
       },
       {
@@ -441,36 +367,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.855,
-        "firstSeen": "2026-11-28T23:18:21.935088+00:00"
-      },
-      {
-        "id": "3a923f7be000",
-        "category": "football",
-        "lang": "en",
-        "title": "Leeds in control as win over Coventry see Farke's side move to sixth",
-        "summary": "FREE TO WATCH: Highlights from the Premier League match between Leeds United and Coventry City.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.skysports.com/watch/video/13617660/leeds-3-0-coventry-premier-league-highlights",
-        "publishedAt": "2026-11-28T17:09:00+00:00",
-        "subtopics": [
-          "Premier League",
-          "Results"
-        ],
-        "sources": [
-          {
-            "name": "Sky Sports",
-            "url": "https://www.skysports.com/watch/video/13617660/leeds-3-0-coventry-premier-league-highlights",
-            "publishedAt": "2026-11-28T17:09:00+00:00",
-            "tier": 2
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 5.85,
+        "score": 4.909,
         "firstSeen": "2026-11-28T23:18:21.935088+00:00"
       },
       {
@@ -499,125 +396,8 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.831,
+        "score": 4.895,
         "firstSeen": "2026-11-28T23:18:21.935088+00:00"
-      },
-      {
-        "id": "8705632841bb",
-        "category": "football",
-        "lang": "en",
-        "title": "Tarik Muharemovic: ‘Dad is at every Leeds game. I sometimes hear him shouting from the stands’",
-        "summary": "Bosnia centre-half on learning from Chiellini and Bonucci, his club’s European ambitions and the debt he owes his refugee parents Tarik Muharemovic is proving one of the best signings of this Premier League season and there will be special resonance when his…",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.theguardian.com/football/2026/nov/27/tarik-muharemovic-leeds-bosnia-dad-parents",
-        "publishedAt": "2026-11-27T09:57:44+00:00",
-        "subtopics": [
-          "Premier League",
-          "Transfers"
-        ],
-        "sources": [
-          {
-            "name": "The Guardian",
-            "url": "https://www.theguardian.com/football/2026/nov/27/tarik-muharemovic-leeds-bosnia-dad-parents",
-            "publishedAt": "2026-11-27T09:57:44+00:00",
-            "tier": 2
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 5.796,
-        "firstSeen": "2026-11-27T16:03:13.044839+00:00",
-        "transfer": "RUMOUR"
-      },
-      {
-        "id": "3d18adfda81c",
-        "category": "football",
-        "lang": "en",
-        "title": "Merson: Chelsea must beat Palace, but are the players behind Alonso?",
-        "summary": "Crystal Palace's Premier League visit to Stamford Bridge on Wednesday is one of the biggest matches Chelsea have had for a long time, according to Sky Sports' Paul Merson.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.skysports.com/football/news/11095/13617492/chelsea-must-beat-crystal-palace-but-are-the-players-behind-under-fire-boss-xabi-alonso-asks-paul-merson",
-        "publishedAt": "2026-11-28T13:31:00+00:00",
-        "subtopics": [
-          "Premier League",
-          "Results"
-        ],
-        "sources": [
-          {
-            "name": "Sky Sports",
-            "url": "https://www.skysports.com/football/news/11095/13617492/chelsea-must-beat-crystal-palace-but-are-the-players-behind-under-fire-boss-xabi-alonso-asks-paul-merson",
-            "publishedAt": "2026-11-28T13:31:00+00:00",
-            "tier": 2
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 5.571,
-        "firstSeen": "2026-11-28T14:58:39.492873+00:00"
-      },
-      {
-        "id": "864fff88b929",
-        "category": "football",
-        "lang": "en",
-        "title": "Manchester United need it to be their darkest hour to avoid the unthinkable | Jonathan Wilson",
-        "summary": "Mauricio Pochettino desperately needs a breakthrough at Manchester United as the threat of relegation grows Presented with a fresh start, there is little fans can do other than hope. A great roar greeted Mauricio Pochettino as he emerged from the tunnel, a…",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.theguardian.com/football/2026/nov/28/manchester-united-mauricio-pochettino-brentford-relegation-threat",
-        "publishedAt": "2026-11-28T18:44:38+00:00",
-        "subtopics": [
-          "International",
-          "Results"
-        ],
-        "sources": [
-          {
-            "name": "The Guardian",
-            "url": "https://www.theguardian.com/football/2026/nov/28/manchester-united-mauricio-pochettino-brentford-relegation-threat",
-            "publishedAt": "2026-11-28T18:44:38+00:00",
-            "tier": 2
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 4.984,
-        "firstSeen": "2026-11-28T23:18:21.935088+00:00"
-      },
-      {
-        "id": "d81f1a6b8820",
-        "category": "football",
-        "lang": "en",
-        "title": "Glasner praises 'smart' Igor Jesus after Chelsea win",
-        "summary": "Nottingham Forest head coach Oliver Glasnerpraises the perfomance of striker Igor Thiago impressive 3-2 home win against a struggling Chelsea in the Premier League.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.bbc.co.uk/sport/football/videos/ck7v2lpe2rpgo?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-11-27T22:47:57+00:00",
-        "subtopics": [
-          "Premier League",
-          "Results"
-        ],
-        "sources": [
-          {
-            "name": "BBC Sport",
-            "url": "https://www.bbc.co.uk/sport/football/videos/ck7v2lpe2rpgo?at_medium=RSS&at_campaign=rss",
-            "publishedAt": "2026-11-27T22:47:57+00:00",
-            "tier": 2
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 4.743,
-        "firstSeen": "2026-11-28T01:01:11.902869+00:00"
       },
       {
         "id": "4c41caa11266",
@@ -645,36 +425,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 4.741,
-        "firstSeen": "2026-11-28T01:01:11.902869+00:00"
-      },
-      {
-        "id": "c489e8eccf10",
-        "category": "football",
-        "lang": "en",
-        "title": "Bremen fight back to earn draw in six-goal thriller",
-        "summary": "Bundesliga bottom side Borussia M'gladbach miss out on a much needed three points after surrendering a 3-1 lead at Werder Bremen.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.bbc.co.uk/sport/football/videos/cm0qjlq19qw3o?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-11-27T22:37:16+00:00",
-        "subtopics": [
-          "Bundesliga",
-          "Results"
-        ],
-        "sources": [
-          {
-            "name": "BBC Sport",
-            "url": "https://www.bbc.co.uk/sport/football/videos/cm0qjlq19qw3o?at_medium=RSS&at_campaign=rss",
-            "publishedAt": "2026-11-27T22:37:16+00:00",
-            "tier": 2
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 4.735,
+        "score": 4.242,
         "firstSeen": "2026-11-28T01:01:11.902869+00:00"
       },
       {
@@ -703,28 +454,28 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 4.73,
+        "score": 4.236,
         "firstSeen": "2026-11-28T01:01:11.902869+00:00"
       },
       {
-        "id": "5ff84d1651ea",
+        "id": "864fff88b929",
         "category": "football",
         "lang": "en",
-        "title": "Arteta sets Arsenal 100-point Premier League target to emulate Manchester City",
-        "summary": "‘It’s only been done once and that’s what we want’ Arteta not being drawn on City’s financial charges Mikel Arteta has set Arsenal the ­target of emulating Manchester City by becoming only the second team in Premier League history to record 100 points in a…",
+        "title": "Manchester United need it to be their darkest hour on the pitch to avoid unthinkable | Jonathan Wilson",
+        "summary": "Mauricio Pochettino desperately needs a breakthrough at Manchester United as the threat of relegation grows Presented with a fresh start, there is little fans can do other than hope. A great roar greeted Mauricio Pochettino as he emerged from the tunnel, a…",
         "needsSummary": true,
         "readMore": null,
-        "url": "https://www.theguardian.com/football/2026/nov/27/arteta-sets-arsenal-100-point-premier-league-target-to-emulate-manchester-city",
-        "publishedAt": "2026-11-27T22:30:22+00:00",
+        "url": "https://www.theguardian.com/football/2026/nov/28/manchester-united-mauricio-pochettino-brentford-relegation-threat",
+        "publishedAt": "2026-11-28T18:44:38+00:00",
         "subtopics": [
-          "Premier League",
+          "International",
           "Results"
         ],
         "sources": [
           {
             "name": "The Guardian",
-            "url": "https://www.theguardian.com/football/2026/nov/27/arteta-sets-arsenal-100-point-premier-league-target-to-emulate-manchester-city",
-            "publishedAt": "2026-11-27T22:30:22+00:00",
+            "url": "https://www.theguardian.com/football/2026/nov/28/manchester-united-mauricio-pochettino-brentford-relegation-threat",
+            "publishedAt": "2026-11-28T18:44:38+00:00",
             "tier": 2
           }
         ],
@@ -732,11 +483,110 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 4.73,
-        "firstSeen": "2026-11-28T01:01:11.902869+00:00"
+        "score": 3.986,
+        "firstSeen": "2026-11-28T23:18:21.935088+00:00"
       }
     ],
     "news": [
+      {
+        "id": "842c374042ce",
+        "category": "news",
+        "lang": "de",
+        "title": "Betteln in Hamburgs Nahverkehr: Beschwerden häufen sich",
+        "summary": "Die Strafe von 40 Euro wurde im laufenden Jahr rund 3.400 Mal verhängt. Doch nur ein Bruchteil der Menschen hat bezahlt.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.ndr.de/nachrichten/hamburg/betteln-in-hamburgs-nahverkehr-beschwerden-haeufen-sich,betteln-102.html",
+        "publishedAt": "2026-11-29T14:22:16+00:00",
+        "subtopics": [
+          "Hamburg",
+          "Markets"
+        ],
+        "sources": [
+          {
+            "name": "NDR",
+            "url": "https://www.ndr.de/nachrichten/hamburg/betteln-in-hamburgs-nahverkehr-beschwerden-haeufen-sich,betteln-102.html",
+            "publishedAt": "2026-11-29T14:22:16+00:00",
+            "tier": 1
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": true,
+        "score": 7.573,
+        "firstSeen": "2026-11-29T14:58:35.791518+00:00"
+      },
+      {
+        "id": "dcf7b5b27d35",
+        "category": "news",
+        "lang": "de",
+        "title": "Schauspieler Oscar Hoppe mit Boy-Gobert-Preis ausgezeichnet",
+        "summary": "Der Schauspieler hat im Thalia-Theater die mit 10.000 Euro dotierte Auszeichnung der Körberstiftung erhalten. Seine Bühnenpräsenz sei magnetisierend, begründete die Jury ihre Entscheidung.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.ndr.de/nachrichten/hamburg/schauspieler-oscar-hoppe-mit-boy-gobert-preis-ausgezeichnet,kurzehh-5036.html",
+        "publishedAt": "2026-11-29T14:16:02+00:00",
+        "subtopics": [
+          "Hamburg",
+          "Markets"
+        ],
+        "sources": [
+          {
+            "name": "NDR",
+            "url": "https://www.ndr.de/nachrichten/hamburg/schauspieler-oscar-hoppe-mit-boy-gobert-preis-ausgezeichnet,kurzehh-5036.html",
+            "publishedAt": "2026-11-29T14:16:02+00:00",
+            "tier": 1
+          },
+          {
+            "name": "NDR",
+            "url": "https://www.ndr.de/fernsehen/sendungen/hamburg_journal/boy-gobert-preis-fuer-schauspieler-oscar-hoppe,hamj-16984.html",
+            "publishedAt": "2026-11-28T20:35:56+00:00",
+            "tier": 1
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": true,
+        "score": 7.568,
+        "firstSeen": "2026-11-29T14:58:35.791518+00:00"
+      },
+      {
+        "id": "f7f81ce9fa27",
+        "category": "news",
+        "lang": "de",
+        "title": "Colonia Dignidad - ein Sekten-Straftäter in der CSU?",
+        "summary": "Der Arzt der Sekte Colonia Dignidad war Mitglied der CSU. Unklar ist, ob der in Chile rechtskräftig verurteilte Straftäter es auch heute noch ist.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.tagesschau.de/inland/innenpolitik/colonia-dignidad-csu-bayern-100.html",
+        "publishedAt": "2026-11-29T04:30:53+00:00",
+        "subtopics": [
+          "Germany",
+          "Conflict"
+        ],
+        "sources": [
+          {
+            "name": "Tagesschau",
+            "url": "https://www.tagesschau.de/inland/innenpolitik/colonia-dignidad-csu-bayern-100.html",
+            "publishedAt": "2026-11-29T04:30:53+00:00",
+            "tier": 1
+          },
+          {
+            "name": "Tagesschau",
+            "url": "https://www.tagesschau.de/inland/innenpolitik/colonia-dignidad-csu-bayern-100.html",
+            "publishedAt": "2026-11-29T04:30:53+00:00",
+            "tier": 1
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": true,
+        "score": 7.567,
+        "firstSeen": "2026-11-29T14:58:35.791518+00:00"
+      },
       {
         "id": "d95aa233f4e4",
         "category": "news",
@@ -763,7 +613,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 7.727,
+        "score": 7.188,
         "firstSeen": "2026-11-28T23:18:21.935088+00:00"
       },
       {
@@ -798,43 +648,8 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 7.604,
+        "score": 7.09,
         "firstSeen": "2026-11-28T01:01:11.902869+00:00"
-      },
-      {
-        "id": "2c01665eeaba",
-        "category": "news",
-        "lang": "de",
-        "title": "Boy-Gobert-Preis für Schauspieler Oscar Hoppe",
-        "summary": "Fast schon war Hoppe die Lust am Theater vergangen, aber ein Stück am Ernst Deutsch Theater Hamburg entflammte seine Leidenschaft wieder. Nun wird er ausgezeichnet.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.ndr.de/fernsehen/sendungen/hamburg_journal/boy-gobert-preis-fuer-schauspieler-oscar-hoppe,hamj-16984.html",
-        "publishedAt": "2026-11-28T20:35:56+00:00",
-        "subtopics": [
-          "Hamburg",
-          "Conflict"
-        ],
-        "sources": [
-          {
-            "name": "NDR",
-            "url": "https://www.ndr.de/fernsehen/sendungen/hamburg_journal/boy-gobert-preis-fuer-schauspieler-oscar-hoppe,hamj-16984.html",
-            "publishedAt": "2026-11-28T20:35:56+00:00",
-            "tier": 1
-          },
-          {
-            "name": "NDR",
-            "url": "https://www.ndr.de/kultur/buehne/portraets/eine-aufstiegsgeschichte-boy-gobert-preis-fuer-oscar-hoppe,oscarhoppe-108.html",
-            "publishedAt": "2026-11-27T14:03:28+00:00",
-            "tier": 1
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 7.444,
-        "firstSeen": "2026-11-27T16:03:13.044839+00:00"
       },
       {
         "id": "b09af672c249",
@@ -862,7 +677,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 7.379,
+        "score": 6.83,
         "firstSeen": "2026-11-28T23:18:21.935088+00:00"
       },
       {
@@ -891,36 +706,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 7.191,
-        "firstSeen": "2026-11-28T14:58:39.492873+00:00"
-      },
-      {
-        "id": "b0f22aea6ba6",
-        "category": "news",
-        "lang": "de",
-        "title": "In Bremen aus Psychiatrie geflohen: Straftäter in Hamburg gefasst",
-        "summary": "Der 49-Jährige war Anfang November aus dem Klinikum Bremen-Ost entwichen. Möglicherweise hatte er dabei einen Schlüssel.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.ndr.de/nachrichten/niedersachsen/oldenburg_ostfriesland/in-bremen-geflohener-straftaeter-gefasst-ausbrecher-wird-verlegt,bremen-566.html",
-        "publishedAt": "2026-11-28T09:16:14+00:00",
-        "subtopics": [
-          "Hamburg",
-          "Conflict"
-        ],
-        "sources": [
-          {
-            "name": "NDR",
-            "url": "https://www.ndr.de/nachrichten/niedersachsen/oldenburg_ostfriesland/in-bremen-geflohener-straftaeter-gefasst-ausbrecher-wird-verlegt,bremen-566.html",
-            "publishedAt": "2026-11-28T09:16:14+00:00",
-            "tier": 1
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 7.003,
+        "score": 6.679,
         "firstSeen": "2026-11-28T14:58:39.492873+00:00"
       },
       {
@@ -956,7 +742,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.901,
+        "score": 6.525,
         "firstSeen": "2026-11-27T16:03:13.044839+00:00"
       },
       {
@@ -991,37 +777,8 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.873,
+        "score": 6.503,
         "firstSeen": "2026-11-27T16:03:13.044839+00:00"
-      },
-      {
-        "id": "23eae8785b60",
-        "category": "news",
-        "lang": "de",
-        "title": "Freundschaft vor Familie: Was jungen Menschen in der Krise hilft",
-        "summary": "Eine #NDRfragt-Umfrage zur mentalen Gesundheit zeigt, was Kinder und Jugendliche stresst und stärkt - und was Generationen denken.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.ndr.de/ndrfragt/freundschaft-vor-familie-was-jungen-menschen-in-der-krise-hilft,mentalegesundheit-112.html",
-        "publishedAt": "2026-11-28T05:00:00+00:00",
-        "subtopics": [
-          "Hamburg",
-          "Elections"
-        ],
-        "sources": [
-          {
-            "name": "NDR",
-            "url": "https://www.ndr.de/ndrfragt/freundschaft-vor-familie-was-jungen-menschen-in-der-krise-hilft,mentalegesundheit-112.html",
-            "publishedAt": "2026-11-28T05:00:00+00:00",
-            "tier": 1
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 6.855,
-        "firstSeen": "2026-11-28T14:58:39.492873+00:00"
       },
       {
         "id": "da119295c129",
@@ -1055,7 +812,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.802,
+        "score": 6.446,
         "firstSeen": "2026-11-27T16:03:13.044839+00:00"
       },
       {
@@ -1090,7 +847,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.797,
+        "score": 6.442,
         "firstSeen": "2026-11-27T16:03:13.044839+00:00"
       },
       {
@@ -1126,8 +883,37 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.786,
+        "score": 6.433,
         "firstSeen": "2026-11-27T16:03:13.044839+00:00"
+      },
+      {
+        "id": "23eae8785b60",
+        "category": "news",
+        "lang": "de",
+        "title": "Freundschaft vor Familie: Was jungen Menschen in der Krise hilft",
+        "summary": "Eine #NDRfragt-Umfrage zur mentalen Gesundheit zeigt, was Kinder und Jugendliche stresst und stärkt - und was Generationen denken.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.ndr.de/ndrfragt/freundschaft-vor-familie-was-jungen-menschen-in-der-krise-hilft,mentalegesundheit-112.html",
+        "publishedAt": "2026-11-28T05:00:00+00:00",
+        "subtopics": [
+          "Hamburg",
+          "Elections"
+        ],
+        "sources": [
+          {
+            "name": "NDR",
+            "url": "https://www.ndr.de/ndrfragt/freundschaft-vor-familie-was-jungen-menschen-in-der-krise-hilft,mentalegesundheit-112.html",
+            "publishedAt": "2026-11-28T05:00:00+00:00",
+            "tier": 1
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": false,
+        "score": 6.409,
+        "firstSeen": "2026-11-28T14:58:39.492873+00:00"
       },
       {
         "id": "0b4fc0143f94",
@@ -1161,7 +947,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.729,
+        "score": 6.388,
         "firstSeen": "2026-11-27T01:26:56.355304+00:00"
       },
       {
@@ -1196,7 +982,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.729,
+        "score": 6.388,
         "firstSeen": "2026-11-27T16:03:13.044839+00:00"
       },
       {
@@ -1225,7 +1011,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.728,
+        "score": 6.387,
         "firstSeen": "2026-11-27T16:03:13.044839+00:00"
       },
       {
@@ -1254,7 +1040,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.698,
+        "score": 6.363,
         "firstSeen": "2026-11-27T16:03:13.044839+00:00"
       },
       {
@@ -1289,7 +1075,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.672,
+        "score": 6.342,
         "firstSeen": "2026-11-27T16:03:13.044839+00:00"
       },
       {
@@ -1324,7 +1110,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.621,
+        "score": 6.301,
         "firstSeen": "2026-11-27T16:03:13.044839+00:00"
       },
       {
@@ -1359,7 +1145,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.559,
+        "score": 6.251,
         "firstSeen": "2026-11-27T16:03:13.044839+00:00"
       },
       {
@@ -1389,37 +1175,8 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.465,
+        "score": 6.176,
         "firstSeen": "2026-11-27T16:03:13.044839+00:00"
-      },
-      {
-        "id": "037a16c3d623",
-        "category": "news",
-        "lang": "de",
-        "title": "Kritik aus der Union an Rentenplänen von Arbeitsminister Schweitzer",
-        "summary": "Der Vorschlag des Arbeitsministers zur Reform der Rente liegt auf dem Tisch - und der Gegenwind aus der Union ist recht rau. Dem Koalitionspartner stößt auf, dass die \"Rente mit 63\" im Kern erhalten bleibt.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.tagesschau.de/inland/rentenplaene-reaktionen-102.html",
-        "publishedAt": "2026-11-28T10:11:40+00:00",
-        "subtopics": [
-          "Germany",
-          "Law & Policy"
-        ],
-        "sources": [
-          {
-            "name": "Tagesschau",
-            "url": "https://www.tagesschau.de/inland/rentenplaene-reaktionen-102.html",
-            "publishedAt": "2026-11-28T10:11:40+00:00",
-            "tier": 1
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 6.436,
-        "firstSeen": "2026-11-28T14:58:39.492873+00:00"
       },
       {
         "id": "cf72a09dcede",
@@ -1448,7 +1205,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.274,
+        "score": 6.023,
         "firstSeen": "2026-11-26T16:17:57.340537+00:00"
       },
       {
@@ -1477,7 +1234,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.255,
+        "score": 6.007,
         "firstSeen": "2026-11-26T16:17:57.340537+00:00"
       },
       {
@@ -1507,7 +1264,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.208,
+        "score": 5.97,
         "firstSeen": "2026-11-26T16:17:57.340537+00:00"
       },
       {
@@ -1536,37 +1293,8 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.207,
+        "score": 5.968,
         "firstSeen": "2026-11-26T16:17:57.340537+00:00"
-      },
-      {
-        "id": "4bde9c683dcb",
-        "category": "news",
-        "lang": "de",
-        "title": "Seegerichtshof in Hamburg: Briten dürfen Öl bei Falklandinseln fördern",
-        "summary": "Argentinien hatte sich an den Seegerichtshof gewandt und einen vorläufigen Stopp beantragt, ist damit aber nun bei dem UN-Gericht in der Hansestadt gescheitert.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.ndr.de/nachrichten/hamburg/seegerichtshof-in-hamburg-grossbritannien-darf-oel-foerdern,seegerichtshof-128.html",
-        "publishedAt": "2026-11-28T14:43:13+00:00",
-        "subtopics": [
-          "Hamburg",
-          "Law & Policy"
-        ],
-        "sources": [
-          {
-            "name": "NDR",
-            "url": "https://www.ndr.de/nachrichten/hamburg/seegerichtshof-in-hamburg-grossbritannien-darf-oel-foerdern,seegerichtshof-128.html",
-            "publishedAt": "2026-11-28T14:43:13+00:00",
-            "tier": 1
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 6.206,
-        "firstSeen": "2026-11-28T14:58:39.492873+00:00"
       },
       {
         "id": "85ecfba20275",
@@ -1594,8 +1322,37 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.205,
+        "score": 5.967,
         "firstSeen": "2026-11-26T16:17:57.340537+00:00"
+      },
+      {
+        "id": "037a16c3d623",
+        "category": "news",
+        "lang": "de",
+        "title": "Kritik aus der Union an Rentenplänen von Arbeitsminister Schweitzer",
+        "summary": "Der Vorschlag des Arbeitsministers zur Reform der Rente liegt auf dem Tisch - und der Gegenwind aus der Union ist recht rau. Dem Koalitionspartner stößt auf, dass die \"Rente mit 63\" im Kern erhalten bleibt.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.tagesschau.de/inland/rentenplaene-reaktionen-102.html",
+        "publishedAt": "2026-11-28T10:11:40+00:00",
+        "subtopics": [
+          "Germany",
+          "Law & Policy"
+        ],
+        "sources": [
+          {
+            "name": "Tagesschau",
+            "url": "https://www.tagesschau.de/inland/rentenplaene-reaktionen-102.html",
+            "publishedAt": "2026-11-28T10:11:40+00:00",
+            "tier": 1
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": false,
+        "score": 5.955,
+        "firstSeen": "2026-11-28T14:58:39.492873+00:00"
       },
       {
         "id": "a07960ad3d6e",
@@ -1624,36 +1381,8 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.088,
+        "score": 5.873,
         "firstSeen": "2026-11-26T16:17:57.340537+00:00"
-      },
-      {
-        "id": "994768a9e308",
-        "category": "news",
-        "lang": "de",
-        "title": "S-Bahn Hamburg: S1 wieder übers Wochenende gesperrt",
-        "summary": "Die Linie S1 ist bis Montagmorgen erneut zwischen Berliner Tor und Barmbek unterbrochen. Gute Nachrichten gibt es für Fahrgäste der U3 und der S7.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.ndr.de/nachrichten/hamburg/s-bahn-hamburg-s1-wieder-uebers-wochenende-gesperrt,s-bahn-180.html",
-        "publishedAt": "2026-11-28T08:23:30+00:00",
-        "subtopics": [
-          "Hamburg"
-        ],
-        "sources": [
-          {
-            "name": "NDR",
-            "url": "https://www.ndr.de/nachrichten/hamburg/s-bahn-hamburg-s1-wieder-uebers-wochenende-gesperrt,s-bahn-180.html",
-            "publishedAt": "2026-11-28T08:23:30+00:00",
-            "tier": 1
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 5.972,
-        "firstSeen": "2026-11-27T16:03:13.044839+00:00"
       },
       {
         "id": "fd36684d2584",
@@ -1687,7 +1416,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.955,
+        "score": 5.766,
         "firstSeen": "2026-11-26T01:29:33.997780+00:00"
       },
       {
@@ -1722,7 +1451,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.94,
+        "score": 5.754,
         "firstSeen": "2026-11-26T01:29:33.997780+00:00"
       },
       {
@@ -1757,7 +1486,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.912,
+        "score": 5.732,
         "firstSeen": "2026-11-25T16:44:02.264845+00:00"
       },
       {
@@ -1786,8 +1515,37 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.873,
+        "score": 5.701,
         "firstSeen": "2026-11-25T16:44:02.264845+00:00"
+      },
+      {
+        "id": "4bde9c683dcb",
+        "category": "news",
+        "lang": "de",
+        "title": "Seegerichtshof in Hamburg: Briten dürfen Öl bei Falklandinseln fördern",
+        "summary": "Argentinien hatte sich an den Seegerichtshof gewandt und einen vorläufigen Stopp beantragt, ist damit aber nun bei dem UN-Gericht in der Hansestadt gescheitert.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.ndr.de/nachrichten/hamburg/seegerichtshof-in-hamburg-grossbritannien-darf-oel-foerdern,seegerichtshof-128.html",
+        "publishedAt": "2026-11-28T14:43:13+00:00",
+        "subtopics": [
+          "Hamburg",
+          "Law & Policy"
+        ],
+        "sources": [
+          {
+            "name": "NDR",
+            "url": "https://www.ndr.de/nachrichten/hamburg/seegerichtshof-in-hamburg-grossbritannien-darf-oel-foerdern,seegerichtshof-128.html",
+            "publishedAt": "2026-11-28T14:43:13+00:00",
+            "tier": 1
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": false,
+        "score": 5.691,
+        "firstSeen": "2026-11-28T14:58:39.492873+00:00"
       },
       {
         "id": "e24585fa7b39",
@@ -1815,7 +1573,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.855,
+        "score": 5.686,
         "firstSeen": "2026-11-25T16:44:02.264845+00:00"
       },
       {
@@ -1850,7 +1608,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.844,
+        "score": 5.677,
         "firstSeen": "2026-11-25T16:44:02.264845+00:00"
       }
     ],
@@ -1888,7 +1646,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 11.062,
+        "score": 10.895,
         "firstSeen": "2026-11-27T16:03:13.044839+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": true
@@ -1920,7 +1678,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 11.062,
+        "score": 10.895,
         "firstSeen": "2026-11-27T16:03:13.044839+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": true
@@ -1952,7 +1710,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 10.562,
+        "score": 10.43,
         "firstSeen": "2026-11-25T16:44:02.264845+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": true
@@ -1984,7 +1742,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 10.353,
+        "score": 10.236,
         "firstSeen": "2026-11-24T16:54:51.322543+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": true
@@ -2021,7 +1779,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 8.727,
+        "score": 8.654,
         "firstSeen": "2026-11-20T14:50:16.576699+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": true
@@ -2052,7 +1810,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 8.611,
+        "score": 8.547,
         "firstSeen": "2026-11-19T15:10:34.976582+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": true
@@ -2083,7 +1841,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 7.562,
+        "score": 7.43,
         "firstSeen": "2026-11-25T16:44:02.264845+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": false
@@ -2115,38 +1873,8 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.727,
+        "score": 6.654,
         "firstSeen": "2026-11-20T14:50:16.576699+00:00",
-        "evidence": "peer_reviewed",
-        "matridermRelevant": false
-      },
-      {
-        "id": "ba366ad013a7",
-        "category": "medical",
-        "lang": "en",
-        "title": "Intranasal Fresh Mother's Own Milk to Prevent Intraventricular Hemorrhage in Extremely Preterm Infants",
-        "summary": "Babies born very prematurely are at risk of intraventricular hemorrhage (IVH), which is bleeding in or around the fluid-filled spaces of the brain. Most IVH occurs during the first week after birth.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://clinicaltrials.gov/study/NCT07812922",
-        "publishedAt": "2026-11-27T00:00:00+00:00",
-        "subtopics": [
-          "Diagnostics & imaging"
-        ],
-        "sources": [
-          {
-            "name": "ClinicalTrials.gov",
-            "url": "https://clinicaltrials.gov/study/NCT07812922",
-            "publishedAt": "2026-11-27T00:00:00+00:00",
-            "tier": 2
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 5.762,
-        "firstSeen": "2026-11-27T16:03:13.044839+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": false
       },
@@ -2176,8 +1904,69 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.727,
+        "score": 5.654,
         "firstSeen": "2026-11-20T14:50:16.576699+00:00",
+        "evidence": "peer_reviewed",
+        "matridermRelevant": false
+      },
+      {
+        "id": "ba366ad013a7",
+        "category": "medical",
+        "lang": "en",
+        "title": "Intranasal Fresh Mother's Own Milk to Prevent Intraventricular Hemorrhage in Extremely Preterm Infants",
+        "summary": "Babies born very prematurely are at risk of intraventricular hemorrhage (IVH), which is bleeding in or around the fluid-filled spaces of the brain. Most IVH occurs during the first week after birth.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://clinicaltrials.gov/study/NCT07812922",
+        "publishedAt": "2026-11-27T00:00:00+00:00",
+        "subtopics": [
+          "Diagnostics & imaging"
+        ],
+        "sources": [
+          {
+            "name": "ClinicalTrials.gov",
+            "url": "https://clinicaltrials.gov/study/NCT07812922",
+            "publishedAt": "2026-11-27T00:00:00+00:00",
+            "tier": 2
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": false,
+        "score": 5.595,
+        "firstSeen": "2026-11-27T16:03:13.044839+00:00",
+        "evidence": "peer_reviewed",
+        "matridermRelevant": false
+      },
+      {
+        "id": "2b4773599de8",
+        "category": "medical",
+        "lang": "en",
+        "title": "Investigating Age Dependence of Fibroblast and Extracellular Matrix Responses to Cross-linked Hyaluronic Acid Filler in Human Skin",
+        "summary": "The purpose of the study is to investigate the impact of the injection of dermal filler on the quality of the skin dermal extracellular matrix in persons between the ages of 30-50 years. The quality of the dermal extracellular matrix will be assessed…",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://clinicaltrials.gov/study/NCT06195605",
+        "publishedAt": "2026-11-17T00:00:00+00:00",
+        "subtopics": [
+          "Biomaterials",
+          "Medical aesthetics"
+        ],
+        "sources": [
+          {
+            "name": "ClinicalTrials.gov",
+            "url": "https://clinicaltrials.gov/study/NCT06195605",
+            "publishedAt": "2026-11-17T00:00:00+00:00",
+            "tier": 2
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": false,
+        "score": 5.367,
+        "firstSeen": "2026-11-17T15:26:37.631808+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": false
       },
@@ -2207,40 +1996,9 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.504,
+        "score": 5.363,
         "firstSeen": "2026-11-25T16:44:02.264845+00:00",
         "evidence": "trade_press",
-        "matridermRelevant": false
-      },
-      {
-        "id": "2b4773599de8",
-        "category": "medical",
-        "lang": "en",
-        "title": "Investigating Age Dependence of Fibroblast and Extracellular Matrix Responses to Cross-linked Hyaluronic Acid Filler in Human Skin",
-        "summary": "The purpose of the study is to investigate the impact of the injection of dermal filler on the quality of the skin dermal extracellular matrix in persons between the ages of 30-50 years. The quality of the dermal extracellular matrix will be assessed…",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://clinicaltrials.gov/study/NCT06195605",
-        "publishedAt": "2026-11-17T00:00:00+00:00",
-        "subtopics": [
-          "Biomaterials",
-          "Medical aesthetics"
-        ],
-        "sources": [
-          {
-            "name": "ClinicalTrials.gov",
-            "url": "https://clinicaltrials.gov/study/NCT06195605",
-            "publishedAt": "2026-11-17T00:00:00+00:00",
-            "tier": 2
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 5.418,
-        "firstSeen": "2026-11-17T15:26:37.631808+00:00",
-        "evidence": "peer_reviewed",
         "matridermRelevant": false
       },
       {
@@ -2270,7 +2028,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.209,
+        "score": 5.152,
         "firstSeen": "2026-11-18T15:01:22.899485+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": false
@@ -2301,7 +2059,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 4.614,
+        "score": 4.535,
         "firstSeen": "2026-11-20T23:38:13.507722+00:00",
         "evidence": "trade_press",
         "matridermRelevant": false
@@ -2331,7 +2089,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 4.286,
+        "score": 4.159,
         "firstSeen": "2026-11-24T16:54:51.322543+00:00",
         "evidence": "trade_press",
         "matridermRelevant": false
@@ -2361,7 +2119,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 2.972,
+        "score": 2.846,
         "firstSeen": "2026-11-25T16:44:02.264845+00:00",
         "evidence": "trade_press",
         "matridermRelevant": false
@@ -2392,7 +2150,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 2.416,
+        "score": 2.337,
         "firstSeen": "2026-11-20T23:38:13.507722+00:00",
         "evidence": "trade_press",
         "matridermRelevant": false
@@ -2422,7 +2180,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 1.892,
+        "score": 1.78,
         "firstSeen": "2026-11-23T17:15:48.630561+00:00",
         "evidence": "trade_press",
         "matridermRelevant": false
@@ -2455,7 +2213,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.917,
+        "score": 5.4,
         "firstSeen": "2026-11-28T15:55:31.634593+00:00",
         "kind": "video",
         "video": {
@@ -2493,7 +2251,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.227,
+        "score": 4.688,
         "firstSeen": "2026-11-28T23:18:21.935088+00:00",
         "kind": "article"
       },
@@ -2527,8 +2285,8 @@
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
-        "isNew": true,
-        "score": 4.805,
+        "isNew": false,
+        "score": 4.35,
         "firstSeen": "2026-11-29T00:11:05.325072+00:00",
         "kind": "article"
       },
@@ -2592,7 +2350,7 @@
           }
         ],
         "isNew": false,
-        "score": 4.592,
+        "score": 4.179,
         "firstSeen": "2026-11-24T16:54:51.322543+00:00",
         "kind": "article"
       },
@@ -2622,7 +2380,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 4.256,
+        "score": 4.126,
         "firstSeen": "2026-11-24T18:33:38.859710+00:00",
         "kind": "video",
         "video": {
@@ -2631,73 +2389,6 @@
           "duration": null,
           "watchUrl": "https://www.youtube.com/watch?v=L8HdlknRkA4",
           "channel": "TED"
-        }
-      },
-      {
-        "id": "a085d574d697",
-        "category": "growth",
-        "lang": "en",
-        "title": "The Download: Better bionic hands and AI’s natural-gas boom",
-        "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The next generation of bionic hands is here—and they can feel Avi Davidson lost his left hand as a teenager.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.technologyreview.com/2026/11/26/1149934/the-download-better-bionic-hands-ai-natural-gas-boom/",
-        "publishedAt": "2026-11-26T13:10:00+00:00",
-        "subtopics": [
-          "AI & smart tools"
-        ],
-        "sources": [
-          {
-            "name": "MIT Technology Review",
-            "url": "https://www.technologyreview.com/2026/11/26/1149934/the-download-better-bionic-hands-ai-natural-gas-boom/",
-            "publishedAt": "2026-11-26T13:10:00+00:00",
-            "tier": 2
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 4.047,
-        "firstSeen": "2026-11-26T16:17:57.340537+00:00",
-        "kind": "article"
-      },
-      {
-        "id": "7fe7068339a2",
-        "category": "growth",
-        "lang": "en",
-        "title": "How To Build A Jet Engine From Scratch",
-        "summary": "On November 21, 2026, Boom Supersonic (YC W16) fired its prototype engine core for the first time. In this episode of Hard Tech, YC’s Jared Friedman goes inside Boom’s Colorado Superpower Superfactory with founder and CEO Blake Scholl to see how they are…",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.youtube.com/watch?v=-ieJwYq4j-o",
-        "publishedAt": "2026-11-24T15:00:08+00:00",
-        "subtopics": [
-          "AI & smart tools",
-          "Communication",
-          "Entrepreneurship"
-        ],
-        "sources": [
-          {
-            "name": "Y Combinator",
-            "url": "https://www.youtube.com/watch?v=-ieJwYq4j-o",
-            "publishedAt": "2026-11-24T15:00:08+00:00",
-            "tier": 3
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 3.927,
-        "firstSeen": "2026-11-24T16:54:51.322543+00:00",
-        "kind": "video",
-        "video": {
-          "id": "-ieJwYq4j-o",
-          "thumbUrl": "https://i2.ytimg.com/vi/-ieJwYq4j-o/hqdefault.jpg",
-          "duration": null,
-          "watchUrl": "https://www.youtube.com/watch?v=-ieJwYq4j-o",
-          "channel": "Y Combinator"
         }
       },
       {
@@ -2725,7 +2416,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.867,
+        "score": 3.852,
         "firstSeen": "2026-11-27T17:08:01.829317+00:00",
         "kind": "video",
         "video": {
@@ -2761,7 +2452,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.843,
+        "score": 3.829,
         "firstSeen": "2026-11-26T16:17:57.340537+00:00",
         "kind": "video",
         "video": {
@@ -2771,6 +2462,73 @@
           "watchUrl": "https://www.youtube.com/watch?v=1YlG1FeOqoQ",
           "channel": "TED"
         }
+      },
+      {
+        "id": "7fe7068339a2",
+        "category": "growth",
+        "lang": "en",
+        "title": "How To Build A Jet Engine From Scratch",
+        "summary": "On November 21, 2026, Boom Supersonic (YC W16) fired its prototype engine core for the first time. In this episode of Hard Tech, YC’s Jared Friedman goes inside Boom’s Colorado Superpower Superfactory with founder and CEO Blake Scholl to see how they are…",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.youtube.com/watch?v=-ieJwYq4j-o",
+        "publishedAt": "2026-11-24T15:00:08+00:00",
+        "subtopics": [
+          "AI & smart tools",
+          "Communication",
+          "Entrepreneurship"
+        ],
+        "sources": [
+          {
+            "name": "Y Combinator",
+            "url": "https://www.youtube.com/watch?v=-ieJwYq4j-o",
+            "publishedAt": "2026-11-24T15:00:08+00:00",
+            "tier": 3
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": false,
+        "score": 3.803,
+        "firstSeen": "2026-11-24T16:54:51.322543+00:00",
+        "kind": "video",
+        "video": {
+          "id": "-ieJwYq4j-o",
+          "thumbUrl": "https://i2.ytimg.com/vi/-ieJwYq4j-o/hqdefault.jpg",
+          "duration": null,
+          "watchUrl": "https://www.youtube.com/watch?v=-ieJwYq4j-o",
+          "channel": "Y Combinator"
+        }
+      },
+      {
+        "id": "a085d574d697",
+        "category": "growth",
+        "lang": "en",
+        "title": "The Download: Better bionic hands and AI’s natural-gas boom",
+        "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The next generation of bionic hands is here—and they can feel Avi Davidson lost his left hand as a teenager.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.technologyreview.com/2026/11/26/1149934/the-download-better-bionic-hands-ai-natural-gas-boom/",
+        "publishedAt": "2026-11-26T13:10:00+00:00",
+        "subtopics": [
+          "AI & smart tools"
+        ],
+        "sources": [
+          {
+            "name": "MIT Technology Review",
+            "url": "https://www.technologyreview.com/2026/11/26/1149934/the-download-better-bionic-hands-ai-natural-gas-boom/",
+            "publishedAt": "2026-11-26T13:10:00+00:00",
+            "tier": 2
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": false,
+        "score": 3.8,
+        "firstSeen": "2026-11-26T16:17:57.340537+00:00",
+        "kind": "article"
       },
       {
         "id": "828e95c01fbc",
@@ -2797,7 +2555,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.803,
+        "score": 3.79,
         "firstSeen": "2026-11-25T01:52:24.422601+00:00",
         "kind": "video",
         "video": {
@@ -2834,7 +2592,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.801,
+        "score": 3.788,
         "firstSeen": "2026-11-25T01:52:24.422601+00:00",
         "kind": "video",
         "video": {
@@ -2844,36 +2602,6 @@
           "watchUrl": "https://www.youtube.com/watch?v=39-b_QsTfjU",
           "channel": "TED"
         }
-      },
-      {
-        "id": "069f94445fa0",
-        "category": "growth",
-        "lang": "en",
-        "title": "Quoting Jack Despain Zhou",
-        "summary": "Among the many already existing effects of AI has been a great de-individualization. I open a YouTube video, and I hear Claude.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://simonwillison.net/2026/Nov/26/jack-despain-zhou/",
-        "publishedAt": "2026-11-26T15:09:31+00:00",
-        "subtopics": [
-          "AI & smart tools",
-          "Presentation & speaking"
-        ],
-        "sources": [
-          {
-            "name": "Simon Willison",
-            "url": "https://simonwillison.net/2026/Nov/26/jack-despain-zhou/",
-            "publishedAt": "2026-11-26T15:09:31+00:00",
-            "tier": 3
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 3.784,
-        "firstSeen": "2026-11-26T16:17:57.340537+00:00",
-        "kind": "article"
       },
       {
         "id": "c6b1daa8a71a",
@@ -2901,7 +2629,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.734,
+        "score": 3.722,
         "firstSeen": "2026-11-21T22:43:44.186297+00:00",
         "kind": "video",
         "video": {
@@ -2911,35 +2639,6 @@
           "watchUrl": "https://www.youtube.com/watch?v=78C3_lu0blQ",
           "channel": "TED"
         }
-      },
-      {
-        "id": "2a99f168595c",
-        "category": "growth",
-        "lang": "en",
-        "title": "How data centers are driving a US natural-gas boom",
-        "summary": "In May 2025, my colleague David Rotman wrote a feature story describing how AI could keep us dependent on natural gas. Just 18 months later, I’ve lost count of how many times he’s already been proved right.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.technologyreview.com/2026/11/25/1149836/data-centers-gas-power-plants/",
-        "publishedAt": "2026-11-25T17:00:00+00:00",
-        "subtopics": [
-          "AI & smart tools"
-        ],
-        "sources": [
-          {
-            "name": "MIT Technology Review",
-            "url": "https://www.technologyreview.com/2026/11/25/1149836/data-centers-gas-power-plants/",
-            "publishedAt": "2026-11-25T17:00:00+00:00",
-            "tier": 2
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 3.723,
-        "firstSeen": "2026-11-25T17:44:48.092040+00:00",
-        "kind": "article"
       },
       {
         "id": "2e01fe09c314",
@@ -2967,7 +2666,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.714,
+        "score": 3.702,
         "firstSeen": "2026-11-20T23:38:13.507722+00:00",
         "kind": "video",
         "video": {
@@ -3003,7 +2702,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.694,
+        "score": 3.683,
         "firstSeen": "2026-11-20T00:14:56.801298+00:00",
         "kind": "video",
         "video": {
@@ -3040,7 +2739,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.682,
+        "score": 3.67,
         "firstSeen": "2026-11-19T00:55:15.585925+00:00",
         "kind": "video",
         "video": {
@@ -3049,6 +2748,101 @@
           "duration": null,
           "watchUrl": "https://www.youtube.com/watch?v=Q6MRUhfussk",
           "channel": "TED"
+        }
+      },
+      {
+        "id": "2a99f168595c",
+        "category": "growth",
+        "lang": "en",
+        "title": "How data centers are driving a US natural-gas boom",
+        "summary": "In May 2025, my colleague David Rotman wrote a feature story describing how AI could keep us dependent on natural gas. Just 18 months later, I’ve lost count of how many times he’s already been proved right.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.technologyreview.com/2026/11/25/1149836/data-centers-gas-power-plants/",
+        "publishedAt": "2026-11-25T17:00:00+00:00",
+        "subtopics": [
+          "AI & smart tools"
+        ],
+        "sources": [
+          {
+            "name": "MIT Technology Review",
+            "url": "https://www.technologyreview.com/2026/11/25/1149836/data-centers-gas-power-plants/",
+            "publishedAt": "2026-11-25T17:00:00+00:00",
+            "tier": 2
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": false,
+        "score": 3.541,
+        "firstSeen": "2026-11-25T17:44:48.092040+00:00",
+        "kind": "article"
+      },
+      {
+        "id": "069f94445fa0",
+        "category": "growth",
+        "lang": "en",
+        "title": "Quoting Jack Despain Zhou",
+        "summary": "Among the many already existing effects of AI has been a great de-individualization. I open a YouTube video, and I hear Claude.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://simonwillison.net/2026/Nov/26/jack-despain-zhou/",
+        "publishedAt": "2026-11-26T15:09:31+00:00",
+        "subtopics": [
+          "AI & smart tools",
+          "Presentation & speaking"
+        ],
+        "sources": [
+          {
+            "name": "Simon Willison",
+            "url": "https://simonwillison.net/2026/Nov/26/jack-despain-zhou/",
+            "publishedAt": "2026-11-26T15:09:31+00:00",
+            "tier": 3
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": false,
+        "score": 3.53,
+        "firstSeen": "2026-11-26T16:17:57.340537+00:00",
+        "kind": "article"
+      },
+      {
+        "id": "770fdcb15a4d",
+        "category": "growth",
+        "lang": "en",
+        "title": "Startup School Europe 2027!",
+        "summary": "Startup School is coming to the UK! Hear from Paul Graham, Garry Tan, and founders like James Hawkins from PostHog, Philip Johnston from Starcloud, and Hiroki Takeuchi from GoCardless.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.youtube.com/shorts/8gOkTwEHTP8",
+        "publishedAt": "2026-11-25T17:19:05+00:00",
+        "subtopics": [
+          "Entrepreneurship"
+        ],
+        "sources": [
+          {
+            "name": "Y Combinator",
+            "url": "https://www.youtube.com/shorts/8gOkTwEHTP8",
+            "publishedAt": "2026-11-25T17:19:05+00:00",
+            "tier": 3
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": false,
+        "score": 3.508,
+        "firstSeen": "2026-11-25T17:44:48.092040+00:00",
+        "kind": "video",
+        "video": {
+          "id": "8gOkTwEHTP8",
+          "thumbUrl": "https://i1.ytimg.com/vi/8gOkTwEHTP8/hqdefault.jpg",
+          "duration": null,
+          "watchUrl": "https://www.youtube.com/watch?v=8gOkTwEHTP8",
+          "channel": "Y Combinator"
         }
       },
       {
@@ -3078,7 +2872,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.672,
+        "score": 3.5,
         "firstSeen": "2026-11-25T16:44:02.264845+00:00",
         "kind": "article"
       },
@@ -3107,7 +2901,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.632,
+        "score": 3.468,
         "firstSeen": "2026-11-25T16:44:02.264845+00:00",
         "kind": "article"
       },
@@ -3136,7 +2930,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.623,
+        "score": 3.401,
         "firstSeen": "2026-11-26T16:17:57.340537+00:00",
         "kind": "article"
       },
@@ -3165,45 +2959,9 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.606,
+        "score": 3.388,
         "firstSeen": "2026-11-26T16:17:57.340537+00:00",
         "kind": "article"
-      },
-      {
-        "id": "770fdcb15a4d",
-        "category": "growth",
-        "lang": "en",
-        "title": "Startup School Europe 2027!",
-        "summary": "Startup School is coming to the UK! Hear from Paul Graham, Garry Tan, and founders like James Hawkins from PostHog, Philip Johnston from Starcloud, and Hiroki Takeuchi from GoCardless.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.youtube.com/shorts/8gOkTwEHTP8",
-        "publishedAt": "2026-11-25T17:19:05+00:00",
-        "subtopics": [
-          "Entrepreneurship"
-        ],
-        "sources": [
-          {
-            "name": "Y Combinator",
-            "url": "https://www.youtube.com/shorts/8gOkTwEHTP8",
-            "publishedAt": "2026-11-25T17:19:05+00:00",
-            "tier": 3
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 3.521,
-        "firstSeen": "2026-11-25T17:44:48.092040+00:00",
-        "kind": "video",
-        "video": {
-          "id": "8gOkTwEHTP8",
-          "thumbUrl": "https://i1.ytimg.com/vi/8gOkTwEHTP8/hqdefault.jpg",
-          "duration": null,
-          "watchUrl": "https://www.youtube.com/watch?v=8gOkTwEHTP8",
-          "channel": "Y Combinator"
-        }
       },
       {
         "id": "04a9805dfa55",
@@ -3230,7 +2988,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.516,
+        "score": 3.315,
         "firstSeen": "2026-11-26T01:29:33.997780+00:00",
         "kind": "article"
       },
@@ -3259,7 +3017,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.41,
+        "score": 3.29,
         "firstSeen": "2026-11-24T16:54:51.322543+00:00",
         "kind": "article"
       },
@@ -3288,7 +3046,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.391,
+        "score": 3.274,
         "firstSeen": "2026-11-24T16:54:51.322543+00:00",
         "kind": "article"
       },
@@ -3317,7 +3075,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.258,
+        "score": 3.249,
         "firstSeen": "2026-11-11T23:59:08.056619+00:00",
         "kind": "video",
         "video": {
@@ -3327,37 +3085,6 @@
           "watchUrl": "https://www.youtube.com/watch?v=iXWSYlAX5Lg",
           "channel": "Y Combinator"
         }
-      },
-      {
-        "id": "6ff348e652c9",
-        "category": "growth",
-        "lang": "en",
-        "title": "Three LLM inflection points in twelve months",
-        "summary": "I gave a keynote at the AI Engineer Code Summit a couple of weeks ago, constructed around the idea that there have been three significant inflection points in the abilities of LLMs and coding agents in the past twelve months. Here's the video of the talk.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://simonwillison.net/2026/Nov/24/llm-inflection-points/",
-        "publishedAt": "2026-11-24T23:02:07+00:00",
-        "subtopics": [
-          "AI & smart tools",
-          "Presentation & speaking",
-          "Behaviour change"
-        ],
-        "sources": [
-          {
-            "name": "Simon Willison",
-            "url": "https://simonwillison.net/2026/Nov/24/llm-inflection-points/",
-            "publishedAt": "2026-11-24T23:02:07+00:00",
-            "tier": 3
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 3.207,
-        "firstSeen": "2026-11-25T01:52:24.422601+00:00",
-        "kind": "article"
       },
       {
         "id": "5d7c86fdb19b",
@@ -3385,7 +3112,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.184,
+        "score": 3.176,
         "firstSeen": "2026-11-06T22:40:05.735370+00:00",
         "kind": "video",
         "video": {
@@ -3423,7 +3150,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.157,
+        "score": 3.149,
         "firstSeen": "2026-11-05T13:55:33.610822+00:00",
         "kind": "video",
         "video": {
@@ -3433,36 +3160,6 @@
           "watchUrl": "https://www.youtube.com/watch?v=u-8KpXcPYCw",
           "channel": "Y Combinator"
         }
-      },
-      {
-        "id": "f796e127a00b",
-        "category": "growth",
-        "lang": "en",
-        "title": "GPT 6.2 Astra Solves a Historical Mystery",
-        "summary": "GPT 6.2 Astra Solves a Historical Mystery Here's an interesting case-study in using GPT-6.2 Astra for historical research, from history professor Mark Humphries: With only minimal prompting, GPT-6.2 Astra was able to autonomously identify the creator of an…",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://simonwillison.net/2026/Nov/24/astra-historical-mystery/",
-        "publishedAt": "2026-11-24T16:53:59+00:00",
-        "subtopics": [
-          "AI & smart tools",
-          "Social skills"
-        ],
-        "sources": [
-          {
-            "name": "Simon Willison",
-            "url": "https://simonwillison.net/2026/Nov/24/astra-historical-mystery/",
-            "publishedAt": "2026-11-24T16:53:59+00:00",
-            "tier": 3
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 3.145,
-        "firstSeen": "2026-11-24T18:33:38.859710+00:00",
-        "kind": "article"
       },
       {
         "id": "b2b96149e382",
@@ -3489,7 +3186,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.137,
+        "score": 3.13,
         "firstSeen": "2026-11-03T13:33:04.792558+00:00",
         "kind": "video",
         "video": {
@@ -3499,6 +3196,37 @@
           "watchUrl": "https://www.youtube.com/watch?v=lqdc1MeyIfs",
           "channel": "Y Combinator"
         }
+      },
+      {
+        "id": "6ff348e652c9",
+        "category": "growth",
+        "lang": "en",
+        "title": "Three LLM inflection points in twelve months",
+        "summary": "I gave a keynote at the AI Engineer Code Summit a couple of weeks ago, constructed around the idea that there have been three significant inflection points in the abilities of LLMs and coding agents in the past twelve months. Here's the video of the talk.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://simonwillison.net/2026/Nov/24/llm-inflection-points/",
+        "publishedAt": "2026-11-24T23:02:07+00:00",
+        "subtopics": [
+          "AI & smart tools",
+          "Presentation & speaking",
+          "Behaviour change"
+        ],
+        "sources": [
+          {
+            "name": "Simon Willison",
+            "url": "https://simonwillison.net/2026/Nov/24/llm-inflection-points/",
+            "publishedAt": "2026-11-24T23:02:07+00:00",
+            "tier": 3
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": false,
+        "score": 3.067,
+        "firstSeen": "2026-11-25T01:52:24.422601+00:00",
+        "kind": "article"
       },
       {
         "id": "945d5d526890",
@@ -3525,7 +3253,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.064,
+        "score": 3.049,
         "firstSeen": "2026-11-27T16:03:13.044839+00:00",
         "kind": "article"
       },
@@ -3554,8 +3282,38 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.062,
+        "score": 3.047,
         "firstSeen": "2026-11-27T16:03:13.044839+00:00",
+        "kind": "article"
+      },
+      {
+        "id": "f796e127a00b",
+        "category": "growth",
+        "lang": "en",
+        "title": "GPT 6.2 Astra Solves a Historical Mystery",
+        "summary": "GPT 6.2 Astra Solves a Historical Mystery Here's an interesting case-study in using GPT-6.2 Astra for historical research, from history professor Mark Humphries: With only minimal prompting, GPT-6.2 Astra was able to autonomously identify the creator of an…",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://simonwillison.net/2026/Nov/24/astra-historical-mystery/",
+        "publishedAt": "2026-11-24T16:53:59+00:00",
+        "subtopics": [
+          "AI & smart tools",
+          "Social skills"
+        ],
+        "sources": [
+          {
+            "name": "Simon Willison",
+            "url": "https://simonwillison.net/2026/Nov/24/astra-historical-mystery/",
+            "publishedAt": "2026-11-24T16:53:59+00:00",
+            "tier": 3
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": false,
+        "score": 3.018,
+        "firstSeen": "2026-11-24T18:33:38.859710+00:00",
         "kind": "article"
       },
       {
@@ -3583,7 +3341,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.031,
+        "score": 2.926,
         "firstSeen": "2026-11-26T16:17:57.340537+00:00",
         "kind": "article"
       },
@@ -3612,7 +3370,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 2.999,
+        "score": 2.901,
         "firstSeen": "2026-11-24T03:45:02.125593+00:00",
         "kind": "article"
       }
@@ -3753,9 +3511,9 @@
     },
     {
       "id": "behavioral-scientist",
-      "ok": true,
-      "items": 10,
-      "error": null
+      "ok": false,
+      "items": 0,
+      "error": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "id": "onefutureuseful",
@@ -3795,9 +3553,9 @@
     }
   ],
   "filteredOut": {
-    "football": 46,
-    "news": 73,
+    "football": 56,
+    "news": 72,
     "medical": 10,
-    "growth": 39
+    "growth": 38
   }
 }
