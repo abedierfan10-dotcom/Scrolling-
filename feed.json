@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T01:01:42.828995+00:00",
+  "generatedAt": "2026-11-30T18:15:32.348269+00:00",
   "windowsDays": {
     "football": 3,
     "news": 7,
@@ -9,7 +9,7 @@
   "tabs": {
     "football": [
       {
-        "id": "e1098a4af2c1",
+        "id": "a7286973d563",
         "category": "football",
         "lang": "en",
         "title": "Raphinha scores hat-trick in five-star Barcelona win",
@@ -29,50 +29,42 @@
             "url": "https://www.bbc.co.uk/sport/football/videos/c804wgpyddzqo?at_medium=RSS&at_campaign=rss",
             "publishedAt": "2026-11-29T20:12:13+00:00",
             "tier": 2
-          },
-          {
-            "name": "Sky Sports",
-            "url": "https://www.skysports.com/football/live-blog/11095/13575723/european-football-news-and-transfers-barcelona-real-madrid-psg-bayern-munich-latest-and-more",
-            "publishedAt": "2026-11-28T21:59:00+00:00",
-            "tier": 2
           }
         ],
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
-        "isNew": false,
-        "score": 15.837,
-        "firstSeen": "2026-10-10T21:05:58.317689+00:00"
+        "isNew": true,
+        "score": 13.895,
+        "firstSeen": "2026-11-30T18:15:32.348269+00:00"
       },
       {
-        "id": "3ef79537d028",
+        "id": "f1d5bc0c4671",
         "category": "football",
         "lang": "en",
-        "title": "European football: Barcelona thrash Deportivo, Dortmund slip to Leverkusen loss",
-        "summary": "Deportivo 1-5 Barcelona, Dortmund 1-2 Leverkusen Como outclass Juventus, Napoli held at Sassuolo Raphinha hit a ⁠second-half hat-trick as Barcelona crushed ⁠ Deportivo A ⁠Coruña ​5-1 at Riazor on Sunday ⁠to move five points clear at ⁠the top of ​La Liga…",
+        "title": "Euro Debrief: Barcelona pull clear as Bellingham sees red",
+        "summary": "",
         "needsSummary": true,
         "readMore": null,
-        "url": "https://www.theguardian.com/football/2026/nov/29/european-football-barcelona-deportivo-juventus-como-napoli-dortmund",
-        "publishedAt": "2026-11-29T23:09:40+00:00",
+        "url": "https://www.skysports.com/football/news/11095/13616418/raphinhas-hat-trick-for-barcelona-jude-bellinghams-red-card-and-abdallah-sima-scoring-five-goals-all-in-the-euro-debrief",
+        "publishedAt": "2026-11-30T09:00:00+00:00",
         "subtopics": [
-          "Barcelona",
-          "La Liga",
-          "Results"
+          "Barcelona"
         ],
         "sources": [
           {
-            "name": "The Guardian",
-            "url": "https://www.theguardian.com/football/2026/nov/29/european-football-barcelona-deportivo-juventus-como-napoli-dortmund",
-            "publishedAt": "2026-11-29T23:09:40+00:00",
+            "name": "Sky Sports",
+            "url": "https://www.skysports.com/football/news/11095/13616418/raphinhas-hat-trick-for-barcelona-jude-bellinghams-red-card-and-abdallah-sima-scoring-five-goals-all-in-the-euro-debrief",
+            "publishedAt": "2026-11-30T09:00:00+00:00",
             "tier": 2
           }
         ],
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
-        "isNew": false,
-        "score": 15.312,
-        "firstSeen": "2026-11-29T23:39:36.226616+00:00"
+        "isNew": true,
+        "score": 11.675,
+        "firstSeen": "2026-11-30T18:15:32.348269+00:00"
       },
       {
         "id": "01fb314d1a95",
@@ -101,8 +93,96 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 9.52,
+        "score": 8.385,
         "firstSeen": "2026-11-29T23:39:36.226616+00:00"
+      },
+      {
+        "id": "fcaccaa9a852",
+        "category": "football",
+        "lang": "en",
+        "title": "The making of Yassir Zabiri: how Racing Santander found La Liga’s latest sensation",
+        "summary": "A chance conversation on a flight to Uruguay, a three-minute video and a loan move to northern Spain has transformed the career of the striker Lounging in his chair and chewing gum like this was no big deal, carton of milk to his right, bottle of Coca-Cola…",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.theguardian.com/football/2026/nov/30/yassir-zabiri-racing-santander-la-liga-striker",
+        "publishedAt": "2026-11-30T17:56:34+00:00",
+        "subtopics": [
+          "La Liga",
+          "Transfers"
+        ],
+        "sources": [
+          {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/football/2026/nov/30/yassir-zabiri-racing-santander-la-liga-striker",
+            "publishedAt": "2026-11-30T17:56:34+00:00",
+            "tier": 2
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": true,
+        "score": 7.967,
+        "firstSeen": "2026-11-30T18:15:32.348269+00:00",
+        "transfer": "REPORTED"
+      },
+      {
+        "id": "e0d0b285b705",
+        "category": "football",
+        "lang": "en",
+        "title": "Meet the former shoe salesman who is inspiring Serie A’s surprise package",
+        "summary": "Massimiliano Alvini used to plan sales trips so he could watch Italy’s best coaches and now his free-scoring Frosinone side are a revelation All eyes have been on Rome in Serie A this season . With a third of the campaign behind us, the top two teams in the…",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.theguardian.com/football/2026/nov/30/frosinone-massimiliano-alvini-serie-a",
+        "publishedAt": "2026-11-30T12:56:48+00:00",
+        "subtopics": [
+          "Serie A",
+          "Results"
+        ],
+        "sources": [
+          {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/football/2026/nov/30/frosinone-massimiliano-alvini-serie-a",
+            "publishedAt": "2026-11-30T12:56:48+00:00",
+            "tier": 2
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": true,
+        "score": 6.495,
+        "firstSeen": "2026-11-30T18:15:32.348269+00:00"
+      },
+      {
+        "id": "d6bb2e0f1fcf",
+        "category": "football",
+        "lang": "en",
+        "title": "Man City contact Pro Ref over five incidents in Arsenal draw",
+        "summary": "Manchester City ask for an explanation over five incidents during Sunday's draw with Arsenal in a letter to the Premier League referees' body.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.bbc.co.uk/sport/football/articles/c68x019reje4o?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-11-30T18:08:40+00:00",
+        "subtopics": [
+          "Premier League",
+          "Results"
+        ],
+        "sources": [
+          {
+            "name": "BBC Sport",
+            "url": "https://www.bbc.co.uk/sport/football/articles/c68x019reje4o?at_medium=RSS&at_campaign=rss",
+            "publishedAt": "2026-11-30T18:08:40+00:00",
+            "tier": 2
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": true,
+        "score": 6.488,
+        "firstSeen": "2026-11-30T18:15:32.348269+00:00"
       },
       {
         "id": "b2ccf1b0638d",
@@ -130,36 +210,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 7.685,
-        "firstSeen": "2026-11-29T23:39:36.226616+00:00"
-      },
-      {
-        "id": "bbec6550f997",
-        "category": "football",
-        "lang": "en",
-        "title": "Man City denied late penalty by VAR in stormy draw with Arsenal",
-        "summary": "Manchester City were controversially denied a stoppage-time penalty in an incident-packed 2-2 draw with Premier League leaders Arsenal at the Emirates Stadium.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.skysports.com/football/arsenal-vs-manchester-city/report/559554",
-        "publishedAt": "2026-11-29T18:15:00+00:00",
-        "subtopics": [
-          "Premier League",
-          "Results"
-        ],
-        "sources": [
-          {
-            "name": "Sky Sports",
-            "url": "https://www.skysports.com/football/arsenal-vs-manchester-city/report/559554",
-            "publishedAt": "2026-11-29T18:15:00+00:00",
-            "tier": 2
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 7.371,
+        "score": 6.476,
         "firstSeen": "2026-11-29T23:39:36.226616+00:00"
       },
       {
@@ -188,14 +239,14 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 7.225,
+        "score": 6.223,
         "firstSeen": "2026-11-29T23:39:36.226616+00:00"
       },
       {
         "id": "d9d37e9b14ee",
         "category": "football",
         "lang": "en",
-        "title": "Brillliant Bournemouth make it 11 wins in a row after Kluivert strikes at Fulham",
+        "title": "Brilliant Bournemouth make it 11 wins in a row after Kluivert strikes at Fulham",
         "summary": "Marco Rose knows his Bournemouth side will get “no trophy” for being Europe’s most in-form side after they extended their winning run to 11 in all competitions with victory at Fulham. That, combined with Real Madrid’s defeat by Alavés on Saturday, ending…",
         "needsSummary": true,
         "readMore": null,
@@ -217,7 +268,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 7.215,
+        "score": 6.218,
         "firstSeen": "2026-11-29T23:39:36.226616+00:00"
       },
       {
@@ -246,78 +297,37 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 7.132,
+        "score": 6.172,
         "firstSeen": "2026-11-29T15:57:49.962411+00:00"
       },
       {
-        "id": "9f20f6d1df72",
+        "id": "5497f9bba26e",
         "category": "football",
         "lang": "en",
-        "title": "Arsenal and Man City play out controversy-filled draw",
-        "summary": "Jurrien Timber grabs a late equaliser for Arsenal as they share the spoils with Man City in match featuring VAR involvement in several key decisions.",
+        "title": "Hamburg ‘zombie’ Mario Vuskovic finally returns from doping ban to deny Bayern",
+        "summary": "Croatian defender spent four years out after testing positive for EPO and said the Bayern game was biggest of his life As the final whistle went an overwhelming wave of tiredness, relief and happiness washed over Mario Vuskovic. That might be considered…",
         "needsSummary": true,
         "readMore": null,
-        "url": "https://www.bbc.co.uk/sport/football/videos/cwlym43dxnj7o?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-11-29T20:00:10+00:00",
+        "url": "https://www.theguardian.com/football/2026/nov/30/bundesliga-hamburg-mario-vuskovic-doping-ban-return-bayern-munich",
+        "publishedAt": "2026-11-30T13:25:23+00:00",
         "subtopics": [
-          "Premier League",
+          "Bundesliga",
           "Results"
         ],
         "sources": [
           {
-            "name": "BBC Sport",
-            "url": "https://www.bbc.co.uk/sport/football/videos/cwlym43dxnj7o?at_medium=RSS&at_campaign=rss",
-            "publishedAt": "2026-11-29T20:00:10+00:00",
-            "tier": 2
-          },
-          {
-            "name": "Sky Sports",
-            "url": "https://www.skysports.com/watch/video/13618142/arsenal-2-2-man-city-premier-league-highlights",
-            "publishedAt": "2026-11-29T18:53:00+00:00",
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/football/2026/nov/30/bundesliga-hamburg-mario-vuskovic-doping-ban-return-bayern-munich",
+            "publishedAt": "2026-11-30T13:25:23+00:00",
             "tier": 2
           }
         ],
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
-        "isNew": false,
-        "score": 6.82,
-        "firstSeen": "2026-11-29T23:39:36.226616+00:00"
-      },
-      {
-        "id": "f633d01823c2",
-        "category": "football",
-        "lang": "en",
-        "title": "Maddison stars in Spurs victory over 10-man Sunderland",
-        "summary": "James Maddison scores twice, including a goal directly from a corner, as Spurs defeat a struggling Sunderland were down to10 men for much of the game following Thomas Meunier's straight red card.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.bbc.co.uk/sport/football/videos/cmn0d262047zo?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-11-29T20:00:07+00:00",
-        "subtopics": [
-          "Premier League",
-          "Results"
-        ],
-        "sources": [
-          {
-            "name": "BBC Sport",
-            "url": "https://www.bbc.co.uk/sport/football/videos/cmn0d262047zo?at_medium=RSS&at_campaign=rss",
-            "publishedAt": "2026-11-29T20:00:07+00:00",
-            "tier": 2
-          },
-          {
-            "name": "Sky Sports",
-            "url": "https://www.skysports.com/watch/video/13618024/sunderland-0-2-spurs-premier-league-highlights",
-            "publishedAt": "2026-11-29T16:09:00+00:00",
-            "tier": 2
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 6.82,
-        "firstSeen": "2026-11-29T23:39:36.226616+00:00"
+        "isNew": true,
+        "score": 6.036,
+        "firstSeen": "2026-11-30T18:15:32.348269+00:00"
       },
       {
         "id": "6c90241239ee",
@@ -345,28 +355,28 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.198,
+        "score": 5.658,
         "firstSeen": "2026-11-28T23:18:21.935088+00:00"
       },
       {
-        "id": "8707965936bf",
+        "id": "7630308f20e1",
         "category": "football",
         "lang": "en",
-        "title": "Elliot Anderson says Arsenal ‘protected’ by officials after City denied late penalty",
-        "summary": "Midfielder fumes after ‘blatant’ handball Manchester City demand ‘full explanation’ Manchester City have demanded a “full explanation” from Pro Ref for several “key decisions” after they were denied a late penalty in a pulsating draw against Arsenal, with…",
+        "title": "Sutton's predictions v Radio 1 DJ Jack Saunders",
+        "summary": "BBC Sport football expert Chris Sutton takes on Radio 1 DJ Jack Saunders, plus the BBC readers and AI, with his predictions for the midweek Premier League fixtures.",
         "needsSummary": true,
         "readMore": null,
-        "url": "https://www.theguardian.com/football/2026/nov/29/elliot-anderson-says-arsenal-protected-by-officials-after-manchester-city-denied-late-penalty",
-        "publishedAt": "2026-11-29T21:20:44+00:00",
+        "url": "https://www.bbc.co.uk/sport/football/articles/c6j9mvprw0r7o?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-11-30T13:47:22+00:00",
         "subtopics": [
           "Premier League",
-          "Results"
+          "Upcoming"
         ],
         "sources": [
           {
-            "name": "The Guardian",
-            "url": "https://www.theguardian.com/football/2026/nov/29/elliot-anderson-says-arsenal-protected-by-officials-after-manchester-city-denied-late-penalty",
-            "publishedAt": "2026-11-29T21:20:44+00:00",
+            "name": "BBC Sport",
+            "url": "https://www.bbc.co.uk/sport/football/articles/c6j9mvprw0r7o?at_medium=RSS&at_campaign=rss",
+            "publishedAt": "2026-11-30T13:47:22+00:00",
             "tier": 2
           }
         ],
@@ -374,67 +384,37 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": true,
-        "score": 6.14,
-        "firstSeen": "2026-11-30T01:01:42.828995+00:00"
+        "score": 5.569,
+        "firstSeen": "2026-11-30T18:15:32.348269+00:00"
       },
       {
-        "id": "531e4e863dbb",
+        "id": "42898ddc20e9",
         "category": "football",
         "lang": "en",
-        "title": "European football: Kimmich red card for hair pull in goalless draw caps Bayern’s bad week",
-        "summary": "Munich captain sent off in 0-0 draw at Hamburg Lazio beat Torino to maintain Serie A title charge Bayern Munich were held to a scoreless draw at Hamburg in the Bundesliga on Saturday, with their captain, Joshua Kimmich, sent off in the first half for a hair…",
+        "title": "In-form McBurnie leading 'surprise package' Hull's rise",
+        "summary": "BBC Sport explores the revival of Oli McBurnie, who scored again on Sunday to help Hull City continue their surprising climb up the Premier League table.",
         "needsSummary": true,
         "readMore": null,
-        "url": "https://www.theguardian.com/football/2026/nov/28/european-football-hamburg-bayern-munich-lazio-inter-real-madrid-psg",
-        "publishedAt": "2026-11-28T19:59:41+00:00",
-        "subtopics": [
-          "Bundesliga",
-          "Serie A",
-          "Results"
-        ],
-        "sources": [
-          {
-            "name": "The Guardian",
-            "url": "https://www.theguardian.com/football/2026/nov/28/european-football-hamburg-bayern-munich-lazio-inter-real-madrid-psg",
-            "publishedAt": "2026-11-28T19:59:41+00:00",
-            "tier": 2
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 6.095,
-        "firstSeen": "2026-11-28T23:18:21.935088+00:00"
-      },
-      {
-        "id": "ecd2d350df1f",
-        "category": "football",
-        "lang": "en",
-        "title": "Bournemouth continue incredible run with win at Fulham",
-        "summary": "Bournemouth extend their Premier League win streak to six games following tight affair against Fulham, with substitute Justin Kluivert scoring the winner before seeing red.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.bbc.co.uk/sport/football/videos/c6808dzdny75o?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-11-29T20:00:05+00:00",
+        "url": "https://www.bbc.co.uk/sport/football/articles/ckreg5er8l0po?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-11-30T07:37:15+00:00",
         "subtopics": [
           "Premier League",
-          "Results"
+          "Tables"
         ],
         "sources": [
           {
             "name": "BBC Sport",
-            "url": "https://www.bbc.co.uk/sport/football/videos/c6808dzdny75o?at_medium=RSS&at_campaign=rss",
-            "publishedAt": "2026-11-29T20:00:05+00:00",
+            "url": "https://www.bbc.co.uk/sport/football/articles/ckreg5er8l0po?at_medium=RSS&at_campaign=rss",
+            "publishedAt": "2026-11-30T07:37:15+00:00",
             "tier": 2
           }
         ],
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
-        "isNew": false,
-        "score": 6.019,
-        "firstSeen": "2026-11-29T23:39:36.226616+00:00"
+        "isNew": true,
+        "score": 5.073,
+        "firstSeen": "2026-11-30T18:15:32.348269+00:00"
       },
       {
         "id": "80fe36883b49",
@@ -462,212 +442,8 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.763,
+        "score": 4.744,
         "firstSeen": "2026-11-29T23:39:36.226616+00:00"
-      },
-      {
-        "id": "8dd28ce4d8a1",
-        "category": "football",
-        "lang": "en",
-        "title": "Rose delights in 'remarkable' Bournemouth winning run",
-        "summary": "Bournemouth head coach Marco Rose highlights the \"quality\" and \"togetherness\" of his side in their sixth successive victory in the Premier League, this time defeating Fulham at Craven Cottage.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.bbc.co.uk/sport/football/videos/c39w9yzx1dj7o?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-11-29T16:48:06+00:00",
-        "subtopics": [
-          "Premier League",
-          "Results"
-        ],
-        "sources": [
-          {
-            "name": "BBC Sport",
-            "url": "https://www.bbc.co.uk/sport/football/videos/c39w9yzx1dj7o?at_medium=RSS&at_campaign=rss",
-            "publishedAt": "2026-11-29T16:48:06+00:00",
-            "tier": 2
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 5.755,
-        "firstSeen": "2026-11-29T23:39:36.226616+00:00"
-      },
-      {
-        "id": "bb5eaf89d56e",
-        "category": "football",
-        "lang": "en",
-        "title": "Bournemouth defeat Fulham to claim eleventh win in a row despite late red",
-        "summary": "FREE TO WATCH: Highlights from Fulham’s match against Bournemouth in the Premier League.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.skysports.com/watch/video/13618046/fulham-1-2-bournemouth-premier-league-highlights",
-        "publishedAt": "2026-11-29T16:31:00+00:00",
-        "subtopics": [
-          "Premier League",
-          "Results"
-        ],
-        "sources": [
-          {
-            "name": "Sky Sports",
-            "url": "https://www.skysports.com/watch/video/13618046/fulham-1-2-bournemouth-premier-league-highlights",
-            "publishedAt": "2026-11-29T16:31:00+00:00",
-            "tier": 2
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 5.732,
-        "firstSeen": "2026-11-29T23:39:36.226616+00:00"
-      },
-      {
-        "id": "01c04146fb76",
-        "category": "football",
-        "lang": "en",
-        "title": "Important win for Newcastle as Brighton's unbeaten home record ends",
-        "summary": "FREE TO WATCH: Highlights from the Premier League match between Brighton and Newcastle United.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.skysports.com/watch/video/13618031/brighton-0-1-newcastle-premier-league-highlights",
-        "publishedAt": "2026-11-29T16:14:00+00:00",
-        "subtopics": [
-          "Premier League",
-          "Results"
-        ],
-        "sources": [
-          {
-            "name": "Sky Sports",
-            "url": "https://www.skysports.com/watch/video/13618031/brighton-0-1-newcastle-premier-league-highlights",
-            "publishedAt": "2026-11-29T16:14:00+00:00",
-            "tier": 2
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 5.711,
-        "firstSeen": "2026-11-29T23:39:36.226616+00:00"
-      },
-      {
-        "id": "8705632841bb",
-        "category": "football",
-        "lang": "en",
-        "title": "Tarik Muharemovic: ‘Dad is at every Leeds game. I sometimes hear him shouting from the stands’",
-        "summary": "Bosnia centre-half on learning from Chiellini and Bonucci, his club’s European ambitions and the debt he owes his refugee parents Tarik Muharemovic is proving one of the best signings of this Premier League season and there will be special resonance when his…",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.theguardian.com/football/2026/nov/27/tarik-muharemovic-leeds-bosnia-dad-parents",
-        "publishedAt": "2026-11-27T09:57:44+00:00",
-        "subtopics": [
-          "Premier League",
-          "Transfers"
-        ],
-        "sources": [
-          {
-            "name": "The Guardian",
-            "url": "https://www.theguardian.com/football/2026/nov/27/tarik-muharemovic-leeds-bosnia-dad-parents",
-            "publishedAt": "2026-11-27T09:57:44+00:00",
-            "tier": 2
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 5.336,
-        "firstSeen": "2026-11-27T16:03:13.044839+00:00",
-        "transfer": "RUMOUR"
-      },
-      {
-        "id": "da40a3f6c421",
-        "category": "football",
-        "lang": "en",
-        "title": "How 'clever' Damsgaard picked apart Man Utd",
-        "summary": "Danny Murphy and Kasper Schmeichel break down the starring role Mikkel Damsgaard played for Brentford in their 4-0 win at Manchester United in the Premier League.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.bbc.co.uk/sport/football/videos/crlyeqw8ve0lo?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-11-29T00:02:01+00:00",
-        "subtopics": [
-          "Premier League",
-          "Results"
-        ],
-        "sources": [
-          {
-            "name": "BBC Sport",
-            "url": "https://www.bbc.co.uk/sport/football/videos/crlyeqw8ve0lo?at_medium=RSS&at_campaign=rss",
-            "publishedAt": "2026-11-29T00:02:01+00:00",
-            "tier": 2
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 4.76,
-        "firstSeen": "2026-11-29T00:11:05.325072+00:00"
-      },
-      {
-        "id": "b63a87beae37",
-        "category": "football",
-        "lang": "en",
-        "title": "Pochettino's Man Utd in crisis after Brentford battering",
-        "summary": "Manchester United lose back-to-back league games by four goals after being thumped by Brentford in Mauricio Pochettino's first Premier League game in charge at Old Trafford.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.bbc.co.uk/sport/football/videos/ckj05yl2lzgmo?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-11-28T20:00:15+00:00",
-        "subtopics": [
-          "Premier League",
-          "Results"
-        ],
-        "sources": [
-          {
-            "name": "BBC Sport",
-            "url": "https://www.bbc.co.uk/sport/football/videos/ckj05yl2lzgmo?at_medium=RSS&at_campaign=rss",
-            "publishedAt": "2026-11-28T20:00:15+00:00",
-            "tier": 2
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 4.595,
-        "firstSeen": "2026-11-28T23:18:21.935088+00:00"
-      },
-      {
-        "id": "b83a1f7f772a",
-        "category": "football",
-        "lang": "en",
-        "title": "Sean Longstaff double fires Leeds past overwhelmed Coventry",
-        "summary": "Leeds are becoming the poster boys of evolutionary progress in the Premier League. In their second season back in the top flight, they sit sixth after almost a third of the season, having made light work of a meek Coventry.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.theguardian.com/football/2026/nov/28/leeds-coventry-premier-league-match-report",
-        "publishedAt": "2026-11-28T16:54:51+00:00",
-        "subtopics": [
-          "Premier League",
-          "Results"
-        ],
-        "sources": [
-          {
-            "name": "The Guardian",
-            "url": "https://www.theguardian.com/football/2026/nov/28/leeds-coventry-premier-league-match-report",
-            "publishedAt": "2026-11-28T16:54:51+00:00",
-            "tier": 2
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 4.484,
-        "firstSeen": "2026-11-28T23:18:21.935088+00:00"
       },
       {
         "id": "864fff88b929",
@@ -695,11 +471,174 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.548,
+        "score": 3.076,
         "firstSeen": "2026-11-28T23:18:21.935088+00:00"
       }
     ],
     "news": [
+      {
+        "id": "88a4b44b0f8c",
+        "category": "news",
+        "lang": "de",
+        "title": "Marktbericht: DAX kann Plus nicht halten",
+        "summary": "Mit einem ruhigen Handelstag verabschiedet sich der DAX von einem spektakulären Börsenmonat. Trotz einer weiter sinkenden Inflation driftete der Leitindex leicht ins Minus.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-geldanlage-inflation-102.html",
+        "publishedAt": "2026-11-30T17:08:36+00:00",
+        "subtopics": [
+          "Germany",
+          "Economy"
+        ],
+        "sources": [
+          {
+            "name": "Tagesschau",
+            "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-geldanlage-inflation-102.html",
+            "publishedAt": "2026-11-30T17:08:36+00:00",
+            "tier": 1
+          },
+          {
+            "name": "Tagesschau",
+            "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-geldanlage-inflation-102.html",
+            "publishedAt": "2026-11-30T17:08:36+00:00",
+            "tier": 1
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": true,
+        "score": 7.951,
+        "firstSeen": "2026-11-30T18:15:32.348269+00:00"
+      },
+      {
+        "id": "0d21916880da",
+        "category": "news",
+        "lang": "de",
+        "title": "Die Rente wird zu einer Frage des Vertrauens",
+        "summary": "Im Rentenstreit vertrauen sich die Koalitionspartner kaum noch - nicht mal auf Zahlen können sie sich einigen. Am Abend berät Arbeitsminister Schweitzer mit führenden Unionsvertretern im Kanzleramt.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.tagesschau.de/inland/innenpolitik/rente-spd-union-100.html",
+        "publishedAt": "2026-11-30T17:00:15+00:00",
+        "subtopics": [
+          "Germany",
+          "Government"
+        ],
+        "sources": [
+          {
+            "name": "Tagesschau",
+            "url": "https://www.tagesschau.de/inland/innenpolitik/rente-spd-union-100.html",
+            "publishedAt": "2026-11-30T17:00:15+00:00",
+            "tier": 1
+          },
+          {
+            "name": "Tagesschau",
+            "url": "https://www.tagesschau.de/inland/innenpolitik/rente-spd-union-100.html",
+            "publishedAt": "2026-11-30T17:00:15+00:00",
+            "tier": 1
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": true,
+        "score": 7.945,
+        "firstSeen": "2026-11-30T18:15:32.348269+00:00"
+      },
+      {
+        "id": "5ec5b218c0b7",
+        "category": "news",
+        "lang": "de",
+        "title": "Sachsen-Anhalt: SPD, Linke und Grüne planen Protest gegen Siegmund-Wahl",
+        "summary": "Am 8. Dezember könnte in Sachsen-Anhalt der erste AfD-Ministerpräsident gewählt werden.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.tagesschau.de/inland/protest-gegen-siegmund-wahl-in-sachsen-anhalt-100.html",
+        "publishedAt": "2026-11-30T09:45:51+00:00",
+        "subtopics": [
+          "Germany",
+          "Elections"
+        ],
+        "sources": [
+          {
+            "name": "Tagesschau",
+            "url": "https://www.tagesschau.de/inland/protest-gegen-siegmund-wahl-in-sachsen-anhalt-100.html",
+            "publishedAt": "2026-11-30T09:45:51+00:00",
+            "tier": 1
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": true,
+        "score": 7.644,
+        "firstSeen": "2026-11-30T18:15:32.348269+00:00"
+      },
+      {
+        "id": "ce652fa6043a",
+        "category": "news",
+        "lang": "de",
+        "title": "Update Wirtschaft vom 30.11.2026",
+        "summary": "Wirtschaft vor acht vom 26.11.2026",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.tagesschau.de/multimedia/sendung/tagesschau24/boerselive/video-1692366.html",
+        "publishedAt": "2026-11-30T09:01:48+00:00",
+        "subtopics": [
+          "Germany",
+          "Economy"
+        ],
+        "sources": [
+          {
+            "name": "Tagesschau",
+            "url": "https://www.tagesschau.de/multimedia/sendung/tagesschau24/boerselive/video-1692366.html",
+            "publishedAt": "2026-11-30T09:01:48+00:00",
+            "tier": 1
+          },
+          {
+            "name": "Tagesschau",
+            "url": "https://www.tagesschau.de/video/video-1690646.html",
+            "publishedAt": "2026-11-26T19:23:55+00:00",
+            "tier": 1
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": true,
+        "score": 7.615,
+        "firstSeen": "2026-11-30T18:15:32.348269+00:00"
+      },
+      {
+        "id": "7774013a4177",
+        "category": "news",
+        "lang": "de",
+        "title": "Ausbau der Häfen: Nordländer fordern deutlich mehr Geld vom Bund",
+        "summary": "Beim Hafendialog in Hannover betonten Minister der Nordländer die Bedeutung der Häfen für Energiewende und Verteidigung.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.ndr.de/nachrichten/info/ausbau-der-haefen-nordlaender-fordern-deutlich-mehr-geld-vom-bund,hafenentwicklungsdialog-100.html",
+        "publishedAt": "2026-11-30T15:34:38+00:00",
+        "subtopics": [
+          "Hamburg",
+          "Government"
+        ],
+        "sources": [
+          {
+            "name": "NDR",
+            "url": "https://www.ndr.de/nachrichten/info/ausbau-der-haefen-nordlaender-fordern-deutlich-mehr-geld-vom-bund,hafenentwicklungsdialog-100.html",
+            "publishedAt": "2026-11-30T15:34:38+00:00",
+            "tier": 1
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": true,
+        "score": 7.483,
+        "firstSeen": "2026-11-30T18:15:32.348269+00:00"
+      },
       {
         "id": "c2f52d23130c",
         "category": "news",
@@ -726,7 +665,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 7.347,
+        "score": 6.725,
         "firstSeen": "2026-11-29T23:39:36.226616+00:00"
       },
       {
@@ -761,65 +700,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 7.211,
-        "firstSeen": "2026-11-29T14:58:35.791518+00:00"
-      },
-      {
-        "id": "842c374042ce",
-        "category": "news",
-        "lang": "de",
-        "title": "Betteln in Hamburgs Nahverkehr: Beschwerden häufen sich",
-        "summary": "Die Strafe von 40 Euro wurde im laufenden Jahr rund 3.400 Mal verhängt. Doch nur ein Bruchteil der Menschen hat bezahlt.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.ndr.de/nachrichten/hamburg/betteln-in-hamburgs-nahverkehr-beschwerden-haeufen-sich,betteln-102.html",
-        "publishedAt": "2026-11-29T14:22:16+00:00",
-        "subtopics": [
-          "Hamburg",
-          "Markets"
-        ],
-        "sources": [
-          {
-            "name": "NDR",
-            "url": "https://www.ndr.de/nachrichten/hamburg/betteln-in-hamburgs-nahverkehr-beschwerden-haeufen-sich,betteln-102.html",
-            "publishedAt": "2026-11-29T14:22:16+00:00",
-            "tier": 1
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 7.16,
-        "firstSeen": "2026-11-29T14:58:35.791518+00:00"
-      },
-      {
-        "id": "dcf7b5b27d35",
-        "category": "news",
-        "lang": "de",
-        "title": "Schauspieler Oscar Hoppe mit Boy-Gobert-Preis ausgezeichnet",
-        "summary": "Der Schauspieler hat im Thalia-Theater die mit 10.000 Euro dotierte Auszeichnung der Körberstiftung erhalten. Seine Bühnenpräsenz sei magnetisierend, begründete die Jury ihre Entscheidung.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.ndr.de/nachrichten/hamburg/schauspieler-oscar-hoppe-mit-boy-gobert-preis-ausgezeichnet,kurzehh-5036.html",
-        "publishedAt": "2026-11-29T14:16:02+00:00",
-        "subtopics": [
-          "Hamburg",
-          "Markets"
-        ],
-        "sources": [
-          {
-            "name": "NDR",
-            "url": "https://www.ndr.de/nachrichten/hamburg/schauspieler-oscar-hoppe-mit-boy-gobert-preis-ausgezeichnet,kurzehh-5036.html",
-            "publishedAt": "2026-11-29T14:16:02+00:00",
-            "tier": 1
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 7.156,
+        "score": 6.711,
         "firstSeen": "2026-11-29T14:58:35.791518+00:00"
       },
       {
@@ -848,7 +729,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.884,
+        "score": 6.458,
         "firstSeen": "2026-11-28T23:18:21.935088+00:00"
       },
       {
@@ -883,73 +764,67 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.799,
+        "score": 6.392,
         "firstSeen": "2026-11-28T01:01:11.902869+00:00"
       },
       {
-        "id": "64b26d17e864",
+        "id": "a489e837936a",
         "category": "news",
         "lang": "de",
-        "title": "\"Grausam\": St. Pauli gibt Auswärtsdreier in Dresden spät aus der Hand",
-        "summary": "In einem Zweitliga-Krimi war der Kiezclub die bessere Mannschaft und sah bereits wie der verdiente Sieger aus, wurde in der Nachspielzeit aber brutal bestraft.",
+        "title": "Treibstoffkrise in Malawi: Kaum Geld - und dann der Iran-Krieg",
+        "summary": "Malawi leidet unter einer extremen Treibstoffkrise. Die fragile Wirtschaft hängt vom Tabakexport ab - zu schwachen Deviseneinnahmen kommt die Situation an der Straße von Hormus hinzu.",
         "needsSummary": true,
         "readMore": null,
-        "url": "https://www.ndr.de/sport/fussball/drama-in-dresden-fc-st-pauli-gibt-auswaertsdreier-spaet-aus-der-hand,pauli-730.html",
-        "publishedAt": "2026-11-28T14:20:25+00:00",
+        "url": "https://www.tagesschau.de/ausland/afrika/malawi-treibstoffkrise-100.html",
+        "publishedAt": "2026-11-28T03:34:41+00:00",
         "subtopics": [
-          "Hamburg",
+          "Iran",
+          "Germany",
           "Conflict"
         ],
         "sources": [
           {
-            "name": "NDR",
-            "url": "https://www.ndr.de/sport/fussball/drama-in-dresden-fc-st-pauli-gibt-auswaertsdreier-spaet-aus-der-hand,pauli-730.html",
-            "publishedAt": "2026-11-28T14:20:25+00:00",
+            "name": "Tagesschau",
+            "url": "https://www.tagesschau.de/ausland/afrika/malawi-treibstoffkrise-100.html",
+            "publishedAt": "2026-11-28T03:34:41+00:00",
             "tier": 1
           }
         ],
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
-        "isNew": false,
-        "score": 6.39,
-        "firstSeen": "2026-11-28T14:58:39.492873+00:00"
+        "isNew": true,
+        "score": 6.18,
+        "firstSeen": "2026-11-30T18:15:32.348269+00:00"
       },
       {
-        "id": "c09635db1190",
+        "id": "5ffe7894e2c6",
         "category": "news",
         "lang": "de",
-        "title": "Marktbericht: Schnäppchenjagd an der Börse",
-        "summary": "Dank starker US-Börsen am Black Friday kann auch der DAX seine Erholung fortsetzen. Nach einer tiefroten Vorwoche geht er am Ende versöhnlich ins Wochenende.",
+        "title": "Massaker im Wald von Rumbula 1941: 25.000 Juden getötet",
+        "summary": "Ab dem 30. November 1941 töten die Nazis mindestens 25.000 Juden aus dem Rigaer Ghetto.",
         "needsSummary": true,
         "readMore": null,
-        "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-geldanlage-176.html",
-        "publishedAt": "2026-11-27T17:30:38+00:00",
+        "url": "https://www.ndr.de/geschichte/chronologie/raeumung-des-ghettos-riga-1941-nazis-toeten-25000-juden,rigaerghetto100.html",
+        "publishedAt": "2026-11-30T04:00:00+00:00",
         "subtopics": [
-          "US",
-          "Germany",
-          "Markets"
+          "Hamburg",
+          "Law & Policy"
         ],
         "sources": [
           {
-            "name": "Tagesschau",
-            "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-geldanlage-176.html",
-            "publishedAt": "2026-11-27T17:30:38+00:00",
-            "tier": 1
-          },
-          {
-            "name": "Tagesschau",
-            "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-geldanlage-176.html",
-            "publishedAt": "2026-11-27T17:30:38+00:00",
+            "name": "NDR",
+            "url": "https://www.ndr.de/geschichte/chronologie/raeumung-des-ghettos-riga-1941-nazis-toeten-25000-juden,rigaerghetto100.html",
+            "publishedAt": "2026-11-30T04:00:00+00:00",
             "tier": 1
           }
         ],
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
-        "isNew": false,
-        "score": 6.313,
-        "firstSeen": "2026-11-27T16:03:13.044839+00:00"
+        "isNew": true,
+        "score": 6.026,
+        "firstSeen": "2026-11-30T18:15:32.348269+00:00"
       },
       {
         "id": "806994ecabaa",
@@ -983,7 +858,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.294,
+        "score": 6.001,
         "firstSeen": "2026-11-27T16:03:13.044839+00:00"
       },
       {
@@ -1018,7 +893,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.245,
+        "score": 5.963,
         "firstSeen": "2026-11-27T16:03:13.044839+00:00"
       },
       {
@@ -1041,19 +916,13 @@
             "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktbericht-anthropic-ipo-ki-100.html",
             "publishedAt": "2026-11-27T13:44:03+00:00",
             "tier": 1
-          },
-          {
-            "name": "Tagesschau",
-            "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktbericht-anthropic-ipo-ki-100.html",
-            "publishedAt": "2026-11-27T13:44:03+00:00",
-            "tier": 1
           }
         ],
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.241,
+        "score": 5.961,
         "firstSeen": "2026-11-27T16:03:13.044839+00:00"
       },
       {
@@ -1089,7 +958,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.234,
+        "score": 5.955,
         "firstSeen": "2026-11-27T16:03:13.044839+00:00"
       },
       {
@@ -1124,7 +993,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.195,
+        "score": 5.925,
         "firstSeen": "2026-11-27T01:26:56.355304+00:00"
       },
       {
@@ -1159,7 +1028,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.195,
+        "score": 5.925,
         "firstSeen": "2026-11-27T16:03:13.044839+00:00"
       },
       {
@@ -1188,7 +1057,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.194,
+        "score": 5.924,
         "firstSeen": "2026-11-27T16:03:13.044839+00:00"
       },
       {
@@ -1217,72 +1086,37 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.174,
+        "score": 5.908,
         "firstSeen": "2026-11-27T16:03:13.044839+00:00"
       },
       {
-        "id": "23eae8785b60",
+        "id": "19f1e10310d8",
         "category": "news",
         "lang": "de",
-        "title": "Freundschaft vor Familie: Was jungen Menschen in der Krise hilft",
-        "summary": "Eine #NDRfragt-Umfrage zur mentalen Gesundheit zeigt, was Kinder und Jugendliche stresst und stärkt - und was Generationen denken.",
+        "title": "Sparkurs in Hamburg: Wo Rot-Grün nachsteuern will",
+        "summary": "Trotz massiver Proteste zum Beispiel im Bildungsbereich halten SPD und Grüne an ihren Sparplänen fest. Die Nachbesserungen fallen klein aus.",
         "needsSummary": true,
         "readMore": null,
-        "url": "https://www.ndr.de/ndrfragt/freundschaft-vor-familie-was-jungen-menschen-in-der-krise-hilft,mentalegesundheit-112.html",
-        "publishedAt": "2026-11-28T05:00:00+00:00",
+        "url": "https://www.ndr.de/nachrichten/hamburg/sparplaene-in-hamburg-wo-rot-gruen-nachsteuern-will,doppelhaushalt-106.html",
+        "publishedAt": "2026-11-30T18:10:11+00:00",
         "subtopics": [
           "Hamburg",
-          "Elections"
+          "Protests"
         ],
         "sources": [
           {
             "name": "NDR",
-            "url": "https://www.ndr.de/ndrfragt/freundschaft-vor-familie-was-jungen-menschen-in-der-krise-hilft,mentalegesundheit-112.html",
-            "publishedAt": "2026-11-28T05:00:00+00:00",
+            "url": "https://www.ndr.de/nachrichten/hamburg/sparplaene-in-hamburg-wo-rot-gruen-nachsteuern-will,doppelhaushalt-106.html",
+            "publishedAt": "2026-11-30T18:10:11+00:00",
             "tier": 1
           }
         ],
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
-        "isNew": false,
-        "score": 6.158,
-        "firstSeen": "2026-11-28T14:58:39.492873+00:00"
-      },
-      {
-        "id": "f870f3b52038",
-        "category": "news",
-        "lang": "de",
-        "title": "Update Wirtschaft vom 27.11.2026",
-        "summary": "Wirtschaft vor acht vom 26.11.2026",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.tagesschau.de/multimedia/sendung/tagesschau24/boerselive/video-1690782.html",
-        "publishedAt": "2026-11-27T08:54:06+00:00",
-        "subtopics": [
-          "Germany",
-          "Economy"
-        ],
-        "sources": [
-          {
-            "name": "Tagesschau",
-            "url": "https://www.tagesschau.de/multimedia/sendung/tagesschau24/boerselive/video-1690782.html",
-            "publishedAt": "2026-11-27T08:54:06+00:00",
-            "tier": 1
-          },
-          {
-            "name": "Tagesschau",
-            "url": "https://www.tagesschau.de/video/video-1690646.html",
-            "publishedAt": "2026-11-26T19:23:55+00:00",
-            "tier": 1
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 6.155,
-        "firstSeen": "2026-11-27T16:03:13.044839+00:00"
+        "isNew": true,
+        "score": 5.896,
+        "firstSeen": "2026-11-30T18:15:32.348269+00:00"
       },
       {
         "id": "1c352b90ff59",
@@ -1316,7 +1150,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.12,
+        "score": 5.867,
         "firstSeen": "2026-11-27T16:03:13.044839+00:00"
       },
       {
@@ -1351,68 +1185,8 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.078,
+        "score": 5.834,
         "firstSeen": "2026-11-27T16:03:13.044839+00:00"
-      },
-      {
-        "id": "a545e2c825e9",
-        "category": "news",
-        "lang": "de",
-        "title": "Merz verkündet vorzeitiges Ende des EU-Sondergipfels",
-        "summary": "Die Vorstellungen unter den 27 Staats- und Regierungschefs lagen weit auseinander. So weit, dass sie laut Merz den zweiten angesetzten Tag des Gipfels ausfallen lassen.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.tagesschau.de/ausland/europa/eu-haushalt-vorzeitig-beendet-100.html",
-        "publishedAt": "2026-11-27T00:02:22+00:00",
-        "subtopics": [
-          "Germany",
-          "EU",
-          "Economy"
-        ],
-        "sources": [
-          {
-            "name": "Tagesschau",
-            "url": "https://www.tagesschau.de/ausland/europa/eu-haushalt-vorzeitig-beendet-100.html",
-            "publishedAt": "2026-11-27T00:02:22+00:00",
-            "tier": 1
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 6.013,
-        "firstSeen": "2026-11-27T16:03:13.044839+00:00"
-      },
-      {
-        "id": "cf72a09dcede",
-        "category": "news",
-        "lang": "de",
-        "title": "Chinesischer Online-Händler Temu sagt mehr Verbraucherschutz zu",
-        "summary": "Der Onlinehändler Temu will Verbraucher in der EU besser schützen. So verzichtet das chinesische Unternehmen künftig nach eigenen Angaben auf gefälschte Bewertungen oder das Ausüben von Kaufdruck.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/temu-eu-verfahren-verbraucherschutz-100.html",
-        "publishedAt": "2026-11-26T14:38:50+00:00",
-        "subtopics": [
-          "EU",
-          "Germany",
-          "Business"
-        ],
-        "sources": [
-          {
-            "name": "Tagesschau",
-            "url": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/temu-eu-verfahren-verbraucherschutz-100.html",
-            "publishedAt": "2026-11-26T14:38:50+00:00",
-            "tier": 1
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 5.88,
-        "firstSeen": "2026-11-26T16:17:57.340537+00:00"
       },
       {
         "id": "dfcaca3418d7",
@@ -1440,29 +1214,28 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.867,
+        "score": 5.671,
         "firstSeen": "2026-11-26T16:17:57.340537+00:00"
       },
       {
-        "id": "4a2f96c52098",
+        "id": "576cb6057949",
         "category": "news",
         "lang": "de",
-        "title": "Streit um EU-Haushalt: Warum die Slowakei blockieren will",
-        "summary": "Beim EU-Sondergipfel geht der slowakische Regierungschef Fico auf Konfrontation. Zusammen mit Polen, Ungarn und Tschechien will er die EU-Haushaltspläne blockieren - insbesondere die Ukraine-Hilfen.",
+        "title": "Spenden sammeln, Gutes tun: So macht ihr bei \"Hand in Hand\" mit",
+        "summary": "Ob Chor, Feuerwehr, Schulklasse oder Freundinnen: Wir brauchen eure Hilfe - zugunsten der mentalen Gesundheit junger Menschen.",
         "needsSummary": true,
         "readMore": null,
-        "url": "https://www.tagesschau.de/ausland/europa/slowakei-blockiert-eu-haushalt-100.html",
-        "publishedAt": "2026-11-26T11:04:32+00:00",
+        "url": "https://www.ndr.de/hand_in_hand_fuer_norddeutschland/spenden-sammeln-gutes-tun-so-macht-ihr-bei-hand-in-hand-mit,hih-deinespendenaktion-100.html",
+        "publishedAt": "2026-11-30T12:54:12+00:00",
         "subtopics": [
-          "EU",
-          "Germany",
-          "Economy"
+          "Hamburg",
+          "Healthcare"
         ],
         "sources": [
           {
-            "name": "Tagesschau",
-            "url": "https://www.tagesschau.de/ausland/europa/slowakei-blockiert-eu-haushalt-100.html",
-            "publishedAt": "2026-11-26T11:04:32+00:00",
+            "name": "NDR",
+            "url": "https://www.ndr.de/hand_in_hand_fuer_norddeutschland/spenden-sammeln-gutes-tun-so-macht-ihr-bei-hand-in-hand-mit,hih-deinespendenaktion-100.html",
+            "publishedAt": "2026-11-30T12:54:12+00:00",
             "tier": 1
           }
         ],
@@ -1470,37 +1243,8 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.835,
-        "firstSeen": "2026-11-26T16:17:57.340537+00:00"
-      },
-      {
-        "id": "65311ffa9874",
-        "category": "news",
-        "lang": "de",
-        "title": "Reallöhne sind im Sommer langsamer gewachsen",
-        "summary": "Beschäftigte in Deutschland haben im Schnitt etwas mehr Geld zur Verfügung: Im Sommer sind die Reallöhne weiter gestiegen. Abzüglich der Inflation bleibt ein Plus von 1,3 Prozent - das ist allerdings so wenig wie zuletzt Anfang 2025.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.tagesschau.de/wirtschaft/arbeitsmarkt/loehne-wachstum-inflation-100.html",
-        "publishedAt": "2026-11-26T10:59:34+00:00",
-        "subtopics": [
-          "Germany",
-          "Economy"
-        ],
-        "sources": [
-          {
-            "name": "Tagesschau",
-            "url": "https://www.tagesschau.de/wirtschaft/arbeitsmarkt/loehne-wachstum-inflation-100.html",
-            "publishedAt": "2026-11-26T10:59:34+00:00",
-            "tier": 1
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 5.834,
-        "firstSeen": "2026-11-26T16:17:57.340537+00:00"
+        "score": 5.67,
+        "firstSeen": "2026-11-06T14:44:19.438149+00:00"
       },
       {
         "id": "85ecfba20275",
@@ -1528,29 +1272,28 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.833,
+        "score": 5.645,
         "firstSeen": "2026-11-26T16:17:57.340537+00:00"
       },
       {
-        "id": "a07960ad3d6e",
+        "id": "fd36684d2584",
         "category": "news",
         "lang": "de",
-        "title": "EU-Haushalt: Kampf um bis zu zwei Billionen Euro",
-        "summary": "Die Staats- und Regierungschefs der 27 EU-Länder beraten bei einem Sondergipfel in Brüssel über den langfristigen EU-Haushalt. Dabei geht es auch um mögliche neue Einnahmequellen wie etwa eine Digitalsteuer.",
+        "title": "Expertenkommission fordert schärfere Regeln für Prostitution",
+        "summary": "Mehr Schutz vor Gewalt und Ausbeutung - Zwangsprostitution und Menschenhandel wirksamer bekämpfen: Die schwarz-rote Koalition will Prostitution neu regeln. Eine Expertenkommission empfiehlt nun strengere Regeln.",
         "needsSummary": true,
         "readMore": null,
-        "url": "https://www.tagesschau.de/ausland/europa/eu-haushalt-digitalsteuer-100.html",
-        "publishedAt": "2026-11-26T04:00:53+00:00",
+        "url": "https://www.tagesschau.de/inland/innenpolitik/neue-regeln-fuer-prostituition-empfehlungen-100.html",
+        "publishedAt": "2026-11-25T19:14:28+00:00",
         "subtopics": [
-          "EU",
           "Germany",
-          "Economy"
+          "Government"
         ],
         "sources": [
           {
             "name": "Tagesschau",
-            "url": "https://www.tagesschau.de/ausland/europa/eu-haushalt-digitalsteuer-100.html",
-            "publishedAt": "2026-11-26T04:00:53+00:00",
+            "url": "https://www.tagesschau.de/inland/innenpolitik/neue-regeln-fuer-prostituition-empfehlungen-100.html",
+            "publishedAt": "2026-11-25T19:14:28+00:00",
             "tier": 1
           }
         ],
@@ -1558,8 +1301,182 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.752,
-        "firstSeen": "2026-11-26T16:17:57.340537+00:00"
+        "score": 5.51,
+        "firstSeen": "2026-11-26T01:29:33.997780+00:00"
+      },
+      {
+        "id": "4352d7fc2aad",
+        "category": "news",
+        "lang": "de",
+        "title": "Ukraine-Hilfe polarisiert die Generaldebatte im Bundestag",
+        "summary": "Im Bundestag wurde über den Haushalt 2027 debattiert. Darin auch enthalten: rund zwölf Milliarden Euro Ukraine-Hilfe.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.tagesschau.de/inland/innenpolitik/bundestag-generaldebatte-ukraine-hilfe-100.html",
+        "publishedAt": "2026-11-25T18:10:19+00:00",
+        "subtopics": [
+          "Germany",
+          "Government"
+        ],
+        "sources": [
+          {
+            "name": "Tagesschau",
+            "url": "https://www.tagesschau.de/inland/innenpolitik/bundestag-generaldebatte-ukraine-hilfe-100.html",
+            "publishedAt": "2026-11-25T18:10:19+00:00",
+            "tier": 1
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": false,
+        "score": 5.502,
+        "firstSeen": "2026-11-26T01:29:33.997780+00:00"
+      },
+      {
+        "id": "0c3f8690bad2",
+        "category": "news",
+        "lang": "de",
+        "title": "Generaldebatte im Bundestag: Nachdenkliche Töne und ein Zugeständnis",
+        "summary": "Selbstkritisch hat Bundeskanzler Merz im Bundestag den Kurs seiner Regierung verteidigt. Bei der Rede war es ungewöhnlich leise im Saal.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.tagesschau.de/inland/innenpolitik/haushalt-generaldebatte-merz-100.html",
+        "publishedAt": "2026-11-25T16:10:40+00:00",
+        "subtopics": [
+          "Germany",
+          "Government"
+        ],
+        "sources": [
+          {
+            "name": "Tagesschau",
+            "url": "https://www.tagesschau.de/inland/innenpolitik/haushalt-generaldebatte-merz-100.html",
+            "publishedAt": "2026-11-25T16:10:40+00:00",
+            "tier": 1
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": false,
+        "score": 5.488,
+        "firstSeen": "2026-11-25T16:44:02.264845+00:00"
+      },
+      {
+        "id": "09ca6d0c9157",
+        "category": "news",
+        "lang": "de",
+        "title": "Bundestag legt Schweigeminute für Opfer von Femiziden ein",
+        "summary": "Dass Bundestagspräsidentin Klöckner und viele andere bei der Generaldebatte Orange als Kleidungsfarbe gewählt hatten, war kein Zufall. Grund ist der Orange Day, an dem an Frauen erinnert wird, die Opfer von Gewalt wurden.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.tagesschau.de/inland/innenpolitik/bundestag-orange-day-100.html",
+        "publishedAt": "2026-11-25T10:55:47+00:00",
+        "subtopics": [
+          "Germany",
+          "Conflict"
+        ],
+        "sources": [
+          {
+            "name": "Tagesschau",
+            "url": "https://www.tagesschau.de/inland/innenpolitik/bundestag-orange-day-100.html",
+            "publishedAt": "2026-11-25T10:55:47+00:00",
+            "tier": 1
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": false,
+        "score": 5.451,
+        "firstSeen": "2026-11-25T16:44:02.264845+00:00"
+      },
+      {
+        "id": "75946d6e56ff",
+        "category": "news",
+        "lang": "de",
+        "title": "AfD fordert Klage gegen Haushalt - Merz nennt Etat \"vertretbar\"",
+        "summary": "Die Aufstellung des Haushalts habe \"keinen Schönheitspreis verdient“, räumte der Kanzler ein. Doch er sei in der gegenwärtigen Lage vertretbar.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.tagesschau.de/inland/innenpolitik/generaldebatte-bundestag-154.html",
+        "publishedAt": "2026-11-25T10:44:12+00:00",
+        "subtopics": [
+          "Germany",
+          "Government"
+        ],
+        "sources": [
+          {
+            "name": "Tagesschau",
+            "url": "https://www.tagesschau.de/inland/innenpolitik/generaldebatte-bundestag-154.html",
+            "publishedAt": "2026-11-25T10:44:12+00:00",
+            "tier": 1
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": false,
+        "score": 5.45,
+        "firstSeen": "2026-11-25T16:44:02.264845+00:00"
+      },
+      {
+        "id": "d0cc09bed739",
+        "category": "news",
+        "lang": "de",
+        "title": "Heftiger Schlagabtausch bei Generaldebatte erwartet",
+        "summary": "Kanzler Merz im Fokus: Bei der Haushaltswoche im Bundestag wird heute der Etat des Kanzleramts verhandelt. Traditionell eine Gelegenheit für die Opposition, mit der Regierung abzurechnen.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.tagesschau.de/inland/innenpolitik/generaldebatte-bundestag-150.html",
+        "publishedAt": "2026-11-25T06:32:57+00:00",
+        "subtopics": [
+          "Germany",
+          "Government"
+        ],
+        "sources": [
+          {
+            "name": "Tagesschau",
+            "url": "https://www.tagesschau.de/inland/innenpolitik/generaldebatte-bundestag-150.html",
+            "publishedAt": "2026-11-25T06:32:57+00:00",
+            "tier": 1
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": false,
+        "score": 5.423,
+        "firstSeen": "2026-11-25T16:44:02.264845+00:00"
+      },
+      {
+        "id": "99de679812ce",
+        "category": "news",
+        "lang": "de",
+        "title": "\"GTA VI\": Arbeitskampf hinter dem größten Videospiel der Welt",
+        "summary": "Elf Jahre arbeitete Jordan Garland für das \"GTA\"-Studio Rockstar Games, dann wurde er plötzlich entlassen. Als Grund vermutet er seine Mitgliedschaft in einer Gewerkschaft.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.tagesschau.de/wirtschaft/unternehmen/gta-6-104.html",
+        "publishedAt": "2026-11-24T13:42:43+00:00",
+        "subtopics": [
+          "Germany",
+          "Business"
+        ],
+        "sources": [
+          {
+            "name": "Tagesschau",
+            "url": "https://www.tagesschau.de/wirtschaft/unternehmen/gta-6-104.html",
+            "publishedAt": "2026-11-24T13:42:43+00:00",
+            "tier": 1
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": false,
+        "score": 5.329,
+        "firstSeen": "2026-11-24T16:54:51.322543+00:00"
       },
       {
         "id": "037a16c3d623",
@@ -1587,34 +1504,29 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.683,
+        "score": 5.303,
         "firstSeen": "2026-11-28T14:58:39.492873+00:00"
       },
       {
-        "id": "fd36684d2584",
+        "id": "f20d01d7fef6",
         "category": "news",
         "lang": "de",
-        "title": "Expertenkommission fordert schärfere Regeln für Prostitution",
-        "summary": "Mehr Schutz vor Gewalt und Ausbeutung - Zwangsprostitution und Menschenhandel wirksamer bekämpfen: Die schwarz-rote Koalition will Prostitution neu regeln. Eine Expertenkommission empfiehlt nun strengere Regeln.",
+        "title": "Rückkehr von Nvidia-Chef: \"Nie dagewesenes Verwischen von Grenzen\"",
+        "summary": "Eine Rückkehr von Jensen Huang an die Spitze des Chipherstellers Nvidia haben die Wenigsten erwartet. Die Suche nach den Gründen des Comebacks führt bis zur Spitze der US-Regierung.",
         "needsSummary": true,
         "readMore": null,
-        "url": "https://www.tagesschau.de/inland/innenpolitik/neue-regeln-fuer-prostituition-empfehlungen-100.html",
-        "publishedAt": "2026-11-25T19:14:28+00:00",
+        "url": "https://www.tagesschau.de/wirtschaft/unternehmen/nvidia-huang-rueckkehr-trump-100.html",
+        "publishedAt": "2026-11-24T07:55:06+00:00",
         "subtopics": [
+          "US",
           "Germany",
           "Government"
         ],
         "sources": [
           {
             "name": "Tagesschau",
-            "url": "https://www.tagesschau.de/inland/innenpolitik/neue-regeln-fuer-prostituition-empfehlungen-100.html",
-            "publishedAt": "2026-11-25T19:14:28+00:00",
-            "tier": 1
-          },
-          {
-            "name": "Tagesschau",
-            "url": "https://www.tagesschau.de/inland/innenpolitik/neue-regeln-fuer-prostituition-empfehlungen-100.html",
-            "publishedAt": "2026-11-25T19:14:28+00:00",
+            "url": "https://www.tagesschau.de/wirtschaft/unternehmen/nvidia-huang-rueckkehr-trump-100.html",
+            "publishedAt": "2026-11-24T07:55:06+00:00",
             "tier": 1
           }
         ],
@@ -1622,63 +1534,29 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.66,
-        "firstSeen": "2026-11-26T01:29:33.997780+00:00"
+        "score": 5.302,
+        "firstSeen": "2026-11-24T16:54:51.322543+00:00"
       },
       {
-        "id": "05a179ba29b4",
+        "id": "410a880b3508",
         "category": "news",
         "lang": "de",
-        "title": "\"Hand in Hand\": NDR Benefizaktion startet auch in Hamburg",
-        "summary": "Der NDR unterstützt mit seiner Benefizaktion \"Hand in Hand für Norddeutschland\" die mentale Gesundheit junger Menschen.",
+        "title": "Nvidia-Skandal: US-Regierung setzt Megaspeed auf schwarze Liste",
+        "summary": "Die Firma Megaspeed erlangte innerhalb kurzer Zeit weltweite Aufmerksamkeit. Grund war die Affäre von Nvidia-Chef Huang mit einer früheren Managerin des Unternehmens, die der Spionage verdächtigt wird.",
         "needsSummary": true,
         "readMore": null,
-        "url": "https://www.ndr.de/fernsehen/sendungen/hamburg_journal/hand-in-hand-ndr-benefizaktion-startet-auch-in-hamburg,hamj-16922.html",
-        "publishedAt": "2026-11-29T19:11:56+00:00",
+        "url": "https://www.tagesschau.de/wirtschaft/unternehmen/megaspeed-us-regierung-sperrliste-100.html",
+        "publishedAt": "2026-11-24T07:42:34+00:00",
         "subtopics": [
-          "Hamburg",
-          "Healthcare"
-        ],
-        "sources": [
-          {
-            "name": "NDR",
-            "url": "https://www.ndr.de/fernsehen/sendungen/hamburg_journal/hand-in-hand-ndr-benefizaktion-startet-auch-in-hamburg,hamj-16922.html",
-            "publishedAt": "2026-11-29T19:11:56+00:00",
-            "tier": 1
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 5.651,
-        "firstSeen": "2026-11-29T23:39:36.226616+00:00"
-      },
-      {
-        "id": "4352d7fc2aad",
-        "category": "news",
-        "lang": "de",
-        "title": "Ukraine-Hilfe polarisiert die Generaldebatte im Bundestag",
-        "summary": "Im Bundestag wurde über den Haushalt 2027 debattiert. Darin auch enthalten: rund zwölf Milliarden Euro Ukraine-Hilfe.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.tagesschau.de/inland/innenpolitik/bundestag-generaldebatte-ukraine-hilfe-100.html",
-        "publishedAt": "2026-11-25T18:10:19+00:00",
-        "subtopics": [
+          "US",
           "Germany",
           "Government"
         ],
         "sources": [
           {
             "name": "Tagesschau",
-            "url": "https://www.tagesschau.de/inland/innenpolitik/bundestag-generaldebatte-ukraine-hilfe-100.html",
-            "publishedAt": "2026-11-25T18:10:19+00:00",
-            "tier": 1
-          },
-          {
-            "name": "Tagesschau",
-            "url": "https://www.tagesschau.de/inland/innenpolitik/bundestag-generaldebatte-ukraine-hilfe-100.html",
-            "publishedAt": "2026-11-25T18:10:19+00:00",
+            "url": "https://www.tagesschau.de/wirtschaft/unternehmen/megaspeed-us-regierung-sperrliste-100.html",
+            "publishedAt": "2026-11-24T07:42:34+00:00",
             "tier": 1
           }
         ],
@@ -1686,133 +1564,43 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.649,
-        "firstSeen": "2026-11-26T01:29:33.997780+00:00"
-      },
-      {
-        "id": "8995744d6110",
-        "category": "news",
-        "lang": "de",
-        "title": "Holstenstraße 197: Demo gegen möglichen Abriss",
-        "summary": "Ehemalige Mieter sagen, dass der Abriss bereits am Montag beginnen könnte. Aus diesem Grund wollen sie vor dem Haus demonstrieren.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.ndr.de/fernsehen/sendungen/hamburg_journal/Hamburg-Journal,hamj-17006.html",
-        "publishedAt": "2026-11-29T19:07:45+00:00",
-        "subtopics": [
-          "Hamburg",
-          "Protests"
-        ],
-        "sources": [
-          {
-            "name": "NDR",
-            "url": "https://www.ndr.de/fernsehen/sendungen/hamburg_journal/Hamburg-Journal,hamj-17006.html",
-            "publishedAt": "2026-11-29T19:07:45+00:00",
-            "tier": 1
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 5.648,
-        "firstSeen": "2026-11-29T23:39:36.226616+00:00"
-      },
-      {
-        "id": "93c18e409191",
-        "category": "news",
-        "lang": "de",
-        "title": "\"Hand in Hand für Norddeutschland\": Schwerpunkte der Aktion in Hamburg",
-        "summary": "Am Montag startet die NDR Benefizaktion mit Schwerpunkt mentale Gesundheit von Kindern und Jugendlichen. Was in Hamburg geplant ist.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.ndr.de/hand_in_hand_fuer_norddeutschland/hand-in-hand-fuer-norddeutschland-schwerpunkte-der-aktion-in-hamburg,ndr-hand-in-hand-fuer-norddeutschland-in-hamburg-100.html",
-        "publishedAt": "2026-11-29T19:03:36+00:00",
-        "subtopics": [
-          "Hamburg",
-          "Healthcare"
-        ],
-        "sources": [
-          {
-            "name": "NDR",
-            "url": "https://www.ndr.de/hand_in_hand_fuer_norddeutschland/hand-in-hand-fuer-norddeutschland-schwerpunkte-der-aktion-in-hamburg,ndr-hand-in-hand-fuer-norddeutschland-in-hamburg-100.html",
-            "publishedAt": "2026-11-29T19:03:36+00:00",
-            "tier": 1
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 5.645,
-        "firstSeen": "2026-11-29T23:39:36.226616+00:00"
-      },
-      {
-        "id": "0c3f8690bad2",
-        "category": "news",
-        "lang": "de",
-        "title": "Generaldebatte im Bundestag: Nachdenkliche Töne und ein Zugeständnis",
-        "summary": "Selbstkritisch hat Bundeskanzler Merz im Bundestag den Kurs seiner Regierung verteidigt. Bei der Rede war es ungewöhnlich leise im Saal.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.tagesschau.de/inland/innenpolitik/haushalt-generaldebatte-merz-100.html",
-        "publishedAt": "2026-11-25T16:10:40+00:00",
-        "subtopics": [
-          "Germany",
-          "Government"
-        ],
-        "sources": [
-          {
-            "name": "Tagesschau",
-            "url": "https://www.tagesschau.de/inland/innenpolitik/haushalt-generaldebatte-merz-100.html",
-            "publishedAt": "2026-11-25T16:10:40+00:00",
-            "tier": 1
-          },
-          {
-            "name": "Tagesschau",
-            "url": "https://www.tagesschau.de/inland/innenpolitik/haushalt-generaldebatte-merz-100.html",
-            "publishedAt": "2026-11-25T16:10:40+00:00",
-            "tier": 1
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 5.63,
-        "firstSeen": "2026-11-25T16:44:02.264845+00:00"
-      },
-      {
-        "id": "a1ca7ff53045",
-        "category": "news",
-        "lang": "de",
-        "title": "Was über die rechtsextremistische Gruppe \"Terror 18\" bekannt ist",
-        "summary": "Sie sind fast noch Kinder und planten laut Bundesanwaltschaft schwerste Straftaten, etwa auf eine Flüchtlingsunterkunft. Nun gingen Ermittler gegen mutmaßliche Mitglieder der rechtsextremistischen Gruppe \"Terror 18\" vor.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.tagesschau.de/inland/terror-18-rechtsextremistische-gruppe-100.html",
-        "publishedAt": "2026-11-25T13:15:59+00:00",
-        "subtopics": [
-          "Germany",
-          "Immigration"
-        ],
-        "sources": [
-          {
-            "name": "Tagesschau",
-            "url": "https://www.tagesschau.de/inland/terror-18-rechtsextremistische-gruppe-100.html",
-            "publishedAt": "2026-11-25T13:15:59+00:00",
-            "tier": 1
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 5.604,
-        "firstSeen": "2026-11-25T16:44:02.264845+00:00"
+        "score": 5.301,
+        "firstSeen": "2026-11-24T16:54:51.322543+00:00"
       }
     ],
     "medical": [
+      {
+        "id": "c4775ce403c7",
+        "category": "medical",
+        "lang": "en",
+        "title": "Comparative Efficacy of ADM Hydrogel vs. Alginate Dressings in Chronic Trauma Wounds",
+        "summary": "The goal of this clinical trial is to find out whether a wound treatment made from acellular dermal matrix (ADM) gel can help heal chronic traumatic wounds more effectively than standard alginate dressings in adults aged 18 and older with wounds that have…",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://clinicaltrials.gov/study/NCT06978569",
+        "publishedAt": "2026-11-27T00:00:00+00:00",
+        "subtopics": [
+          "Wound care",
+          "Dermal matrices",
+          "Clinical study"
+        ],
+        "sources": [
+          {
+            "name": "ClinicalTrials.gov",
+            "url": "https://clinicaltrials.gov/study/NCT06978569",
+            "publishedAt": "2026-11-27T00:00:00+00:00",
+            "tier": 2
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": false,
+        "score": 10.617,
+        "firstSeen": "2026-11-27T16:03:13.044839+00:00",
+        "evidence": "peer_reviewed",
+        "matridermRelevant": true
+      },
       {
         "id": "1d62f7375a49",
         "category": "medical",
@@ -1846,39 +1634,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 10.788,
-        "firstSeen": "2026-11-27T16:03:13.044839+00:00",
-        "evidence": "peer_reviewed",
-        "matridermRelevant": true
-      },
-      {
-        "id": "c4775ce403c7",
-        "category": "medical",
-        "lang": "en",
-        "title": "Comparative Efficacy of ADM Hydrogel vs. Alginate Dressings in Chronic Trauma Wounds",
-        "summary": "The goal of this clinical trial is to find out whether a wound treatment made from acellular dermal matrix (ADM) gel can help heal chronic traumatic wounds more effectively than standard alginate dressings in adults aged 18 and older with wounds that have…",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://clinicaltrials.gov/study/NCT06978569",
-        "publishedAt": "2026-11-27T00:00:00+00:00",
-        "subtopics": [
-          "Wound care",
-          "Dermal matrices",
-          "Clinical study"
-        ],
-        "sources": [
-          {
-            "name": "ClinicalTrials.gov",
-            "url": "https://clinicaltrials.gov/study/NCT06978569",
-            "publishedAt": "2026-11-27T00:00:00+00:00",
-            "tier": 2
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 10.788,
+        "score": 10.617,
         "firstSeen": "2026-11-27T16:03:13.044839+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": true
@@ -1910,7 +1666,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 10.346,
+        "score": 10.211,
         "firstSeen": "2026-11-25T16:44:02.264845+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": true
@@ -1942,7 +1698,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 10.161,
+        "score": 10.041,
         "firstSeen": "2026-11-24T16:54:51.322543+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": true
@@ -1979,7 +1735,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 8.608,
+        "score": 8.533,
         "firstSeen": "2026-11-20T14:50:16.576699+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": true
@@ -2010,7 +1766,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 8.506,
+        "score": 8.44,
         "firstSeen": "2026-11-19T15:10:34.976582+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": true
@@ -2041,7 +1797,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 7.346,
+        "score": 7.211,
         "firstSeen": "2026-11-25T16:44:02.264845+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": false
@@ -2073,7 +1829,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.608,
+        "score": 6.533,
         "firstSeen": "2026-11-20T14:50:16.576699+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": false
@@ -2104,7 +1860,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.608,
+        "score": 5.533,
         "firstSeen": "2026-11-20T14:50:16.576699+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": false
@@ -2134,7 +1890,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.488,
+        "score": 5.317,
         "firstSeen": "2026-11-27T16:03:13.044839+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": false
@@ -2165,7 +1921,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.335,
+        "score": 5.283,
         "firstSeen": "2026-11-17T15:26:37.631808+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": false
@@ -2196,7 +1952,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.272,
+        "score": 5.127,
         "firstSeen": "2026-11-25T16:44:02.264845+00:00",
         "evidence": "trade_press",
         "matridermRelevant": false
@@ -2228,40 +1984,9 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.115,
+        "score": 5.057,
         "firstSeen": "2026-11-18T15:01:22.899485+00:00",
         "evidence": "peer_reviewed",
-        "matridermRelevant": false
-      },
-      {
-        "id": "1995c1449395",
-        "category": "medical",
-        "lang": "en",
-        "title": "J&J to install first Ottava robot in US hospital",
-        "summary": "The commercial agreement with Memorial Hermann-Texas Medical Center comes in the same week that rival Medtronic revealed expanded FDA clearance for its Hugo robot in general surgical procedures.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.medtechdive.com/news/jj-to-install-first-ottava-robot-in-us-hospital/875343/",
-        "publishedAt": "2026-11-20T16:24:06+00:00",
-        "subtopics": [
-          "Surgical products",
-          "Regulatory"
-        ],
-        "sources": [
-          {
-            "name": "MedTech Dive",
-            "url": "https://www.medtechdive.com/news/jj-to-install-first-ottava-robot-in-us-hospital/875343/",
-            "publishedAt": "2026-11-20T16:24:06+00:00",
-            "tier": 5
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 4.485,
-        "firstSeen": "2026-11-20T23:38:13.507722+00:00",
-        "evidence": "trade_press",
         "matridermRelevant": false
       },
       {
@@ -2289,7 +2014,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 4.079,
+        "score": 3.949,
         "firstSeen": "2026-11-24T16:54:51.322543+00:00",
         "evidence": "trade_press",
         "matridermRelevant": false
@@ -2319,39 +2044,8 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 2.766,
+        "score": 2.638,
         "firstSeen": "2026-11-25T16:44:02.264845+00:00",
-        "evidence": "trade_press",
-        "matridermRelevant": false
-      },
-      {
-        "id": "dec4b671fcd4",
-        "category": "medical",
-        "lang": "en",
-        "title": "Zimmer submits Monogram robot to FDA",
-        "summary": "The company is targeting Food and Drug Administration clearance next year for an autonomous orthopedic robot.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.medtechdive.com/news/zimmer-submits-monogram-robot-to-fda/875347/",
-        "publishedAt": "2026-11-20T16:46:43+00:00",
-        "subtopics": [
-          "Orthopaedics",
-          "Regulatory"
-        ],
-        "sources": [
-          {
-            "name": "MedTech Dive",
-            "url": "https://www.medtechdive.com/news/zimmer-submits-monogram-robot-to-fda/875347/",
-            "publishedAt": "2026-11-20T16:46:43+00:00",
-            "tier": 5
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 2.286,
-        "firstSeen": "2026-11-20T23:38:13.507722+00:00",
         "evidence": "trade_press",
         "matridermRelevant": false
       },
@@ -2380,13 +2074,175 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 1.708,
+        "score": 1.592,
         "firstSeen": "2026-11-23T17:15:48.630561+00:00",
         "evidence": "trade_press",
         "matridermRelevant": false
       }
     ],
     "growth": [
+      {
+        "id": "9826921c92e5",
+        "category": "growth",
+        "lang": "en",
+        "title": "How To Build The Future: Supabase",
+        "summary": "Supabase (S20) is a backend-as-a-service built around Postgres and it’s completely changed the way companies manage their data. Today they oversee more than 50 million databases and deploy over a million new ones every week - 70% of which are created by AI…",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.youtube.com/watch?v=B73FE9Pypt0",
+        "publishedAt": "2026-11-30T15:00:16+00:00",
+        "subtopics": [
+          "AI & smart tools",
+          "Presentation & speaking",
+          "Entrepreneurship"
+        ],
+        "sources": [
+          {
+            "name": "Y Combinator",
+            "url": "https://www.youtube.com/watch?v=B73FE9Pypt0",
+            "publishedAt": "2026-11-30T15:00:16+00:00",
+            "tier": 3
+          },
+          {
+            "name": "Y Combinator",
+            "url": "https://www.youtube.com/watch?v=Q78dJ0vkWe8",
+            "publishedAt": "2026-11-07T15:00:14+00:00",
+            "tier": 3
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": false,
+        "score": 6.158,
+        "firstSeen": "2026-11-07T21:23:34.498309+00:00",
+        "kind": "video",
+        "video": {
+          "id": "B73FE9Pypt0",
+          "thumbUrl": "https://i3.ytimg.com/vi/B73FE9Pypt0/hqdefault.jpg",
+          "duration": null,
+          "watchUrl": "https://www.youtube.com/watch?v=B73FE9Pypt0",
+          "channel": "Y Combinator"
+        }
+      },
+      {
+        "id": "634c2ce0d7b8",
+        "category": "growth",
+        "lang": "en",
+        "title": "Here’s what you need to know about AI’s potential threat to encryption",
+        "summary": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
+        "publishedAt": "2026-11-30T16:40:30+00:00",
+        "subtopics": [
+          "AI & smart tools",
+          "Communication"
+        ],
+        "sources": [
+          {
+            "name": "MIT Technology Review",
+            "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
+            "publishedAt": "2026-11-30T16:40:30+00:00",
+            "tier": 2
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": true,
+        "score": 5.73,
+        "firstSeen": "2026-11-30T18:15:32.348269+00:00",
+        "kind": "article"
+      },
+      {
+        "id": "c471e1b3049b",
+        "category": "growth",
+        "lang": "en",
+        "title": "The Download: AI’s prediction revolution and Starlink’s Iran controversy",
+        "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. AI learns from us.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.technologyreview.com/2026/11/30/1150009/the-download-ai-prediction-revolution-starlink-iran/",
+        "publishedAt": "2026-11-30T13:10:00+00:00",
+        "subtopics": [
+          "AI & smart tools"
+        ],
+        "sources": [
+          {
+            "name": "MIT Technology Review",
+            "url": "https://www.technologyreview.com/2026/11/30/1150009/the-download-ai-prediction-revolution-starlink-iran/",
+            "publishedAt": "2026-11-30T13:10:00+00:00",
+            "tier": 2
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": true,
+        "score": 5.581,
+        "firstSeen": "2026-11-30T18:15:32.348269+00:00",
+        "kind": "article"
+      },
+      {
+        "id": "b627dad8f3a7",
+        "category": "growth",
+        "lang": "en",
+        "title": "Greater Zurich: A frontier lab for physical AI",
+        "summary": "Zurich-based startup Enact Intelligence recently closed a $30 million pre-seed round backed by AI pioneer Yann LeCun, Mistral CEO Arthur Mensch, and Hugging Face co-founder Thomas Wolf. Their bet is giving robots a sense of touch.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
+        "publishedAt": "2026-11-30T13:00:00+00:00",
+        "subtopics": [
+          "AI & smart tools",
+          "Entrepreneurship"
+        ],
+        "sources": [
+          {
+            "name": "MIT Technology Review",
+            "url": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
+            "publishedAt": "2026-11-30T13:00:00+00:00",
+            "tier": 2
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": true,
+        "score": 5.574,
+        "firstSeen": "2026-11-30T18:15:32.348269+00:00",
+        "kind": "article"
+      },
+      {
+        "id": "04b1b170786e",
+        "category": "growth",
+        "lang": "en",
+        "title": "AI learns from us. How can we learn from AI?",
+        "summary": "“Is data failing us?” That was the question AI reporter Grace Huckins set out to answer in their award-winning book proposal, which explored how AI was fundamentally changing science. The resulting book, The Prediction Revolution: AI and the Future of…",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/",
+        "publishedAt": "2026-11-30T10:00:00+00:00",
+        "subtopics": [
+          "AI & smart tools"
+        ],
+        "sources": [
+          {
+            "name": "MIT Technology Review",
+            "url": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/",
+            "publishedAt": "2026-11-30T10:00:00+00:00",
+            "tier": 2
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": true,
+        "score": 5.453,
+        "firstSeen": "2026-11-30T18:15:32.348269+00:00",
+        "kind": "article"
+      },
       {
         "id": "bac68c4c09ff",
         "category": "growth",
@@ -2413,8 +2269,8 @@
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
-        "isNew": true,
-        "score": 5.453,
+        "isNew": false,
+        "score": 4.785,
         "firstSeen": "2026-11-30T01:01:42.828995+00:00",
         "kind": "article"
       },
@@ -2444,7 +2300,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.108,
+        "score": 4.699,
         "firstSeen": "2026-11-28T15:55:31.634593+00:00",
         "kind": "video",
         "video": {
@@ -2482,9 +2338,227 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 4.384,
+        "score": 3.958,
         "firstSeen": "2026-11-28T23:18:21.935088+00:00",
         "kind": "article"
+      },
+      {
+        "id": "19ee9ec4a018",
+        "category": "growth",
+        "lang": "en",
+        "title": "The “Godfather of AI” on the Risks That Worry Him Most | Geoffrey Hinton | TED",
+        "summary": "Geoffrey Hinton helped create the neural networks behind today's AI, won a Nobel Prize for it — and has spent the years since warning about where it's headed. In conversation with journalist Nicholas Thompson, Hinton shares the AI risks he's worried about,…",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.youtube.com/watch?v=L8HdlknRkA4",
+        "publishedAt": "2026-11-24T18:00:35+00:00",
+        "subtopics": [
+          "AI & smart tools",
+          "Communication"
+        ],
+        "sources": [
+          {
+            "name": "TED",
+            "url": "https://www.youtube.com/watch?v=L8HdlknRkA4",
+            "publishedAt": "2026-11-24T18:00:35+00:00",
+            "tier": 2
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": false,
+        "score": 3.951,
+        "firstSeen": "2026-11-24T18:33:38.859710+00:00",
+        "kind": "video",
+        "video": {
+          "id": "L8HdlknRkA4",
+          "thumbUrl": "https://i1.ytimg.com/vi/L8HdlknRkA4/hqdefault.jpg",
+          "duration": null,
+          "watchUrl": "https://www.youtube.com/watch?v=L8HdlknRkA4",
+          "channel": "TED"
+        }
+      },
+      {
+        "id": "8d271f50ee67",
+        "category": "growth",
+        "lang": "en",
+        "title": "How Fossil Fuel Companies Keep Your Energy Costs High | Jon Powers | TED",
+        "summary": "Solar energy and storage are the fastest, cheapest ways to add electricity to the grid. So why are small towns across the US pausing or banning these projects?",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.youtube.com/watch?v=-Kv_5EUjGaE",
+        "publishedAt": "2026-11-29T16:00:09+00:00",
+        "subtopics": [
+          "Entrepreneurship"
+        ],
+        "sources": [
+          {
+            "name": "TED",
+            "url": "https://www.youtube.com/watch?v=-Kv_5EUjGaE",
+            "publishedAt": "2026-11-29T16:00:09+00:00",
+            "tier": 2
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": false,
+        "score": 3.873,
+        "firstSeen": "2026-11-29T23:39:36.226616+00:00",
+        "kind": "video",
+        "video": {
+          "id": "-Kv_5EUjGaE",
+          "thumbUrl": "https://i2.ytimg.com/vi/-Kv_5EUjGaE/hqdefault.jpg",
+          "duration": null,
+          "watchUrl": "https://www.youtube.com/watch?v=-Kv_5EUjGaE",
+          "channel": "TED"
+        }
+      },
+      {
+        "id": "2d8c2436e585",
+        "category": "growth",
+        "lang": "en",
+        "title": "The Surprising Beauty of Mosquitos | Felix Hol | TED",
+        "summary": "Most people hate mosquitoes, but biotechnologist and TED Fellow Felix Hol thinks they're beautiful. He takes us inside his lab, where his team developed some unusual ways to study how these blood-sucking insects find us and feed so fast.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.youtube.com/watch?v=Zsc9B3-1kTI",
+        "publishedAt": "2026-11-27T16:00:05+00:00",
+        "subtopics": [
+          "Communication"
+        ],
+        "sources": [
+          {
+            "name": "TED",
+            "url": "https://www.youtube.com/watch?v=Zsc9B3-1kTI",
+            "publishedAt": "2026-11-27T16:00:05+00:00",
+            "tier": 2
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": false,
+        "score": 3.826,
+        "firstSeen": "2026-11-27T17:08:01.829317+00:00",
+        "kind": "video",
+        "video": {
+          "id": "Zsc9B3-1kTI",
+          "thumbUrl": "https://i3.ytimg.com/vi/Zsc9B3-1kTI/hqdefault.jpg",
+          "duration": null,
+          "watchUrl": "https://www.youtube.com/watch?v=Zsc9B3-1kTI",
+          "channel": "TED"
+        }
+      },
+      {
+        "id": "4ac6edca26ca",
+        "category": "growth",
+        "lang": "en",
+        "title": "How to Make Friends (and Keep Them) | Sheridan Voysey | TED",
+        "summary": "Who could you call at 2am when everything’s gone wrong? Friendship expert Sheridan Voysey believes we’re in a friendship recession, with many of us forgetting how to foster meaningful relationships.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.youtube.com/watch?v=1YlG1FeOqoQ",
+        "publishedAt": "2026-11-26T16:00:04+00:00",
+        "subtopics": [
+          "Relationships"
+        ],
+        "sources": [
+          {
+            "name": "TED",
+            "url": "https://www.youtube.com/watch?v=1YlG1FeOqoQ",
+            "publishedAt": "2026-11-26T16:00:04+00:00",
+            "tier": 2
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": false,
+        "score": 3.803,
+        "firstSeen": "2026-11-26T16:17:57.340537+00:00",
+        "kind": "video",
+        "video": {
+          "id": "1YlG1FeOqoQ",
+          "thumbUrl": "https://i2.ytimg.com/vi/1YlG1FeOqoQ/hqdefault.jpg",
+          "duration": null,
+          "watchUrl": "https://www.youtube.com/watch?v=1YlG1FeOqoQ",
+          "channel": "TED"
+        }
+      },
+      {
+        "id": "828e95c01fbc",
+        "category": "growth",
+        "lang": "en",
+        "title": "Why does romance feel so dead? #TEDTalks",
+        "summary": "Every rom-com tells us what romance is supposed to look like — but does seeking it only in relationships mean we’re missing it everywhere else? Check out the full episode of @cornerpiecepod, at",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.youtube.com/shorts/M-57qFII51A",
+        "publishedAt": "2026-11-24T22:00:36+00:00",
+        "subtopics": [
+          "Relationships"
+        ],
+        "sources": [
+          {
+            "name": "TED",
+            "url": "https://www.youtube.com/shorts/M-57qFII51A",
+            "publishedAt": "2026-11-24T22:00:36+00:00",
+            "tier": 2
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": false,
+        "score": 3.765,
+        "firstSeen": "2026-11-25T01:52:24.422601+00:00",
+        "kind": "video",
+        "video": {
+          "id": "M-57qFII51A",
+          "thumbUrl": "https://i2.ytimg.com/vi/M-57qFII51A/hqdefault.jpg",
+          "duration": null,
+          "watchUrl": "https://www.youtube.com/watch?v=M-57qFII51A",
+          "channel": "TED"
+        }
+      },
+      {
+        "id": "2430dc32231a",
+        "category": "growth",
+        "lang": "en",
+        "title": "Can You Spot the Lies in Your News Feed? | Laura Smythe | TED",
+        "summary": "Laura Smythe spent years in legacy newsrooms, and she thinks the habits journalists use to vet information should belong to all of us. Using Fyre Festival as a cautionary tale, she explains why media literacy is a vital skill in our age of deepfakes and…",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.youtube.com/watch?v=39-b_QsTfjU",
+        "publishedAt": "2026-11-24T20:00:17+00:00",
+        "subtopics": [
+          "Communication",
+          "Behaviour change"
+        ],
+        "sources": [
+          {
+            "name": "TED",
+            "url": "https://www.youtube.com/watch?v=39-b_QsTfjU",
+            "publishedAt": "2026-11-24T20:00:17+00:00",
+            "tier": 2
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": false,
+        "score": 3.763,
+        "firstSeen": "2026-11-25T01:52:24.422601+00:00",
+        "kind": "video",
+        "video": {
+          "id": "39-b_QsTfjU",
+          "thumbUrl": "https://i4.ytimg.com/vi/39-b_QsTfjU/hqdefault.jpg",
+          "duration": null,
+          "watchUrl": "https://www.youtube.com/watch?v=39-b_QsTfjU",
+          "channel": "TED"
+        }
       },
       {
         "id": "c1554ceee74e",
@@ -2517,29 +2591,29 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 4.093,
+        "score": 3.732,
         "firstSeen": "2026-11-29T00:11:05.325072+00:00",
         "kind": "article"
       },
       {
-        "id": "19ee9ec4a018",
+        "id": "c6b1daa8a71a",
         "category": "growth",
         "lang": "en",
-        "title": "The “Godfather of AI” on the Risks That Worry Him Most | Geoffrey Hinton | TED",
-        "summary": "Geoffrey Hinton helped create the neural networks behind today's AI, won a Nobel Prize for it — and has spent the years since warning about where it's headed. In conversation with journalist Nicholas Thompson, Hinton shares the AI risks he's worried about,…",
+        "title": "Why Great Art Requires Risk | Alex Van Halen, David Lee Roth and Robert Vargas | TED",
+        "summary": "Van Halen drummer and co-founder Alex Van Halen and lead singer David Lee Roth sit down with visual artist Robert Vargas, who paints freehand murals up to twenty stories tall, to reveal the two-step recipe behind great art: do your homework, then break every…",
         "needsSummary": true,
         "readMore": null,
-        "url": "https://www.youtube.com/watch?v=L8HdlknRkA4",
-        "publishedAt": "2026-11-24T18:00:35+00:00",
+        "url": "https://www.youtube.com/watch?v=78C3_lu0blQ",
+        "publishedAt": "2026-11-21T16:00:05+00:00",
         "subtopics": [
-          "AI & smart tools",
-          "Communication"
+          "Entrepreneurship",
+          "Personal finance"
         ],
         "sources": [
           {
             "name": "TED",
-            "url": "https://www.youtube.com/watch?v=L8HdlknRkA4",
-            "publishedAt": "2026-11-24T18:00:35+00:00",
+            "url": "https://www.youtube.com/watch?v=78C3_lu0blQ",
+            "publishedAt": "2026-11-21T16:00:05+00:00",
             "tier": 2
           }
         ],
@@ -2547,14 +2621,51 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 4.053,
-        "firstSeen": "2026-11-24T18:33:38.859710+00:00",
+        "score": 3.699,
+        "firstSeen": "2026-11-21T22:43:44.186297+00:00",
         "kind": "video",
         "video": {
-          "id": "L8HdlknRkA4",
-          "thumbUrl": "https://i1.ytimg.com/vi/L8HdlknRkA4/hqdefault.jpg",
+          "id": "78C3_lu0blQ",
+          "thumbUrl": "https://i4.ytimg.com/vi/78C3_lu0blQ/hqdefault.jpg",
           "duration": null,
-          "watchUrl": "https://www.youtube.com/watch?v=L8HdlknRkA4",
+          "watchUrl": "https://www.youtube.com/watch?v=78C3_lu0blQ",
+          "channel": "TED"
+        }
+      },
+      {
+        "id": "2e01fe09c314",
+        "category": "growth",
+        "lang": "en",
+        "title": "Want Someone to Change? Ask This Question | Philip Jameson | TED",
+        "summary": "Why is it so hard to get someone to change? Leadership expert Philip Jameson has spent years watching people pitch smart ideas at work, only to be met with colleagues resistant to adjusting how things get done.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.youtube.com/watch?v=VgOm8nqPlD4",
+        "publishedAt": "2026-11-20T16:00:02+00:00",
+        "subtopics": [
+          "Presentation & speaking",
+          "Leadership"
+        ],
+        "sources": [
+          {
+            "name": "TED",
+            "url": "https://www.youtube.com/watch?v=VgOm8nqPlD4",
+            "publishedAt": "2026-11-20T16:00:02+00:00",
+            "tier": 2
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": false,
+        "score": 3.68,
+        "firstSeen": "2026-11-20T23:38:13.507722+00:00",
+        "kind": "video",
+        "video": {
+          "id": "VgOm8nqPlD4",
+          "thumbUrl": "https://i3.ytimg.com/vi/VgOm8nqPlD4/hqdefault.jpg",
+          "duration": null,
+          "watchUrl": "https://www.youtube.com/watch?v=VgOm8nqPlD4",
           "channel": "TED"
         }
       },
@@ -2629,64 +2740,28 @@
           }
         ],
         "isNew": false,
-        "score": 4.009,
+        "score": 3.668,
         "firstSeen": "2026-11-24T16:54:51.322543+00:00",
         "kind": "article"
       },
       {
-        "id": "8d271f50ee67",
+        "id": "7ba936e2e34c",
         "category": "growth",
         "lang": "en",
-        "title": "How Fossil Fuel Companies Keep Your Energy Costs High | Jon Powers | TED",
-        "summary": "Solar energy and storage are the fastest, cheapest ways to add electricity to the grid. So why are small towns across the US pausing or banning these projects?",
+        "title": "Why Clean Energy Is an Unstoppable Force | Michael Liebreich | TED",
+        "summary": "Have you heard the clean energy transition is failing? Energy analyst Michael Liebreich says to look again.",
         "needsSummary": true,
         "readMore": null,
-        "url": "https://www.youtube.com/watch?v=-Kv_5EUjGaE",
-        "publishedAt": "2026-11-29T16:00:09+00:00",
-        "subtopics": [
-          "Entrepreneurship"
-        ],
-        "sources": [
-          {
-            "name": "TED",
-            "url": "https://www.youtube.com/watch?v=-Kv_5EUjGaE",
-            "publishedAt": "2026-11-29T16:00:09+00:00",
-            "tier": 2
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 3.891,
-        "firstSeen": "2026-11-29T23:39:36.226616+00:00",
-        "kind": "video",
-        "video": {
-          "id": "-Kv_5EUjGaE",
-          "thumbUrl": "https://i2.ytimg.com/vi/-Kv_5EUjGaE/hqdefault.jpg",
-          "duration": null,
-          "watchUrl": "https://www.youtube.com/watch?v=-Kv_5EUjGaE",
-          "channel": "TED"
-        }
-      },
-      {
-        "id": "2d8c2436e585",
-        "category": "growth",
-        "lang": "en",
-        "title": "The Surprising Beauty of Mosquitos | Felix Hol | TED",
-        "summary": "Most people hate mosquitoes, but biotechnologist and TED Fellow Felix Hol thinks they're beautiful. He takes us inside his lab, where his team developed some unusual ways to study how these blood-sucking insects find us and feed so fast.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.youtube.com/watch?v=Zsc9B3-1kTI",
-        "publishedAt": "2026-11-27T16:00:05+00:00",
+        "url": "https://www.youtube.com/watch?v=ACCnhY1fKoI",
+        "publishedAt": "2026-11-19T16:00:15+00:00",
         "subtopics": [
           "Communication"
         ],
         "sources": [
           {
             "name": "TED",
-            "url": "https://www.youtube.com/watch?v=Zsc9B3-1kTI",
-            "publishedAt": "2026-11-27T16:00:05+00:00",
+            "url": "https://www.youtube.com/watch?v=ACCnhY1fKoI",
+            "publishedAt": "2026-11-19T16:00:15+00:00",
             "tier": 2
           }
         ],
@@ -2694,123 +2769,14 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.843,
-        "firstSeen": "2026-11-27T17:08:01.829317+00:00",
+        "score": 3.661,
+        "firstSeen": "2026-11-20T00:14:56.801298+00:00",
         "kind": "video",
         "video": {
-          "id": "Zsc9B3-1kTI",
-          "thumbUrl": "https://i3.ytimg.com/vi/Zsc9B3-1kTI/hqdefault.jpg",
+          "id": "ACCnhY1fKoI",
+          "thumbUrl": "https://i2.ytimg.com/vi/ACCnhY1fKoI/hqdefault.jpg",
           "duration": null,
-          "watchUrl": "https://www.youtube.com/watch?v=Zsc9B3-1kTI",
-          "channel": "TED"
-        }
-      },
-      {
-        "id": "4ac6edca26ca",
-        "category": "growth",
-        "lang": "en",
-        "title": "How to Make Friends (and Keep Them) | Sheridan Voysey | TED",
-        "summary": "Who could you call at 2am when everything’s gone wrong? Friendship expert Sheridan Voysey believes we’re in a friendship recession, with many of us forgetting how to foster meaningful relationships.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.youtube.com/watch?v=1YlG1FeOqoQ",
-        "publishedAt": "2026-11-26T16:00:04+00:00",
-        "subtopics": [
-          "Relationships"
-        ],
-        "sources": [
-          {
-            "name": "TED",
-            "url": "https://www.youtube.com/watch?v=1YlG1FeOqoQ",
-            "publishedAt": "2026-11-26T16:00:04+00:00",
-            "tier": 2
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 3.819,
-        "firstSeen": "2026-11-26T16:17:57.340537+00:00",
-        "kind": "video",
-        "video": {
-          "id": "1YlG1FeOqoQ",
-          "thumbUrl": "https://i2.ytimg.com/vi/1YlG1FeOqoQ/hqdefault.jpg",
-          "duration": null,
-          "watchUrl": "https://www.youtube.com/watch?v=1YlG1FeOqoQ",
-          "channel": "TED"
-        }
-      },
-      {
-        "id": "828e95c01fbc",
-        "category": "growth",
-        "lang": "en",
-        "title": "Why does romance feel so dead? #TEDTalks",
-        "summary": "Every rom-com tells us what romance is supposed to look like — but does seeking it only in relationships mean we’re missing it everywhere else? Check out the full episode of @cornerpiecepod, at",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.youtube.com/shorts/M-57qFII51A",
-        "publishedAt": "2026-11-24T22:00:36+00:00",
-        "subtopics": [
-          "Relationships"
-        ],
-        "sources": [
-          {
-            "name": "TED",
-            "url": "https://www.youtube.com/shorts/M-57qFII51A",
-            "publishedAt": "2026-11-24T22:00:36+00:00",
-            "tier": 2
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 3.781,
-        "firstSeen": "2026-11-25T01:52:24.422601+00:00",
-        "kind": "video",
-        "video": {
-          "id": "M-57qFII51A",
-          "thumbUrl": "https://i2.ytimg.com/vi/M-57qFII51A/hqdefault.jpg",
-          "duration": null,
-          "watchUrl": "https://www.youtube.com/watch?v=M-57qFII51A",
-          "channel": "TED"
-        }
-      },
-      {
-        "id": "2430dc32231a",
-        "category": "growth",
-        "lang": "en",
-        "title": "Can You Spot the Lies in Your News Feed? | Laura Smythe | TED",
-        "summary": "Laura Smythe spent years in legacy newsrooms, and she thinks the habits journalists use to vet information should belong to all of us. Using Fyre Festival as a cautionary tale, she explains why media literacy is a vital skill in our age of deepfakes and…",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.youtube.com/watch?v=39-b_QsTfjU",
-        "publishedAt": "2026-11-24T20:00:17+00:00",
-        "subtopics": [
-          "Communication",
-          "Behaviour change"
-        ],
-        "sources": [
-          {
-            "name": "TED",
-            "url": "https://www.youtube.com/watch?v=39-b_QsTfjU",
-            "publishedAt": "2026-11-24T20:00:17+00:00",
-            "tier": 2
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 3.779,
-        "firstSeen": "2026-11-25T01:52:24.422601+00:00",
-        "kind": "video",
-        "video": {
-          "id": "39-b_QsTfjU",
-          "thumbUrl": "https://i4.ytimg.com/vi/39-b_QsTfjU/hqdefault.jpg",
-          "duration": null,
-          "watchUrl": "https://www.youtube.com/watch?v=39-b_QsTfjU",
+          "watchUrl": "https://www.youtube.com/watch?v=ACCnhY1fKoI",
           "channel": "TED"
         }
       },
@@ -2841,7 +2807,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.733,
+        "score": 3.635,
         "firstSeen": "2026-11-24T16:54:51.322543+00:00",
         "kind": "video",
         "video": {
@@ -2853,113 +2819,39 @@
         }
       },
       {
-        "id": "c6b1daa8a71a",
+        "id": "770fdcb15a4d",
         "category": "growth",
         "lang": "en",
-        "title": "Why Great Art Requires Risk | Alex Van Halen, David Lee Roth and Robert Vargas | TED",
-        "summary": "Van Halen drummer and co-founder Alex Van Halen and lead singer David Lee Roth sit down with visual artist Robert Vargas, who paints freehand murals up to twenty stories tall, to reveal the two-step recipe behind great art: do your homework, then break every…",
+        "title": "Startup School Europe 2027!",
+        "summary": "Startup School is coming to the UK! Hear from Paul Graham, Garry Tan, and founders like James Hawkins from PostHog, Philip Johnston from Starcloud, and Hiroki Takeuchi from GoCardless.",
         "needsSummary": true,
         "readMore": null,
-        "url": "https://www.youtube.com/watch?v=78C3_lu0blQ",
-        "publishedAt": "2026-11-21T16:00:05+00:00",
+        "url": "https://www.youtube.com/shorts/8gOkTwEHTP8",
+        "publishedAt": "2026-11-25T17:19:05+00:00",
         "subtopics": [
-          "Entrepreneurship",
-          "Personal finance"
+          "Entrepreneurship"
         ],
         "sources": [
           {
-            "name": "TED",
-            "url": "https://www.youtube.com/watch?v=78C3_lu0blQ",
-            "publishedAt": "2026-11-21T16:00:05+00:00",
-            "tier": 2
+            "name": "Y Combinator",
+            "url": "https://www.youtube.com/shorts/8gOkTwEHTP8",
+            "publishedAt": "2026-11-25T17:19:05+00:00",
+            "tier": 3
           }
         ],
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.713,
-        "firstSeen": "2026-11-21T22:43:44.186297+00:00",
+        "score": 3.482,
+        "firstSeen": "2026-11-25T17:44:48.092040+00:00",
         "kind": "video",
         "video": {
-          "id": "78C3_lu0blQ",
-          "thumbUrl": "https://i4.ytimg.com/vi/78C3_lu0blQ/hqdefault.jpg",
+          "id": "8gOkTwEHTP8",
+          "thumbUrl": "https://i1.ytimg.com/vi/8gOkTwEHTP8/hqdefault.jpg",
           "duration": null,
-          "watchUrl": "https://www.youtube.com/watch?v=78C3_lu0blQ",
-          "channel": "TED"
-        }
-      },
-      {
-        "id": "2e01fe09c314",
-        "category": "growth",
-        "lang": "en",
-        "title": "Want Someone to Change? Ask This Question | Philip Jameson | TED",
-        "summary": "Why is it so hard to get someone to change? Leadership expert Philip Jameson has spent years watching people pitch smart ideas at work, only to be met with colleagues resistant to adjusting how things get done.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.youtube.com/watch?v=VgOm8nqPlD4",
-        "publishedAt": "2026-11-20T16:00:02+00:00",
-        "subtopics": [
-          "Presentation & speaking",
-          "Leadership"
-        ],
-        "sources": [
-          {
-            "name": "TED",
-            "url": "https://www.youtube.com/watch?v=VgOm8nqPlD4",
-            "publishedAt": "2026-11-20T16:00:02+00:00",
-            "tier": 2
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 3.694,
-        "firstSeen": "2026-11-20T23:38:13.507722+00:00",
-        "kind": "video",
-        "video": {
-          "id": "VgOm8nqPlD4",
-          "thumbUrl": "https://i3.ytimg.com/vi/VgOm8nqPlD4/hqdefault.jpg",
-          "duration": null,
-          "watchUrl": "https://www.youtube.com/watch?v=VgOm8nqPlD4",
-          "channel": "TED"
-        }
-      },
-      {
-        "id": "7ba936e2e34c",
-        "category": "growth",
-        "lang": "en",
-        "title": "Why Clean Energy Is an Unstoppable Force | Michael Liebreich | TED",
-        "summary": "Have you heard the clean energy transition is failing? Energy analyst Michael Liebreich says to look again.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.youtube.com/watch?v=ACCnhY1fKoI",
-        "publishedAt": "2026-11-19T16:00:15+00:00",
-        "subtopics": [
-          "Communication"
-        ],
-        "sources": [
-          {
-            "name": "TED",
-            "url": "https://www.youtube.com/watch?v=ACCnhY1fKoI",
-            "publishedAt": "2026-11-19T16:00:15+00:00",
-            "tier": 2
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 3.675,
-        "firstSeen": "2026-11-20T00:14:56.801298+00:00",
-        "kind": "video",
-        "video": {
-          "id": "ACCnhY1fKoI",
-          "thumbUrl": "https://i2.ytimg.com/vi/ACCnhY1fKoI/hqdefault.jpg",
-          "duration": null,
-          "watchUrl": "https://www.youtube.com/watch?v=ACCnhY1fKoI",
-          "channel": "TED"
+          "watchUrl": "https://www.youtube.com/watch?v=8gOkTwEHTP8",
+          "channel": "Y Combinator"
         }
       },
       {
@@ -2987,45 +2879,9 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.661,
+        "score": 3.466,
         "firstSeen": "2026-11-26T16:17:57.340537+00:00",
         "kind": "article"
-      },
-      {
-        "id": "770fdcb15a4d",
-        "category": "growth",
-        "lang": "en",
-        "title": "Startup School Europe 2027!",
-        "summary": "Startup School is coming to the UK! Hear from Paul Graham, Garry Tan, and founders like James Hawkins from PostHog, Philip Johnston from Starcloud, and Hiroki Takeuchi from GoCardless.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.youtube.com/shorts/8gOkTwEHTP8",
-        "publishedAt": "2026-11-25T17:19:05+00:00",
-        "subtopics": [
-          "Entrepreneurship"
-        ],
-        "sources": [
-          {
-            "name": "Y Combinator",
-            "url": "https://www.youtube.com/shorts/8gOkTwEHTP8",
-            "publishedAt": "2026-11-25T17:19:05+00:00",
-            "tier": 3
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 3.498,
-        "firstSeen": "2026-11-25T17:44:48.092040+00:00",
-        "kind": "video",
-        "video": {
-          "id": "8gOkTwEHTP8",
-          "thumbUrl": "https://i1.ytimg.com/vi/8gOkTwEHTP8/hqdefault.jpg",
-          "duration": null,
-          "watchUrl": "https://www.youtube.com/watch?v=8gOkTwEHTP8",
-          "channel": "Y Combinator"
-        }
       },
       {
         "id": "2a99f168595c",
@@ -3052,156 +2908,8 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.438,
+        "score": 3.294,
         "firstSeen": "2026-11-25T17:44:48.092040+00:00",
-        "kind": "article"
-      },
-      {
-        "id": "79a22f2e5650",
-        "category": "growth",
-        "lang": "en",
-        "title": "The Download: AI swamping open records, and firefighting for permafrost",
-        "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. AI is straining America’s open records systems AI has intensified investors’ interest in public records.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.technologyreview.com/2026/11/25/1149808/the-download-ai-open-records-permafrost-fires/",
-        "publishedAt": "2026-11-25T13:10:00+00:00",
-        "subtopics": [
-          "AI & smart tools",
-          "Entrepreneurship",
-          "Personal finance"
-        ],
-        "sources": [
-          {
-            "name": "MIT Technology Review",
-            "url": "https://www.technologyreview.com/2026/11/25/1149808/the-download-ai-open-records-permafrost-fires/",
-            "publishedAt": "2026-11-25T13:10:00+00:00",
-            "tier": 2
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 3.403,
-        "firstSeen": "2026-11-25T16:44:02.264845+00:00",
-        "kind": "article"
-      },
-      {
-        "id": "069f94445fa0",
-        "category": "growth",
-        "lang": "en",
-        "title": "Quoting Jack Despain Zhou",
-        "summary": "Among the many already existing effects of AI has been a great de-individualization. I open a YouTube video, and I hear Claude.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://simonwillison.net/2026/Nov/26/jack-despain-zhou/",
-        "publishedAt": "2026-11-26T15:09:31+00:00",
-        "subtopics": [
-          "AI & smart tools",
-          "Presentation & speaking"
-        ],
-        "sources": [
-          {
-            "name": "Simon Willison",
-            "url": "https://simonwillison.net/2026/Nov/26/jack-despain-zhou/",
-            "publishedAt": "2026-11-26T15:09:31+00:00",
-            "tier": 3
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 3.387,
-        "firstSeen": "2026-11-26T16:17:57.340537+00:00",
-        "kind": "article"
-      },
-      {
-        "id": "b0deea04c96b",
-        "category": "growth",
-        "lang": "en",
-        "title": "AI is straining America’s open records systems",
-        "summary": "In Panton, Vermont, population 660, town clerk Kyle Rowe did it all. He crafted budgets, paid vendors, handled property tax disputes, and served as the town’s zoning supervisor and presiding elections officer.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.technologyreview.com/2026/11/25/1149702/ai-is-straining-americas-open-records-systems/",
-        "publishedAt": "2026-11-25T10:00:00+00:00",
-        "subtopics": [
-          "AI & smart tools"
-        ],
-        "sources": [
-          {
-            "name": "MIT Technology Review",
-            "url": "https://www.technologyreview.com/2026/11/25/1149702/ai-is-straining-americas-open-records-systems/",
-            "publishedAt": "2026-11-25T10:00:00+00:00",
-            "tier": 2
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 3.375,
-        "firstSeen": "2026-11-25T16:44:02.264845+00:00",
-        "kind": "article"
-      },
-      {
-        "id": "7fcbebbe6634",
-        "category": "growth",
-        "lang": "en",
-        "title": "sqlite3_rsync: Database Remote-Copy Tool For SQLite",
-        "summary": "sqlite3_rsync: Database Remote-Copy Tool For SQLite This additional SQLite tool has been around for a while now - it was added as \"experimental\" in SQLite 3.47.0 in October 2024 and enhanced in SQLite 3.50.0 in May 2025 . It was only today that I understood…",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://simonwillison.net/2026/Nov/26/sqlite3-rsync/",
-        "publishedAt": "2026-11-26T06:08:25+00:00",
-        "subtopics": [
-          "AI & smart tools"
-        ],
-        "sources": [
-          {
-            "name": "Simon Willison",
-            "url": "https://simonwillison.net/2026/Nov/26/sqlite3-rsync/",
-            "publishedAt": "2026-11-26T06:08:25+00:00",
-            "tier": 3
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 3.276,
-        "firstSeen": "2026-11-26T16:17:57.340537+00:00",
-        "kind": "article"
-      },
-      {
-        "id": "4faaa3acd738",
-        "category": "growth",
-        "lang": "en",
-        "title": "The New York Times warns photographers not to update Photoshop over AI features",
-        "summary": "My comment on The New York Times warns photographers not to update Photoshop over AI features — Hacker News. I had a NYT photographer take my picture at my home earlier this year (for a story about Moltbook, oddly enough).",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://simonwillison.net/2026/Nov/26/hn-50651685/",
-        "publishedAt": "2026-11-26T05:08:46+00:00",
-        "subtopics": [
-          "AI & smart tools"
-        ],
-        "sources": [
-          {
-            "name": "Simon Willison",
-            "url": "https://simonwillison.net/2026/Nov/26/hn-50651685/",
-            "publishedAt": "2026-11-26T05:08:46+00:00",
-            "tier": 3
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 3.264,
-        "firstSeen": "2026-11-26T16:17:57.340537+00:00",
         "kind": "article"
       },
       {
@@ -3229,7 +2937,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.243,
+        "score": 3.232,
         "firstSeen": "2026-11-11T23:59:08.056619+00:00",
         "kind": "video",
         "video": {
@@ -3241,81 +2949,24 @@
         }
       },
       {
-        "id": "89344730bc5c",
+        "id": "069f94445fa0",
         "category": "growth",
         "lang": "en",
-        "title": "The Download: AI’s gas power boom and a consciousness reality check",
-        "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Data centers are getting their own natural gas power plants One of the biggest obstacles to building a data center is…",
+        "title": "Quoting Jack Despain Zhou",
+        "summary": "Among the many already existing effects of AI has been a great de-individualization. I open a YouTube video, and I hear Claude.",
         "needsSummary": true,
         "readMore": null,
-        "url": "https://www.technologyreview.com/2026/11/24/1149669/the-download-data-centers-gas-ai-consciousness/",
-        "publishedAt": "2026-11-24T13:10:00+00:00",
+        "url": "https://simonwillison.net/2026/Nov/26/jack-despain-zhou/",
+        "publishedAt": "2026-11-26T15:09:31+00:00",
         "subtopics": [
-          "AI & smart tools"
-        ],
-        "sources": [
-          {
-            "name": "MIT Technology Review",
-            "url": "https://www.technologyreview.com/2026/11/24/1149669/the-download-data-centers-gas-ai-consciousness/",
-            "publishedAt": "2026-11-24T13:10:00+00:00",
-            "tier": 2
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 3.222,
-        "firstSeen": "2026-11-24T16:54:51.322543+00:00",
-        "kind": "article"
-      },
-      {
-        "id": "84edfb5a3847",
-        "category": "growth",
-        "lang": "en",
-        "title": "Data centers are getting their own natural gas power plants",
-        "summary": "One of the biggest roadblocks to starting up a data center is getting approval to connect to the electric grid—a wait that could last as long as a decade. Some developers aren’t willing to wait and are instead opting to build their own off-grid, or…",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.technologyreview.com/2026/11/24/1149622/data-centers-natural-gas/",
-        "publishedAt": "2026-11-24T11:00:00+00:00",
-        "subtopics": [
-          "AI & smart tools"
-        ],
-        "sources": [
-          {
-            "name": "MIT Technology Review",
-            "url": "https://www.technologyreview.com/2026/11/24/1149622/data-centers-natural-gas/",
-            "publishedAt": "2026-11-24T11:00:00+00:00",
-            "tier": 2
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 3.208,
-        "firstSeen": "2026-11-24T16:54:51.322543+00:00",
-        "kind": "article"
-      },
-      {
-        "id": "04a9805dfa55",
-        "category": "growth",
-        "lang": "en",
-        "title": "Quoting Scott Aaronson",
-        "summary": "It’s now obvious that we’ll be getting, not one-off solutions to this or that complexity question, but a whole new continent of mathematical truth, one that we’d previously only glimpsed through fog. Picture van Leeuwenhoek first training a microscope on…",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://simonwillison.net/2026/Nov/25/scott-aaronson/",
-        "publishedAt": "2026-11-25T23:26:32+00:00",
-        "subtopics": [
-          "AI & smart tools"
+          "AI & smart tools",
+          "Presentation & speaking"
         ],
         "sources": [
           {
             "name": "Simon Willison",
-            "url": "https://simonwillison.net/2026/Nov/25/scott-aaronson/",
-            "publishedAt": "2026-11-25T23:26:32+00:00",
+            "url": "https://simonwillison.net/2026/Nov/26/jack-despain-zhou/",
+            "publishedAt": "2026-11-26T15:09:31+00:00",
             "tier": 3
           }
         ],
@@ -3323,8 +2974,8 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.202,
-        "firstSeen": "2026-11-26T01:29:33.997780+00:00",
+        "score": 3.187,
+        "firstSeen": "2026-11-26T16:17:57.340537+00:00",
         "kind": "article"
       },
       {
@@ -3353,7 +3004,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.17,
+        "score": 3.161,
         "firstSeen": "2026-11-06T22:40:05.735370+00:00",
         "kind": "video",
         "video": {
@@ -3391,7 +3042,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.144,
+        "score": 3.135,
         "firstSeen": "2026-11-05T13:55:33.610822+00:00",
         "kind": "video",
         "video": {
@@ -3427,7 +3078,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.125,
+        "score": 3.116,
         "firstSeen": "2026-11-03T13:33:04.792558+00:00",
         "kind": "video",
         "video": {
@@ -3437,6 +3088,93 @@
           "watchUrl": "https://www.youtube.com/watch?v=lqdc1MeyIfs",
           "channel": "Y Combinator"
         }
+      },
+      {
+        "id": "7fcbebbe6634",
+        "category": "growth",
+        "lang": "en",
+        "title": "sqlite3_rsync: Database Remote-Copy Tool For SQLite",
+        "summary": "sqlite3_rsync: Database Remote-Copy Tool For SQLite This additional SQLite tool has been around for a while now - it was added as \"experimental\" in SQLite 3.47.0 in October 2024 and enhanced in SQLite 3.50.0 in May 2025 . It was only today that I understood…",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://simonwillison.net/2026/Nov/26/sqlite3-rsync/",
+        "publishedAt": "2026-11-26T06:08:25+00:00",
+        "subtopics": [
+          "AI & smart tools"
+        ],
+        "sources": [
+          {
+            "name": "Simon Willison",
+            "url": "https://simonwillison.net/2026/Nov/26/sqlite3-rsync/",
+            "publishedAt": "2026-11-26T06:08:25+00:00",
+            "tier": 3
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": false,
+        "score": 3.1,
+        "firstSeen": "2026-11-26T16:17:57.340537+00:00",
+        "kind": "article"
+      },
+      {
+        "id": "4faaa3acd738",
+        "category": "growth",
+        "lang": "en",
+        "title": "The New York Times warns photographers not to update Photoshop over AI features",
+        "summary": "My comment on The New York Times warns photographers not to update Photoshop over AI features — Hacker News. I had a NYT photographer take my picture at my home earlier this year (for a story about Moltbook, oddly enough).",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://simonwillison.net/2026/Nov/26/hn-50651685/",
+        "publishedAt": "2026-11-26T05:08:46+00:00",
+        "subtopics": [
+          "AI & smart tools"
+        ],
+        "sources": [
+          {
+            "name": "Simon Willison",
+            "url": "https://simonwillison.net/2026/Nov/26/hn-50651685/",
+            "publishedAt": "2026-11-26T05:08:46+00:00",
+            "tier": 3
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": false,
+        "score": 3.092,
+        "firstSeen": "2026-11-26T16:17:57.340537+00:00",
+        "kind": "article"
+      },
+      {
+        "id": "04a9805dfa55",
+        "category": "growth",
+        "lang": "en",
+        "title": "Quoting Scott Aaronson",
+        "summary": "It’s now obvious that we’ll be getting, not one-off solutions to this or that complexity question, but a whole new continent of mathematical truth, one that we’d previously only glimpsed through fog. Picture van Leeuwenhoek first training a microscope on…",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://simonwillison.net/2026/Nov/25/scott-aaronson/",
+        "publishedAt": "2026-11-25T23:26:32+00:00",
+        "subtopics": [
+          "AI & smart tools"
+        ],
+        "sources": [
+          {
+            "name": "Simon Willison",
+            "url": "https://simonwillison.net/2026/Nov/25/scott-aaronson/",
+            "publishedAt": "2026-11-25T23:26:32+00:00",
+            "tier": 3
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": false,
+        "score": 3.043,
+        "firstSeen": "2026-11-26T01:29:33.997780+00:00",
+        "kind": "article"
       },
       {
         "id": "945d5d526890",
@@ -3463,7 +3201,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.04,
+        "score": 3.023,
         "firstSeen": "2026-11-27T16:03:13.044839+00:00",
         "kind": "article"
       },
@@ -3492,7 +3230,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.037,
+        "score": 3.021,
         "firstSeen": "2026-11-27T16:03:13.044839+00:00",
         "kind": "article"
       },
@@ -3523,7 +3261,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 2.988,
+        "score": 2.878,
         "firstSeen": "2026-11-25T01:52:24.422601+00:00",
         "kind": "article"
       },
@@ -3553,37 +3291,8 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 2.946,
+        "score": 2.845,
         "firstSeen": "2026-11-24T18:33:38.859710+00:00",
-        "kind": "article"
-      },
-      {
-        "id": "f3349335f15c",
-        "category": "growth",
-        "lang": "en",
-        "title": "datasette-agent 0.7a1",
-        "summary": "Release: datasette-agent 0.7a1 A small improvement to Datasette Agent : chat sessions could already open an iframe side panel that could then navigate to different pages. This version improves navigation by fragment hashes, for deeper integration with other…",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://simonwillison.net/2026/Nov/24/datasette-agent/",
-        "publishedAt": "2026-11-24T03:45:57+00:00",
-        "subtopics": [
-          "AI & smart tools"
-        ],
-        "sources": [
-          {
-            "name": "Simon Willison",
-            "url": "https://simonwillison.net/2026/Nov/24/datasette-agent/",
-            "publishedAt": "2026-11-24T03:45:57+00:00",
-            "tier": 3
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 2.867,
-        "firstSeen": "2026-11-26T16:17:57.340537+00:00",
         "kind": "article"
       }
     ]
@@ -3622,7 +3331,7 @@
     {
       "id": "tagesschau-wirtschaft",
       "ok": true,
-      "items": 32,
+      "items": 26,
       "error": null
     },
     {
@@ -3723,9 +3432,9 @@
     },
     {
       "id": "behavioral-scientist",
-      "ok": true,
-      "items": 10,
-      "error": null
+      "ok": false,
+      "items": 0,
+      "error": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "id": "onefutureuseful",
@@ -3765,9 +3474,9 @@
     }
   ],
   "filteredOut": {
-    "football": 54,
-    "news": 75,
-    "medical": 10,
-    "growth": 37
+    "football": 69,
+    "news": 77,
+    "medical": 12,
+    "growth": 35
   }
 }
