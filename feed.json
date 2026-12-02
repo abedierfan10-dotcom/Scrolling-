@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T19:53:19.610723+00:00",
+  "generatedAt": "2026-12-02T01:05:02.818586+00:00",
   "windowsDays": {
     "football": 3,
     "news": 7,
@@ -35,28 +35,28 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 13.818,
+        "score": 12.978,
         "firstSeen": "2026-11-30T18:15:32.348269+00:00"
       },
       {
-        "id": "6131464279c5",
+        "id": "d0fc84becedd",
         "category": "football",
         "lang": "en",
-        "title": "A World Cup walkover? Five big questions before England’s playoff against Ukraine | Suzanne Wrack",
-        "summary": "Facing injury disruption and a chance to give minutes to less experienced players, Sarina Wiegman has much to ponder despite the Lionesses’ status as firm favourites Without wanting to be disrespectful to Ukraine, how have we ended up in a position where the…",
+        "title": "Papers: Garnacho offered Aston Villa exit by LaLiga club",
+        "summary": "The top stories and transfer rumours from Wednesday's newspapers...",
         "needsSummary": true,
         "readMore": null,
-        "url": "https://www.theguardian.com/football/2026/nov/30/england-women-world-cup-playoff-ukraine-qualifiers-sarina-wiegman-lionesses",
-        "publishedAt": "2026-11-30T19:20:01+00:00",
+        "url": "https://www.skysports.com/football/news/11095/13618823/aston-villa-transfer-news-alejandro-garnacho-offered-way-out-of-villa-park-by-spanish-side-getafe-paper-talk",
+        "publishedAt": "2026-12-01T23:00:00+00:00",
         "subtopics": [
-          "World Cup",
-          "Results"
+          "La Liga",
+          "Transfers"
         ],
         "sources": [
           {
-            "name": "The Guardian",
-            "url": "https://www.theguardian.com/football/2026/nov/30/england-women-world-cup-playoff-ukraine-qualifiers-sarina-wiegman-lionesses",
-            "publishedAt": "2026-11-30T19:20:01+00:00",
+            "name": "Sky Sports",
+            "url": "https://www.skysports.com/football/news/11095/13618823/aston-villa-transfer-news-alejandro-garnacho-offered-way-out-of-villa-park-by-spanish-side-getafe-paper-talk",
+            "publishedAt": "2026-12-01T23:00:00+00:00",
             "tier": 2
           }
         ],
@@ -64,8 +64,270 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": true,
-        "score": 9.443,
-        "firstSeen": "2026-11-30T19:53:19.610723+00:00"
+        "score": 7.791,
+        "firstSeen": "2026-12-02T01:05:02.818586+00:00",
+        "transfer": "RUMOUR"
+      },
+      {
+        "id": "81e8876155c4",
+        "category": "football",
+        "lang": "en",
+        "title": "Thomas-Asante double earns Coventry win over Ipswich",
+        "summary": "Brandon Thomas-Asante's double secures a vital win for Coventry City over Ipswich Town in the Premier League. The Sky Blues move up to 14th place and six points clear of the relegation zone after the 2-0 victory.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.bbc.co.uk/sport/football/videos/cr8685w9685wo?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-01T22:54:12+00:00",
+        "subtopics": [
+          "Premier League",
+          "Results"
+        ],
+        "sources": [
+          {
+            "name": "BBC Sport",
+            "url": "https://www.bbc.co.uk/sport/football/videos/cr8685w9685wo?at_medium=RSS&at_campaign=rss",
+            "publishedAt": "2026-12-01T22:54:12+00:00",
+            "tier": 2
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": true,
+        "score": 7.781,
+        "firstSeen": "2026-12-02T01:05:02.818586+00:00"
+      },
+      {
+        "id": "eb39a123927f",
+        "category": "football",
+        "lang": "en",
+        "title": "Bullish Wilkinson says Wales can still reach World Cup",
+        "summary": "Rhian Wilkinson insists Wales remain right in the hunt for a place at next year's Women's World Cup despite a home defeat by Norway in their play-off final first leg.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.bbc.co.uk/sport/football/articles/ckge3x994533o?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-01T22:35:45+00:00",
+        "subtopics": [
+          "World Cup",
+          "Results"
+        ],
+        "sources": [
+          {
+            "name": "BBC Sport",
+            "url": "https://www.bbc.co.uk/sport/football/articles/ckge3x994533o?at_medium=RSS&at_campaign=rss",
+            "publishedAt": "2026-12-01T22:35:45+00:00",
+            "tier": 2
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": true,
+        "score": 7.752,
+        "firstSeen": "2026-12-02T01:05:02.818586+00:00"
+      },
+      {
+        "id": "08d2410e5136",
+        "category": "football",
+        "lang": "en",
+        "title": "Coventry move six points clear of drop zone with win over Ipswich",
+        "summary": "Coventry moved six points clear of the Premier League relegation zone as Brandon Thomas-Asante's double gave them a 2-0 win over fellow newly promoted side Ipswich.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.skysports.com/football/coventry-city-vs-ipswich-town/report/559568",
+        "publishedAt": "2026-12-01T22:00:00+00:00",
+        "subtopics": [
+          "Premier League",
+          "Results"
+        ],
+        "sources": [
+          {
+            "name": "Sky Sports",
+            "url": "https://www.skysports.com/football/coventry-city-vs-ipswich-town/report/559568",
+            "publishedAt": "2026-12-01T22:00:00+00:00",
+            "tier": 2
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": true,
+        "score": 7.695,
+        "firstSeen": "2026-12-02T01:05:02.818586+00:00"
+      },
+      {
+        "id": "a11a0bc912b4",
+        "category": "football",
+        "lang": "en",
+        "title": "Ireland win but Wales and Scotland beaten in World Cup qualifying play-offs",
+        "summary": "Wales were beaten 2-1 by Norway in the first leg of their Women's World Cup qualifying round two play-off first leg at the Cardiff City Stadium.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.skysports.com/football/news/11095/13618908/womens-world-cup-qualifying-play-offs-wales-and-scotland-beaten-but-republic-of-ireland-win-in-poland",
+        "publishedAt": "2026-12-01T22:00:00+00:00",
+        "subtopics": [
+          "World Cup",
+          "Results"
+        ],
+        "sources": [
+          {
+            "name": "Sky Sports",
+            "url": "https://www.skysports.com/football/news/11095/13618908/womens-world-cup-qualifying-play-offs-wales-and-scotland-beaten-but-republic-of-ireland-win-in-poland",
+            "publishedAt": "2026-12-01T22:00:00+00:00",
+            "tier": 2
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": true,
+        "score": 7.695,
+        "firstSeen": "2026-12-02T01:05:02.818586+00:00"
+      },
+      {
+        "id": "3141651ee0b5",
+        "category": "football",
+        "lang": "en",
+        "title": "Norway comeback sinks Wales in World Cup play-off",
+        "summary": "Watch highlights as Norway hit back to beat Wales in World Cup qualification in Cardiff.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.bbc.co.uk/sport/football/videos/c51k9p48l1zko?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-01T21:39:47+00:00",
+        "subtopics": [
+          "World Cup",
+          "Results"
+        ],
+        "sources": [
+          {
+            "name": "BBC Sport",
+            "url": "https://www.bbc.co.uk/sport/football/videos/c51k9p48l1zko?at_medium=RSS&at_campaign=rss",
+            "publishedAt": "2026-12-01T21:39:47+00:00",
+            "tier": 2
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": true,
+        "score": 7.664,
+        "firstSeen": "2026-12-02T01:05:02.818586+00:00"
+      },
+      {
+        "id": "8736f2760932",
+        "category": "football",
+        "lang": "en",
+        "title": "Have England made most of lengthy World Cup qualification?",
+        "summary": "England have one foot in the 2027 Women's World Cup finals having beaten Ukraine 4-0 in the first leg of their play-off final.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.bbc.co.uk/sport/football/articles/ckyvdgp70qllo?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-01T21:38:17+00:00",
+        "subtopics": [
+          "World Cup",
+          "Results"
+        ],
+        "sources": [
+          {
+            "name": "BBC Sport",
+            "url": "https://www.bbc.co.uk/sport/football/articles/ckyvdgp70qllo?at_medium=RSS&at_campaign=rss",
+            "publishedAt": "2026-12-01T21:38:17+00:00",
+            "tier": 2
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": true,
+        "score": 7.662,
+        "firstSeen": "2026-12-02T01:05:02.818586+00:00"
+      },
+      {
+        "id": "63cdfee74f7a",
+        "category": "football",
+        "lang": "en",
+        "title": "Republic of Ireland's first-leg display 'deserves credit' - Ward",
+        "summary": "Republic of Ireland boss Carla Ward says her side \"dug deep and stuck together\" in their 1-0 Women's World Cup play-off first leg victory against Poland.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.bbc.co.uk/sport/articles/cwvg2k15nve0o?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-01T21:24:15+00:00",
+        "subtopics": [
+          "World Cup",
+          "Results"
+        ],
+        "sources": [
+          {
+            "name": "BBC Sport",
+            "url": "https://www.bbc.co.uk/sport/articles/cwvg2k15nve0o?at_medium=RSS&at_campaign=rss",
+            "publishedAt": "2026-12-01T21:24:15+00:00",
+            "tier": 2
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": true,
+        "score": 7.64,
+        "firstSeen": "2026-12-02T01:05:02.818586+00:00"
+      },
+      {
+        "id": "5ea4126076e0",
+        "category": "football",
+        "lang": "en",
+        "title": "England close on Women’s World Cup after Stanway double in Ukraine playoff",
+        "summary": "Ukraine 0-4 England (Olkhova 45og, Russo 63, Stanway 80 83) Stanway brace all but ensures place at Brazil 2027 England are 90 minutes away from securing their place at the Brazil World Cup, with Sarina Wiegman’s side taking a commanding four-goal lead over…",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.theguardian.com/football/2026/dec/01/ukraine-england-womens-world-cup-playoff-first-leg-match-report",
+        "publishedAt": "2026-12-01T19:09:55+00:00",
+        "subtopics": [
+          "World Cup",
+          "Results"
+        ],
+        "sources": [
+          {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/football/2026/dec/01/ukraine-england-womens-world-cup-playoff-first-leg-match-report",
+            "publishedAt": "2026-12-01T19:09:55+00:00",
+            "tier": 2
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": true,
+        "score": 7.443,
+        "firstSeen": "2026-12-02T01:05:02.818586+00:00"
+      },
+      {
+        "id": "f56c9aa051a5",
+        "category": "football",
+        "lang": "en",
+        "title": "England take control of World Cup destiny with dominant Ukraine win",
+        "summary": "England took control of their Women's World Cup qualifying campaign by beating Ukraine 4-0 in the first leg of their second-round play-off tie.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.skysports.com/football/ukraine-women-vs-england-women/report/578866",
+        "publishedAt": "2026-12-01T19:00:00+00:00",
+        "subtopics": [
+          "World Cup",
+          "Results"
+        ],
+        "sources": [
+          {
+            "name": "Sky Sports",
+            "url": "https://www.skysports.com/football/ukraine-women-vs-england-women/report/578866",
+            "publishedAt": "2026-12-01T19:00:00+00:00",
+            "tier": 2
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": true,
+        "score": 7.429,
+        "firstSeen": "2026-12-02T01:05:02.818586+00:00"
       },
       {
         "id": "fcaccaa9a852",
@@ -93,73 +355,9 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 7.861,
+        "score": 6.038,
         "firstSeen": "2026-11-30T18:15:32.348269+00:00",
         "transfer": "REPORTED"
-      },
-      {
-        "id": "70347c3bdd51",
-        "category": "football",
-        "lang": "en",
-        "title": "BBC Women's Football Weekly",
-        "summary": "Ben Haines, Fran Kirby, Lisa Evans & Nia Jones preview a big week of World Cup play-offs!",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.bbc.co.uk/sounds/play/p0pqplqd?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-11-30T19:14:00+00:00",
-        "subtopics": [
-          "World Cup",
-          "Upcoming"
-        ],
-        "sources": [
-          {
-            "name": "BBC Sport",
-            "url": "https://www.bbc.co.uk/sounds/play/p0pqplqd?at_medium=RSS&at_campaign=rss",
-            "publishedAt": "2026-11-30T19:14:00+00:00",
-            "tier": 2
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": true,
-        "score": 7.432,
-        "firstSeen": "2026-11-30T19:53:19.610723+00:00"
-      },
-      {
-        "id": "d6bb2e0f1fcf",
-        "category": "football",
-        "lang": "en",
-        "title": "Man City complain about five incidents in draw at Arsenal",
-        "summary": "Manchester City have complained about five separate incidents from their 2-2 draw at Arsenal in a formal letter written to Pro Ref on Monday, Sky Sports News understands.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.skysports.com/football/news/11095/13618539/man-city-complain-to-pro-ref-about-five-separate-incidents-in-controversial-arsenal-draw",
-        "publishedAt": "2026-11-30T18:51:00+00:00",
-        "subtopics": [
-          "Premier League",
-          "Results"
-        ],
-        "sources": [
-          {
-            "name": "Sky Sports",
-            "url": "https://www.skysports.com/football/news/11095/13618539/man-city-complain-to-pro-ref-about-five-separate-incidents-in-controversial-arsenal-draw",
-            "publishedAt": "2026-11-30T18:51:00+00:00",
-            "tier": 2
-          },
-          {
-            "name": "BBC Sport",
-            "url": "https://www.bbc.co.uk/sport/football/articles/c68x019reje4o?at_medium=RSS&at_campaign=rss",
-            "publishedAt": "2026-11-30T18:08:40+00:00",
-            "tier": 2
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 7.194,
-        "firstSeen": "2026-11-30T18:15:32.348269+00:00"
       },
       {
         "id": "b2ccf1b0638d",
@@ -187,8 +385,37 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.395,
+        "score": 5.506,
         "firstSeen": "2026-11-29T23:39:36.226616+00:00"
+      },
+      {
+        "id": "3f2fda253325",
+        "category": "football",
+        "lang": "en",
+        "title": "How to watch every midweek PL game on Sky Sports this week",
+        "summary": "December starts with a full midweek round of Premier League fixtures – and you can watch every match on Sky Sports.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.skysports.com/football/news/11095/13618689/premier-league-watch-every-game-of-midweek-matchweek-13-fixtures-on-sky-sports-and-stream-with-no-contract-on-now",
+        "publishedAt": "2026-12-01T12:00:00+00:00",
+        "subtopics": [
+          "Premier League",
+          "Upcoming"
+        ],
+        "sources": [
+          {
+            "name": "Sky Sports",
+            "url": "https://www.skysports.com/football/news/11095/13618689/premier-league-watch-every-game-of-midweek-matchweek-13-fixtures-on-sky-sports-and-stream-with-no-contract-on-now",
+            "publishedAt": "2026-12-01T12:00:00+00:00",
+            "tier": 2
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": true,
+        "score": 4.905,
+        "firstSeen": "2026-12-02T01:05:02.818586+00:00"
       },
       {
         "id": "e0d0b285b705",
@@ -216,66 +443,8 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.357,
+        "score": 4.855,
         "firstSeen": "2026-11-30T18:15:32.348269+00:00"
-      },
-      {
-        "id": "7e41ef8af4c5",
-        "category": "football",
-        "lang": "en",
-        "title": "Newcastle hold on after Barnes’s early penalty and bring Brighton back down to earth",
-        "summary": "Another defeat for Brighton. Their dream sequence is grinding to a halt.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.theguardian.com/football/2026/nov/29/brighton-newcastle-premier-league-match-report",
-        "publishedAt": "2026-11-29T16:25:20+00:00",
-        "subtopics": [
-          "Champions League",
-          "Results"
-        ],
-        "sources": [
-          {
-            "name": "The Guardian",
-            "url": "https://www.theguardian.com/football/2026/nov/29/brighton-newcastle-premier-league-match-report",
-            "publishedAt": "2026-11-29T16:25:20+00:00",
-            "tier": 2
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 6.156,
-        "firstSeen": "2026-11-29T23:39:36.226616+00:00"
-      },
-      {
-        "id": "d9d37e9b14ee",
-        "category": "football",
-        "lang": "en",
-        "title": "Brilliant Bournemouth make it 11 wins in a row after Kluivert strikes at Fulham",
-        "summary": "Marco Rose knows his Bournemouth side will get “no trophy” for being Europe’s most in-form side after they extended their winning run to 11 in all competitions with victory at Fulham. That, combined with Real Madrid’s defeat by Alavés on Saturday, ending…",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.theguardian.com/football/2026/nov/29/fulham-bournemouth-premier-league-match-report",
-        "publishedAt": "2026-11-29T16:17:21+00:00",
-        "subtopics": [
-          "La Liga",
-          "Results"
-        ],
-        "sources": [
-          {
-            "name": "The Guardian",
-            "url": "https://www.theguardian.com/football/2026/nov/29/fulham-bournemouth-premier-league-match-report",
-            "publishedAt": "2026-11-29T16:17:21+00:00",
-            "tier": 2
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 6.151,
-        "firstSeen": "2026-11-29T23:39:36.226616+00:00"
       },
       {
         "id": "5497f9bba26e",
@@ -303,37 +472,8 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.897,
+        "score": 4.37,
         "firstSeen": "2026-11-30T18:15:32.348269+00:00"
-      },
-      {
-        "id": "6c90241239ee",
-        "category": "football",
-        "lang": "en",
-        "title": "Jude Bellingham sent off for diving as Real Madrid slip to shock loss against Alavés",
-        "summary": "Jude Bellingham was sent off as Real Madrid were ⁠stunned 2-1 by Alavés in La Liga, ⁠their 10-game ⁠winning ​run in all competitions ending with their first home ⁠defeat this season. Toni ⁠Martínez scored in the first half ​and Ángel Pérez struck in ‌the…",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.theguardian.com/football/2026/nov/28/jude-bellingham-sent-off-for-diving-real-madrid-alaves-la-liga",
-        "publishedAt": "2026-11-28T22:35:08+00:00",
-        "subtopics": [
-          "La Liga",
-          "Results"
-        ],
-        "sources": [
-          {
-            "name": "The Guardian",
-            "url": "https://www.theguardian.com/football/2026/nov/28/jude-bellingham-sent-off-for-diving-real-madrid-alaves-la-liga",
-            "publishedAt": "2026-11-28T22:35:08+00:00",
-            "tier": 2
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 5.622,
-        "firstSeen": "2026-11-28T23:18:21.935088+00:00"
       },
       {
         "id": "7630308f20e1",
@@ -361,108 +501,21 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.427,
+        "score": 3.881,
         "firstSeen": "2026-11-30T18:15:32.348269+00:00"
-      },
-      {
-        "id": "42898ddc20e9",
-        "category": "football",
-        "lang": "en",
-        "title": "In-form McBurnie leading 'surprise package' Hull's rise",
-        "summary": "BBC Sport explores the revival of Oli McBurnie, who scored again on Sunday to help Hull City continue their surprising climb up the Premier League table.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.bbc.co.uk/sport/football/articles/ckreg5er8l0po?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-11-30T07:37:15+00:00",
-        "subtopics": [
-          "Premier League",
-          "Tables"
-        ],
-        "sources": [
-          {
-            "name": "BBC Sport",
-            "url": "https://www.bbc.co.uk/sport/football/articles/ckreg5er8l0po?at_medium=RSS&at_campaign=rss",
-            "publishedAt": "2026-11-30T07:37:15+00:00",
-            "tier": 2
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 4.959,
-        "firstSeen": "2026-11-30T18:15:32.348269+00:00"
-      },
-      {
-        "id": "80fe36883b49",
-        "category": "football",
-        "lang": "en",
-        "title": "A privilege to have 'special' Maddison - De Zerbi",
-        "summary": "Tottenham head coach Roberto De Zerbi praises the performance of James Maddison, who scored twice in their win at Sunderland in the Premier League.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.bbc.co.uk/sport/football/videos/cqdj12vmg1vxo?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-11-29T16:54:41+00:00",
-        "subtopics": [
-          "Premier League",
-          "Results"
-        ],
-        "sources": [
-          {
-            "name": "BBC Sport",
-            "url": "https://www.bbc.co.uk/sport/football/videos/cqdj12vmg1vxo?at_medium=RSS&at_campaign=rss",
-            "publishedAt": "2026-11-29T16:54:41+00:00",
-            "tier": 2
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 4.676,
-        "firstSeen": "2026-11-29T23:39:36.226616+00:00"
-      },
-      {
-        "id": "864fff88b929",
-        "category": "football",
-        "lang": "en",
-        "title": "Manchester United need it to be their darkest hour on the pitch to avoid unthinkable | Jonathan Wilson",
-        "summary": "Mauricio Pochettino desperately needs a breakthrough at Manchester United as the threat of relegation grows Presented with a fresh start, there is little fans can do other than hope. A great roar greeted Mauricio Pochettino as he emerged from the tunnel, a…",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.theguardian.com/football/2026/nov/28/manchester-united-mauricio-pochettino-brentford-relegation-threat",
-        "publishedAt": "2026-11-28T18:44:38+00:00",
-        "subtopics": [
-          "International",
-          "Results"
-        ],
-        "sources": [
-          {
-            "name": "The Guardian",
-            "url": "https://www.theguardian.com/football/2026/nov/28/manchester-united-mauricio-pochettino-brentford-relegation-threat",
-            "publishedAt": "2026-11-28T18:44:38+00:00",
-            "tier": 2
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 3.045,
-        "firstSeen": "2026-11-28T23:18:21.935088+00:00"
       }
     ],
     "news": [
       {
-        "id": "88a4b44b0f8c",
+        "id": "50f34550caba",
         "category": "news",
         "lang": "de",
-        "title": "Marktbericht: DAX kann Plus nicht halten",
-        "summary": "Mit einem ruhigen Handelstag verabschiedet sich der DAX von einem spektakulären Börsenmonat. Trotz einer weiter sinkenden Inflation driftete der Leitindex leicht ins Minus.",
+        "title": "Wirtschaft vor acht vom 01.12.2026",
+        "summary": "Wirtschaft vor acht vom 01.12.2026",
         "needsSummary": true,
         "readMore": null,
-        "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-geldanlage-inflation-102.html",
-        "publishedAt": "2026-11-30T17:08:36+00:00",
+        "url": "https://www.tagesschau.de/video/video-1693572.html",
+        "publishedAt": "2026-12-01T20:20:47+00:00",
         "subtopics": [
           "Germany",
           "Economy"
@@ -470,34 +523,134 @@
         "sources": [
           {
             "name": "Tagesschau",
-            "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-geldanlage-inflation-102.html",
-            "publishedAt": "2026-11-30T17:08:36+00:00",
+            "url": "https://www.tagesschau.de/video/video-1693572.html",
+            "publishedAt": "2026-12-01T20:20:47+00:00",
             "tier": 1
           },
           {
             "name": "Tagesschau",
-            "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-geldanlage-inflation-102.html",
-            "publishedAt": "2026-11-30T17:08:36+00:00",
+            "url": "https://www.tagesschau.de/multimedia/sendung/tagesschau24/boerselive/video-1693100.html",
+            "publishedAt": "2026-12-01T09:15:32+00:00",
             "tier": 1
           }
         ],
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
-        "isNew": false,
-        "score": 7.88,
-        "firstSeen": "2026-11-30T18:15:32.348269+00:00"
+        "isNew": true,
+        "score": 7.796,
+        "firstSeen": "2026-12-02T01:05:02.818586+00:00"
       },
       {
-        "id": "0d21916880da",
+        "id": "4bf6e4c8cae9",
         "category": "news",
         "lang": "de",
-        "title": "Die Rente wird zu einer Frage des Vertrauens",
-        "summary": "Im Rentenstreit vertrauen sich die Koalitionspartner kaum noch - nicht mal auf Zahlen können sie sich einigen. Am Abend berät Arbeitsminister Schweitzer mit führenden Unionsvertretern im Kanzleramt.",
+        "title": "Marktbericht: DAX wieder auf Erholungskurs",
+        "summary": "Die Unruhe im Technologiesektor hat sich etwas gelegt, und der neue Monat verheißt neuen Schwung. Der DAX konnte seinen Erholungskurs wieder aufnehmen.",
         "needsSummary": true,
         "readMore": null,
-        "url": "https://www.tagesschau.de/inland/innenpolitik/rente-spd-union-100.html",
-        "publishedAt": "2026-11-30T17:00:15+00:00",
+        "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-geldanlage-jahresendrally-100.html",
+        "publishedAt": "2026-12-01T17:20:42+00:00",
+        "subtopics": [
+          "Germany",
+          "Markets"
+        ],
+        "sources": [
+          {
+            "name": "Tagesschau",
+            "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-geldanlage-jahresendrally-100.html",
+            "publishedAt": "2026-12-01T17:20:42+00:00",
+            "tier": 1
+          },
+          {
+            "name": "Tagesschau",
+            "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-geldanlage-jahresendrally-100.html",
+            "publishedAt": "2026-12-01T17:20:42+00:00",
+            "tier": 1
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": true,
+        "score": 7.674,
+        "firstSeen": "2026-12-02T01:05:02.818586+00:00"
+      },
+      {
+        "id": "32b216fd456a",
+        "category": "news",
+        "lang": "de",
+        "title": "Vor Befragung im Kongress: Nvidia-Chef Huang weist Vorwürfe zurück",
+        "summary": "Vor seiner Befragung im US-Kongress hat der Nvidia-Chef erklärt, er glaube nicht, seiner Geliebten vertrauliche Informationen verraten zu haben. Sein Unternehmen befolge alle Regeln, seine Affären hätten jedoch Unruhe in den Konzern gebracht.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.tagesschau.de/wirtschaft/digitales/huang-nvidia-anhoerungen-kongress-usa-102.html",
+        "publishedAt": "2026-12-01T16:03:15+00:00",
+        "subtopics": [
+          "US",
+          "Germany",
+          "Business"
+        ],
+        "sources": [
+          {
+            "name": "Tagesschau",
+            "url": "https://www.tagesschau.de/wirtschaft/digitales/huang-nvidia-anhoerungen-kongress-usa-102.html",
+            "publishedAt": "2026-12-01T16:03:15+00:00",
+            "tier": 1
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": true,
+        "score": 7.623,
+        "firstSeen": "2026-12-02T01:05:02.818586+00:00"
+      },
+      {
+        "id": "fb68f2e1cd4c",
+        "category": "news",
+        "lang": "de",
+        "title": "Wahl des Regierungschefs: Überparteiliche Kandidaten in Sachsen-Anhalt gesucht",
+        "summary": "AfD-Kandidat Siegmund will am 8. Dezember Ministerpräsident von Sachsen-Anhalt werden.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-wahl-regierungschef-100.html",
+        "publishedAt": "2026-12-01T15:07:16+00:00",
+        "subtopics": [
+          "Germany",
+          "Elections"
+        ],
+        "sources": [
+          {
+            "name": "Tagesschau",
+            "url": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-wahl-regierungschef-100.html",
+            "publishedAt": "2026-12-01T15:07:16+00:00",
+            "tier": 1
+          },
+          {
+            "name": "Tagesschau",
+            "url": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-wahl-regierungschef-100.html",
+            "publishedAt": "2026-12-01T15:07:16+00:00",
+            "tier": 1
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": true,
+        "score": 7.587,
+        "firstSeen": "2026-12-02T01:05:02.818586+00:00"
+      },
+      {
+        "id": "fde7b77d36d1",
+        "category": "news",
+        "lang": "de",
+        "title": "Regierungskreise: Koalition wohl einig bei Frührente",
+        "summary": "Die Koalition scheint sich bei der abschlagsfreien Frührente nach 45 Beitragsjahren einig zu sein. Sie soll bleiben.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.tagesschau.de/inland/innenpolitik/bundesregierung-rente-mit-63-einigung-100.html",
+        "publishedAt": "2026-12-01T14:12:44+00:00",
         "subtopics": [
           "Germany",
           "Government"
@@ -505,23 +658,241 @@
         "sources": [
           {
             "name": "Tagesschau",
-            "url": "https://www.tagesschau.de/inland/innenpolitik/rente-spd-union-100.html",
-            "publishedAt": "2026-11-30T17:00:15+00:00",
+            "url": "https://www.tagesschau.de/inland/innenpolitik/bundesregierung-rente-mit-63-einigung-100.html",
+            "publishedAt": "2026-12-01T14:12:44+00:00",
             "tier": 1
           },
           {
             "name": "Tagesschau",
-            "url": "https://www.tagesschau.de/inland/innenpolitik/rente-spd-union-100.html",
-            "publishedAt": "2026-11-30T17:00:15+00:00",
+            "url": "https://www.tagesschau.de/inland/innenpolitik/bundesregierung-rente-mit-63-einigung-100.html",
+            "publishedAt": "2026-12-01T14:12:44+00:00",
             "tier": 1
           }
         ],
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
-        "isNew": false,
-        "score": 7.874,
-        "firstSeen": "2026-11-30T18:15:32.348269+00:00"
+        "isNew": true,
+        "score": 7.552,
+        "firstSeen": "2026-12-02T01:05:02.818586+00:00"
+      },
+      {
+        "id": "d89d99c08e70",
+        "category": "news",
+        "lang": "de",
+        "title": "Inflation im Euroraum fällt auf 3,7 Prozent",
+        "summary": "Die Inflation in der Eurozone ist im November gesunken. Trotz eines leichten Rückgangs bleibt die Teuerung hoch und dürfte im Dezember für eine Zinserhöhung der Europäischen Zentralbank sorgen.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.tagesschau.de/wirtschaft/konjunktur/inflation-eurozone-november-100.html",
+        "publishedAt": "2026-12-01T11:17:37+00:00",
+        "subtopics": [
+          "EU",
+          "Germany",
+          "Economy"
+        ],
+        "sources": [
+          {
+            "name": "Tagesschau",
+            "url": "https://www.tagesschau.de/wirtschaft/konjunktur/inflation-eurozone-november-100.html",
+            "publishedAt": "2026-12-01T11:17:37+00:00",
+            "tier": 1
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": true,
+        "score": 7.443,
+        "firstSeen": "2026-12-02T01:05:02.818586+00:00"
+      },
+      {
+        "id": "d1c725851f68",
+        "category": "news",
+        "lang": "de",
+        "title": "Hamburg erhöht Gebühren für Ausweise und Ummeldung deutlich",
+        "summary": "Der Personalausweis steigt von 46 auf 59 Euro. Ummeldungen vor Ort kosten künftig 56 statt 16 Euro, online sind sie kostenlos.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.ndr.de/nachrichten/hamburg/hamburg-erhoeht-gebuehren-fuer-ausweise-und-ummeldung-deutlich,gebuehren-104.html",
+        "publishedAt": "2026-12-01T18:54:53+00:00",
+        "subtopics": [
+          "Hamburg",
+          "Markets"
+        ],
+        "sources": [
+          {
+            "name": "NDR",
+            "url": "https://www.ndr.de/nachrichten/hamburg/hamburg-erhoeht-gebuehren-fuer-ausweise-und-ummeldung-deutlich,gebuehren-104.html",
+            "publishedAt": "2026-12-01T18:54:53+00:00",
+            "tier": 1
+          },
+          {
+            "name": "NDR",
+            "url": "https://www.ndr.de/fernsehen/sendungen/hamburg_journal/hamburg-erhoeht-gebuehren-fuer-ausweise-und-ummeldung,hamj-17064.html",
+            "publishedAt": "2026-12-01T18:40:39+00:00",
+            "tier": 1
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": true,
+        "score": 7.337,
+        "firstSeen": "2026-12-02T01:05:02.818586+00:00"
+      },
+      {
+        "id": "57d99c634c76",
+        "category": "news",
+        "lang": "de",
+        "title": "Schulsenatorin Bekeris (SPD) stellt sich Kritik von Schülern",
+        "summary": "Bekeris war zu Besuch bei der Vollversammlung der Schüler:innenkammer. Thema: die geplanten Sparmaßnahmen im Bildungsbereich.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.ndr.de/fernsehen/sendungen/hamburg_journal/schulsenatorin-bekeris-stellt-sich-kritik-von-schuelern,hamj-17066.html",
+        "publishedAt": "2026-12-01T18:44:54+00:00",
+        "subtopics": [
+          "Hamburg",
+          "Conflict"
+        ],
+        "sources": [
+          {
+            "name": "NDR",
+            "url": "https://www.ndr.de/fernsehen/sendungen/hamburg_journal/schulsenatorin-bekeris-stellt-sich-kritik-von-schuelern,hamj-17066.html",
+            "publishedAt": "2026-12-01T18:44:54+00:00",
+            "tier": 1
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": true,
+        "score": 7.33,
+        "firstSeen": "2026-12-02T01:05:02.818586+00:00"
+      },
+      {
+        "id": "399f366040f8",
+        "category": "news",
+        "lang": "de",
+        "title": "Aktuelle Umfrage: Viele Menschen fürchten den eigenen Pflegefall",
+        "summary": "Pflege wird teurer - ob zu Hause oder im Heim. Die große Mehrheit der #NDRfragt-Community bezweifelt, dass die Pflegeversicherung sie im Ernstfall auffängt.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.ndr.de/ndrfragt/aktuelle-umfrage-viele-menschen-fuerchten-eigenen-pflegefall,pflege-764.html",
+        "publishedAt": "2026-12-01T16:30:59+00:00",
+        "subtopics": [
+          "Hamburg",
+          "Elections"
+        ],
+        "sources": [
+          {
+            "name": "NDR",
+            "url": "https://www.ndr.de/ndrfragt/aktuelle-umfrage-viele-menschen-fuerchten-eigenen-pflegefall,pflege-764.html",
+            "publishedAt": "2026-12-01T16:30:59+00:00",
+            "tier": 1
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": true,
+        "score": 7.241,
+        "firstSeen": "2026-12-02T01:05:02.818586+00:00"
+      },
+      {
+        "id": "84134aea70a3",
+        "category": "news",
+        "lang": "de",
+        "title": "Nvidia-Chef Huang muss sich Fragen des US-Kongresses stellen",
+        "summary": "Nach turbulenten Wochen muss Nvidia-Chef Huang in dieser Woche gleich zweimal vor dem US-Kongress aussagen. Es geht um KI-Technik, die illegal nach China gekommen sein könnte - und was der US-Konzern davon wusste.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.tagesschau.de/wirtschaft/digitales/huang-nvidia-anhoerungen-kongress-usa-100.html",
+        "publishedAt": "2026-12-01T04:11:28+00:00",
+        "subtopics": [
+          "US",
+          "Germany",
+          "Business"
+        ],
+        "sources": [
+          {
+            "name": "Tagesschau",
+            "url": "https://www.tagesschau.de/wirtschaft/digitales/huang-nvidia-anhoerungen-kongress-usa-100.html",
+            "publishedAt": "2026-12-01T04:11:28+00:00",
+            "tier": 1
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": true,
+        "score": 7.198,
+        "firstSeen": "2026-12-02T01:05:02.818586+00:00"
+      },
+      {
+        "id": "aa96b43200c0",
+        "category": "news",
+        "lang": "de",
+        "title": "Schweigen nach Rentengesprächen im Kanzleramt",
+        "summary": "Die schwarz-rote Koalition ringt weiter um eine Lösung im Rentenstreit - auch nach Beratungen im Kanzleramt gibt es keinen neuen Stand. Die Fraktionschefs von Union und SPD fordern Kompromissfähigkeit.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.tagesschau.de/inland/innenpolitik/schweigen-nach-rentengespraechen-im-kanzleramt-100.html",
+        "publishedAt": "2026-12-01T01:29:49+00:00",
+        "subtopics": [
+          "Germany",
+          "Government"
+        ],
+        "sources": [
+          {
+            "name": "Tagesschau",
+            "url": "https://www.tagesschau.de/inland/innenpolitik/schweigen-nach-rentengespraechen-im-kanzleramt-100.html",
+            "publishedAt": "2026-12-01T01:29:49+00:00",
+            "tier": 1
+          },
+          {
+            "name": "Tagesschau",
+            "url": "https://www.tagesschau.de/inland/innenpolitik/schweigen-nach-rentengespraechen-im-kanzleramt-100.html",
+            "publishedAt": "2026-12-01T01:29:49+00:00",
+            "tier": 1
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": true,
+        "score": 7.112,
+        "firstSeen": "2026-12-02T01:05:02.818586+00:00"
+      },
+      {
+        "id": "aaacc8a37323",
+        "category": "news",
+        "lang": "de",
+        "title": "Kleine Händler brauchen in der EU keine Müll-Bevollmächtigten mehr",
+        "summary": "Brüssel hat ein unbeliebtes Gesetz rückgängig gemacht: Händler, die Waren in der EU versenden, brauchen nicht mehr in jedem Land einen Bevollmächtigten, der die Entsorgung der Verpackungen überwacht. Das gilt nur noch für Großhändler.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.tagesschau.de/wirtschaft/eu-gesetz-verpackungen-abgeschafft-100.html",
+        "publishedAt": "2026-12-01T20:39:04+00:00",
+        "subtopics": [
+          "EU",
+          "Germany",
+          "Law & Policy"
+        ],
+        "sources": [
+          {
+            "name": "Tagesschau",
+            "url": "https://www.tagesschau.de/wirtschaft/eu-gesetz-verpackungen-abgeschafft-100.html",
+            "publishedAt": "2026-12-01T20:39:04+00:00",
+            "tier": 1
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": true,
+        "score": 6.808,
+        "firstSeen": "2026-12-02T01:05:02.818586+00:00"
       },
       {
         "id": "5ec5b218c0b7",
@@ -549,72 +920,72 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 7.58,
+        "score": 6.671,
         "firstSeen": "2026-11-30T18:15:32.348269+00:00"
       },
       {
-        "id": "ce652fa6043a",
+        "id": "519951c1de2c",
         "category": "news",
         "lang": "de",
-        "title": "Update Wirtschaft vom 30.11.2026",
-        "summary": "Wirtschaft vor acht vom 26.11.2026",
+        "title": "Krankenkassen erneuern Klagen im Streit um Grundsicherung",
+        "summary": "Wer soll die Gesundheitsversorgung von Grundsicherungsempfängern bezahlen? Die gesetzlichen Krankenkassen sagen: der Staat - und zwar komplett.",
         "needsSummary": true,
         "readMore": null,
-        "url": "https://www.tagesschau.de/multimedia/sendung/tagesschau24/boerselive/video-1692366.html",
-        "publishedAt": "2026-11-30T09:01:48+00:00",
+        "url": "https://www.tagesschau.de/inland/innenpolitik/krankenkasse-klagen-bund-100.html",
+        "publishedAt": "2026-12-01T10:52:18+00:00",
         "subtopics": [
           "Germany",
-          "Economy"
+          "Law & Policy"
         ],
         "sources": [
           {
             "name": "Tagesschau",
-            "url": "https://www.tagesschau.de/multimedia/sendung/tagesschau24/boerselive/video-1692366.html",
-            "publishedAt": "2026-11-30T09:01:48+00:00",
+            "url": "https://www.tagesschau.de/inland/innenpolitik/krankenkasse-klagen-bund-100.html",
+            "publishedAt": "2026-12-01T10:52:18+00:00",
             "tier": 1
           },
           {
             "name": "Tagesschau",
-            "url": "https://www.tagesschau.de/video/video-1690646.html",
-            "publishedAt": "2026-11-26T19:23:55+00:00",
+            "url": "https://www.tagesschau.de/inland/innenpolitik/krankenkasse-klagen-bund-100.html",
+            "publishedAt": "2026-12-01T10:52:18+00:00",
             "tier": 1
           }
         ],
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
-        "isNew": false,
-        "score": 7.552,
-        "firstSeen": "2026-11-30T18:15:32.348269+00:00"
+        "isNew": true,
+        "score": 6.428,
+        "firstSeen": "2026-12-02T01:05:02.818586+00:00"
       },
       {
-        "id": "7774013a4177",
+        "id": "a9bb5493d79f",
         "category": "news",
         "lang": "de",
-        "title": "Ausbau der Häfen: Nordländer fordern deutlich mehr Geld vom Bund",
-        "summary": "Beim Hafendialog in Hannover betonten Minister der Nordländer die Bedeutung der Häfen für Energiewende und Verteidigung.",
+        "title": "Travel Tuesday: Was hinter dem Rabatt-Tag der Reisebranche steckt",
+        "summary": "Nach Black Friday und Cyber Monday soll der Travel Tuesday Menschen zur frühzeitigen Urlaubsbuchung bewegen. Reiseveranstalter und Buchungsportale locken mit Sonderangeboten.",
         "needsSummary": true,
         "readMore": null,
-        "url": "https://www.ndr.de/nachrichten/info/ausbau-der-haefen-nordlaender-fordern-deutlich-mehr-geld-vom-bund,hafenentwicklungsdialog-100.html",
-        "publishedAt": "2026-11-30T15:34:38+00:00",
+        "url": "https://www.tagesschau.de/wirtschaft/verbraucher/travel-tuesday-rabatte-urlaubsreisen-100.html",
+        "publishedAt": "2026-12-01T09:10:38+00:00",
         "subtopics": [
-          "Hamburg",
-          "Government"
+          "Germany",
+          "Tech & AI"
         ],
         "sources": [
           {
-            "name": "NDR",
-            "url": "https://www.ndr.de/nachrichten/info/ausbau-der-haefen-nordlaender-fordern-deutlich-mehr-geld-vom-bund,hafenentwicklungsdialog-100.html",
-            "publishedAt": "2026-11-30T15:34:38+00:00",
+            "name": "Tagesschau",
+            "url": "https://www.tagesschau.de/wirtschaft/verbraucher/travel-tuesday-rabatte-urlaubsreisen-100.html",
+            "publishedAt": "2026-12-01T09:10:38+00:00",
             "tier": 1
           }
         ],
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
-        "isNew": false,
-        "score": 7.414,
-        "firstSeen": "2026-11-30T18:15:32.348269+00:00"
+        "isNew": true,
+        "score": 6.368,
+        "firstSeen": "2026-12-02T01:05:02.818586+00:00"
       },
       {
         "id": "f7f81ce9fa27",
@@ -648,7 +1019,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.67,
+        "score": 6.081,
         "firstSeen": "2026-11-29T14:58:35.791518+00:00"
       },
       {
@@ -677,7 +1048,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.423,
+        "score": 5.922,
         "firstSeen": "2026-11-28T23:18:21.935088+00:00"
       },
       {
@@ -712,7 +1083,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.359,
+        "score": 5.88,
         "firstSeen": "2026-11-28T01:01:11.902869+00:00"
       },
       {
@@ -742,8 +1113,37 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.152,
+        "score": 5.746,
         "firstSeen": "2026-11-30T18:15:32.348269+00:00"
+      },
+      {
+        "id": "728aa39b4f3c",
+        "category": "news",
+        "lang": "de",
+        "title": "\"Hand in Hand\": Hilfe für die mentale Gesundheit von Kindern",
+        "summary": "Jedes vierte Kind ist psychisch belastet. Die NDR Benefizaktion unterstützt Hilfsangebote in Norddeutschland.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.ndr.de/fernsehen/sendungen/hamburg_journal/hand-in-hand-hilfe-fuer-die-mentale-gesundheit-von-kindern,hamj-17074.html",
+        "publishedAt": "2026-12-01T20:48:19+00:00",
+        "subtopics": [
+          "Hamburg",
+          "Healthcare"
+        ],
+        "sources": [
+          {
+            "name": "NDR",
+            "url": "https://www.ndr.de/fernsehen/sendungen/hamburg_journal/hand-in-hand-hilfe-fuer-die-mentale-gesundheit-von-kindern,hamj-17074.html",
+            "publishedAt": "2026-12-01T20:48:19+00:00",
+            "tier": 1
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": true,
+        "score": 5.715,
+        "firstSeen": "2026-12-02T01:05:02.818586+00:00"
       },
       {
         "id": "806994ecabaa",
@@ -777,37 +1177,8 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.977,
+        "score": 5.633,
         "firstSeen": "2026-11-27T16:03:13.044839+00:00"
-      },
-      {
-        "id": "5ffe7894e2c6",
-        "category": "news",
-        "lang": "de",
-        "title": "Massaker im Wald von Rumbula 1941: 25.000 Juden getötet",
-        "summary": "Ab dem 30. November 1941 töten die Nazis mindestens 25.000 Juden aus dem Rigaer Ghetto.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.ndr.de/geschichte/chronologie/raeumung-des-ghettos-riga-1941-nazis-toeten-25000-juden,rigaerghetto100.html",
-        "publishedAt": "2026-11-30T04:00:00+00:00",
-        "subtopics": [
-          "Hamburg",
-          "Law & Policy"
-        ],
-        "sources": [
-          {
-            "name": "NDR",
-            "url": "https://www.ndr.de/geschichte/chronologie/raeumung-des-ghettos-riga-1941-nazis-toeten-25000-juden,rigaerghetto100.html",
-            "publishedAt": "2026-11-30T04:00:00+00:00",
-            "tier": 1
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 5.968,
-        "firstSeen": "2026-11-30T18:15:32.348269+00:00"
       },
       {
         "id": "da119295c129",
@@ -829,19 +1200,13 @@
             "url": "https://www.tagesschau.de/inland/innenpolitik/haushalt-2027-ueberblick-102.html",
             "publishedAt": "2026-11-27T13:55:11+00:00",
             "tier": 1
-          },
-          {
-            "name": "Tagesschau",
-            "url": "https://www.tagesschau.de/inland/innenpolitik/haushalt-2027-ueberblick-102.html",
-            "publishedAt": "2026-11-27T13:55:11+00:00",
-            "tier": 1
           }
         ],
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.94,
+        "score": 5.609,
         "firstSeen": "2026-11-27T16:03:13.044839+00:00"
       },
       {
@@ -870,7 +1235,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.938,
+        "score": 5.607,
         "firstSeen": "2026-11-27T16:03:13.044839+00:00"
       },
       {
@@ -906,7 +1271,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.932,
+        "score": 5.604,
         "firstSeen": "2026-11-27T16:03:13.044839+00:00"
       },
       {
@@ -929,19 +1294,13 @@
             "url": "https://www.tagesschau.de/inland/innenpolitik/abschlagsfreie-rente-100.html",
             "publishedAt": "2026-11-27T11:09:55+00:00",
             "tier": 1
-          },
-          {
-            "name": "Tagesschau",
-            "url": "https://www.tagesschau.de/inland/innenpolitik/abschlagsfreie-rente-100.html",
-            "publishedAt": "2026-11-27T11:09:55+00:00",
-            "tier": 1
           }
         ],
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.902,
+        "score": 5.584,
         "firstSeen": "2026-11-27T01:26:56.355304+00:00"
       },
       {
@@ -976,36 +1335,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.902,
-        "firstSeen": "2026-11-27T16:03:13.044839+00:00"
-      },
-      {
-        "id": "57301e9b0bae",
-        "category": "news",
-        "lang": "de",
-        "title": "Streit um Rentenreform: Arbeitsminister Schweitzer optimistisch",
-        "summary": "Die Koalition ringt weiter um die Rentenreform. Arbeitsminister Schweitzer ist optimistisch, dass es bald zu einer Einigung kommt.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.tagesschau.de/inland/bundestag-haushalt-rentenreform-schweitzer-100.html",
-        "publishedAt": "2026-11-27T11:07:08+00:00",
-        "subtopics": [
-          "Germany",
-          "Government"
-        ],
-        "sources": [
-          {
-            "name": "Tagesschau",
-            "url": "https://www.tagesschau.de/inland/bundestag-haushalt-rentenreform-schweitzer-100.html",
-            "publishedAt": "2026-11-27T11:07:08+00:00",
-            "tier": 1
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 5.902,
+        "score": 5.584,
         "firstSeen": "2026-11-27T16:03:13.044839+00:00"
       },
       {
@@ -1034,7 +1364,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.886,
+        "score": 5.574,
         "firstSeen": "2026-11-27T16:03:13.044839+00:00"
       },
       {
@@ -1069,37 +1399,8 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.846,
+        "score": 5.548,
         "firstSeen": "2026-11-27T16:03:13.044839+00:00"
-      },
-      {
-        "id": "19f1e10310d8",
-        "category": "news",
-        "lang": "de",
-        "title": "Sparkurs in Hamburg: Wo Rot-Grün nachsteuern will",
-        "summary": "Trotz massiver Proteste zum Beispiel im Bildungsbereich halten SPD und Grüne an ihren Sparplänen fest. Die Nachbesserungen fallen klein aus.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.ndr.de/nachrichten/hamburg/sparplaene-in-hamburg-wo-rot-gruen-nachsteuern-will,doppelhaushalt-106.html",
-        "publishedAt": "2026-11-30T18:10:11+00:00",
-        "subtopics": [
-          "Hamburg",
-          "Protests"
-        ],
-        "sources": [
-          {
-            "name": "NDR",
-            "url": "https://www.ndr.de/nachrichten/hamburg/sparplaene-in-hamburg-wo-rot-gruen-nachsteuern-will,doppelhaushalt-106.html",
-            "publishedAt": "2026-11-30T18:10:11+00:00",
-            "tier": 1
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 5.824,
-        "firstSeen": "2026-11-30T18:15:32.348269+00:00"
       },
       {
         "id": "4143bd6ff6f1",
@@ -1121,49 +1422,14 @@
             "url": "https://www.tagesschau.de/inland/gesellschaft/schwerbehinderung-arbeitslose-100.html",
             "publishedAt": "2026-11-27T04:13:07+00:00",
             "tier": 1
-          },
-          {
-            "name": "Tagesschau",
-            "url": "https://www.tagesschau.de/inland/gesellschaft/schwerbehinderung-arbeitslose-100.html",
-            "publishedAt": "2026-11-27T04:13:07+00:00",
-            "tier": 1
           }
         ],
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.814,
+        "score": 5.527,
         "firstSeen": "2026-11-27T16:03:13.044839+00:00"
-      },
-      {
-        "id": "dfcaca3418d7",
-        "category": "news",
-        "lang": "de",
-        "title": "Erzbistum Köln: Rekordschmerzensgeld für Missbrauchsopfer",
-        "summary": "Das Erzbistum Köln muss einem Missbrauchsopfer 550.000 Euro Schmerzensgeld zahlen - die bisher höchste Summe in einem solchen Fall. Das Oberlandesgericht Köln sieht die Kirche in der Verantwortung.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.tagesschau.de/inland/gesellschaft/missbrauch-kirche-schmerzensgeld-102.html",
-        "publishedAt": "2026-11-26T13:37:34+00:00",
-        "subtopics": [
-          "Germany",
-          "Markets"
-        ],
-        "sources": [
-          {
-            "name": "Tagesschau",
-            "url": "https://www.tagesschau.de/inland/gesellschaft/missbrauch-kirche-schmerzensgeld-102.html",
-            "publishedAt": "2026-11-26T13:37:34+00:00",
-            "tier": 1
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 5.655,
-        "firstSeen": "2026-11-26T16:17:57.340537+00:00"
       },
       {
         "id": "85ecfba20275",
@@ -1191,300 +1457,8 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.629,
+        "score": 5.407,
         "firstSeen": "2026-11-26T16:17:57.340537+00:00"
-      },
-      {
-        "id": "576cb6057949",
-        "category": "news",
-        "lang": "de",
-        "title": "Spenden sammeln, Gutes tun: So macht ihr bei \"Hand in Hand\" mit",
-        "summary": "Ob Chor, Feuerwehr, Schulklasse oder Freundinnen: Wir brauchen eure Hilfe - zugunsten der mentalen Gesundheit junger Menschen.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.ndr.de/hand_in_hand_fuer_norddeutschland/spenden-sammeln-gutes-tun-so-macht-ihr-bei-hand-in-hand-mit,hih-deinespendenaktion-100.html",
-        "publishedAt": "2026-11-30T12:54:12+00:00",
-        "subtopics": [
-          "Hamburg",
-          "Healthcare"
-        ],
-        "sources": [
-          {
-            "name": "NDR",
-            "url": "https://www.ndr.de/hand_in_hand_fuer_norddeutschland/spenden-sammeln-gutes-tun-so-macht-ihr-bei-hand-in-hand-mit,hih-deinespendenaktion-100.html",
-            "publishedAt": "2026-11-30T12:54:12+00:00",
-            "tier": 1
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 5.604,
-        "firstSeen": "2026-11-06T14:44:19.438149+00:00"
-      },
-      {
-        "id": "fd36684d2584",
-        "category": "news",
-        "lang": "de",
-        "title": "Expertenkommission fordert schärfere Regeln für Prostitution",
-        "summary": "Mehr Schutz vor Gewalt und Ausbeutung - Zwangsprostitution und Menschenhandel wirksamer bekämpfen: Die schwarz-rote Koalition will Prostitution neu regeln. Eine Expertenkommission empfiehlt nun strengere Regeln.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.tagesschau.de/inland/innenpolitik/neue-regeln-fuer-prostituition-empfehlungen-100.html",
-        "publishedAt": "2026-11-25T19:14:28+00:00",
-        "subtopics": [
-          "Germany",
-          "Government"
-        ],
-        "sources": [
-          {
-            "name": "Tagesschau",
-            "url": "https://www.tagesschau.de/inland/innenpolitik/neue-regeln-fuer-prostituition-empfehlungen-100.html",
-            "publishedAt": "2026-11-25T19:14:28+00:00",
-            "tier": 1
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 5.498,
-        "firstSeen": "2026-11-26T01:29:33.997780+00:00"
-      },
-      {
-        "id": "4352d7fc2aad",
-        "category": "news",
-        "lang": "de",
-        "title": "Ukraine-Hilfe polarisiert die Generaldebatte im Bundestag",
-        "summary": "Im Bundestag wurde über den Haushalt 2027 debattiert. Darin auch enthalten: rund zwölf Milliarden Euro Ukraine-Hilfe.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.tagesschau.de/inland/innenpolitik/bundestag-generaldebatte-ukraine-hilfe-100.html",
-        "publishedAt": "2026-11-25T18:10:19+00:00",
-        "subtopics": [
-          "Germany",
-          "Government"
-        ],
-        "sources": [
-          {
-            "name": "Tagesschau",
-            "url": "https://www.tagesschau.de/inland/innenpolitik/bundestag-generaldebatte-ukraine-hilfe-100.html",
-            "publishedAt": "2026-11-25T18:10:19+00:00",
-            "tier": 1
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 5.49,
-        "firstSeen": "2026-11-26T01:29:33.997780+00:00"
-      },
-      {
-        "id": "0c3f8690bad2",
-        "category": "news",
-        "lang": "de",
-        "title": "Generaldebatte im Bundestag: Nachdenkliche Töne und ein Zugeständnis",
-        "summary": "Selbstkritisch hat Bundeskanzler Merz im Bundestag den Kurs seiner Regierung verteidigt. Bei der Rede war es ungewöhnlich leise im Saal.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.tagesschau.de/inland/innenpolitik/haushalt-generaldebatte-merz-100.html",
-        "publishedAt": "2026-11-25T16:10:40+00:00",
-        "subtopics": [
-          "Germany",
-          "Government"
-        ],
-        "sources": [
-          {
-            "name": "Tagesschau",
-            "url": "https://www.tagesschau.de/inland/innenpolitik/haushalt-generaldebatte-merz-100.html",
-            "publishedAt": "2026-11-25T16:10:40+00:00",
-            "tier": 1
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 5.476,
-        "firstSeen": "2026-11-25T16:44:02.264845+00:00"
-      },
-      {
-        "id": "09ca6d0c9157",
-        "category": "news",
-        "lang": "de",
-        "title": "Bundestag legt Schweigeminute für Opfer von Femiziden ein",
-        "summary": "Dass Bundestagspräsidentin Klöckner und viele andere bei der Generaldebatte Orange als Kleidungsfarbe gewählt hatten, war kein Zufall. Grund ist der Orange Day, an dem an Frauen erinnert wird, die Opfer von Gewalt wurden.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.tagesschau.de/inland/innenpolitik/bundestag-orange-day-100.html",
-        "publishedAt": "2026-11-25T10:55:47+00:00",
-        "subtopics": [
-          "Germany",
-          "Conflict"
-        ],
-        "sources": [
-          {
-            "name": "Tagesschau",
-            "url": "https://www.tagesschau.de/inland/innenpolitik/bundestag-orange-day-100.html",
-            "publishedAt": "2026-11-25T10:55:47+00:00",
-            "tier": 1
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 5.44,
-        "firstSeen": "2026-11-25T16:44:02.264845+00:00"
-      },
-      {
-        "id": "75946d6e56ff",
-        "category": "news",
-        "lang": "de",
-        "title": "AfD fordert Klage gegen Haushalt - Merz nennt Etat \"vertretbar\"",
-        "summary": "Die Aufstellung des Haushalts habe \"keinen Schönheitspreis verdient“, räumte der Kanzler ein. Doch er sei in der gegenwärtigen Lage vertretbar.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.tagesschau.de/inland/innenpolitik/generaldebatte-bundestag-154.html",
-        "publishedAt": "2026-11-25T10:44:12+00:00",
-        "subtopics": [
-          "Germany",
-          "Government"
-        ],
-        "sources": [
-          {
-            "name": "Tagesschau",
-            "url": "https://www.tagesschau.de/inland/innenpolitik/generaldebatte-bundestag-154.html",
-            "publishedAt": "2026-11-25T10:44:12+00:00",
-            "tier": 1
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 5.439,
-        "firstSeen": "2026-11-25T16:44:02.264845+00:00"
-      },
-      {
-        "id": "d0cc09bed739",
-        "category": "news",
-        "lang": "de",
-        "title": "Heftiger Schlagabtausch bei Generaldebatte erwartet",
-        "summary": "Kanzler Merz im Fokus: Bei der Haushaltswoche im Bundestag wird heute der Etat des Kanzleramts verhandelt. Traditionell eine Gelegenheit für die Opposition, mit der Regierung abzurechnen.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.tagesschau.de/inland/innenpolitik/generaldebatte-bundestag-150.html",
-        "publishedAt": "2026-11-25T06:32:57+00:00",
-        "subtopics": [
-          "Germany",
-          "Government"
-        ],
-        "sources": [
-          {
-            "name": "Tagesschau",
-            "url": "https://www.tagesschau.de/inland/innenpolitik/generaldebatte-bundestag-150.html",
-            "publishedAt": "2026-11-25T06:32:57+00:00",
-            "tier": 1
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 5.412,
-        "firstSeen": "2026-11-25T16:44:02.264845+00:00"
-      },
-      {
-        "id": "99de679812ce",
-        "category": "news",
-        "lang": "de",
-        "title": "\"GTA VI\": Arbeitskampf hinter dem größten Videospiel der Welt",
-        "summary": "Elf Jahre arbeitete Jordan Garland für das \"GTA\"-Studio Rockstar Games, dann wurde er plötzlich entlassen. Als Grund vermutet er seine Mitgliedschaft in einer Gewerkschaft.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.tagesschau.de/wirtschaft/unternehmen/gta-6-104.html",
-        "publishedAt": "2026-11-24T13:42:43+00:00",
-        "subtopics": [
-          "Germany",
-          "Business"
-        ],
-        "sources": [
-          {
-            "name": "Tagesschau",
-            "url": "https://www.tagesschau.de/wirtschaft/unternehmen/gta-6-104.html",
-            "publishedAt": "2026-11-24T13:42:43+00:00",
-            "tier": 1
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 5.321,
-        "firstSeen": "2026-11-24T16:54:51.322543+00:00"
-      },
-      {
-        "id": "f20d01d7fef6",
-        "category": "news",
-        "lang": "de",
-        "title": "Rückkehr von Nvidia-Chef: \"Nie dagewesenes Verwischen von Grenzen\"",
-        "summary": "Eine Rückkehr von Jensen Huang an die Spitze des Chipherstellers Nvidia haben die Wenigsten erwartet. Die Suche nach den Gründen des Comebacks führt bis zur Spitze der US-Regierung.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.tagesschau.de/wirtschaft/unternehmen/nvidia-huang-rueckkehr-trump-100.html",
-        "publishedAt": "2026-11-24T07:55:06+00:00",
-        "subtopics": [
-          "US",
-          "Germany",
-          "Government"
-        ],
-        "sources": [
-          {
-            "name": "Tagesschau",
-            "url": "https://www.tagesschau.de/wirtschaft/unternehmen/nvidia-huang-rueckkehr-trump-100.html",
-            "publishedAt": "2026-11-24T07:55:06+00:00",
-            "tier": 1
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 5.295,
-        "firstSeen": "2026-11-24T16:54:51.322543+00:00"
-      },
-      {
-        "id": "410a880b3508",
-        "category": "news",
-        "lang": "de",
-        "title": "Nvidia-Skandal: US-Regierung setzt Megaspeed auf schwarze Liste",
-        "summary": "Die Firma Megaspeed erlangte innerhalb kurzer Zeit weltweite Aufmerksamkeit. Grund war die Affäre von Nvidia-Chef Huang mit einer früheren Managerin des Unternehmens, die der Spionage verdächtigt wird.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.tagesschau.de/wirtschaft/unternehmen/megaspeed-us-regierung-sperrliste-100.html",
-        "publishedAt": "2026-11-24T07:42:34+00:00",
-        "subtopics": [
-          "US",
-          "Germany",
-          "Government"
-        ],
-        "sources": [
-          {
-            "name": "Tagesschau",
-            "url": "https://www.tagesschau.de/wirtschaft/unternehmen/megaspeed-us-regierung-sperrliste-100.html",
-            "publishedAt": "2026-11-24T07:42:34+00:00",
-            "tier": 1
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 5.294,
-        "firstSeen": "2026-11-24T16:54:51.322543+00:00"
       },
       {
         "id": "037a16c3d623",
@@ -1512,8 +1486,67 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.271,
+        "score": 4.823,
         "firstSeen": "2026-11-28T14:58:39.492873+00:00"
+      },
+      {
+        "id": "7be71ce9348e",
+        "category": "news",
+        "lang": "de",
+        "title": "SpaceX darf eine Million Satelliten für KI-Rechenzentren ins All schicken",
+        "summary": "SpaceX plant im All ein Netz aus Satelliten, die als Rechenzentren dienen sollen. Die US-Behörden haben das Vorhaben nun erlaubt.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.tagesschau.de/wirtschaft/unternehmen/spacex-eine-million-satelliten-100.html",
+        "publishedAt": "2026-11-26T01:58:55+00:00",
+        "subtopics": [
+          "US",
+          "Germany",
+          "Tech & AI"
+        ],
+        "sources": [
+          {
+            "name": "Tagesschau",
+            "url": "https://www.tagesschau.de/wirtschaft/unternehmen/spacex-eine-million-satelliten-100.html",
+            "publishedAt": "2026-11-26T01:58:55+00:00",
+            "tier": 1
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": false,
+        "score": 4.357,
+        "firstSeen": "2026-11-26T16:17:57.340537+00:00"
+      },
+      {
+        "id": "5e0f4402c1f6",
+        "category": "news",
+        "lang": "de",
+        "title": "Viele offene Fragen bei Chipkonzern Nvidia",
+        "summary": "Jensen Huang steht wieder an der Spitze von Nvidia - und die Tech-Welt scheint wieder in Ordnung. Aber das kurzlebige Ausscheiden des Mitgründers hat Fragen aufgeworfen - und viele davon bleiben erst mal offen.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.tagesschau.de/wirtschaft/unternehmen/nvidia-offene-fragen-100.html",
+        "publishedAt": "2026-11-25T11:32:09+00:00",
+        "subtopics": [
+          "Germany",
+          "Tech & AI"
+        ],
+        "sources": [
+          {
+            "name": "Tagesschau",
+            "url": "https://www.tagesschau.de/wirtschaft/unternehmen/nvidia-offene-fragen-100.html",
+            "publishedAt": "2026-11-25T11:32:09+00:00",
+            "tier": 1
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": false,
+        "score": 4.288,
+        "firstSeen": "2026-11-25T16:44:02.264845+00:00"
       },
       {
         "id": "93c18e409191",
@@ -1541,7 +1574,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 4.973,
+        "score": 4.243,
         "firstSeen": "2026-11-29T23:39:36.226616+00:00"
       }
     ],
@@ -1573,7 +1606,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 10.602,
+        "score": 10.345,
         "firstSeen": "2026-11-27T16:03:13.044839+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": true
@@ -1611,7 +1644,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 10.602,
+        "score": 10.345,
         "firstSeen": "2026-11-27T16:03:13.044839+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": true
@@ -1643,7 +1676,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 10.199,
+        "score": 9.997,
         "firstSeen": "2026-11-25T16:44:02.264845+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": true
@@ -1675,7 +1708,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 10.031,
+        "score": 9.851,
         "firstSeen": "2026-11-24T16:54:51.322543+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": true
@@ -1684,11 +1717,11 @@
         "id": "1d81b637cae0",
         "category": "medical",
         "lang": "en",
-        "title": "Modified Platform Trial Assessing Multiple Umbilical Cord-based CAMPs and SOC v SOC Alone in the Treatment of Hard-to-Heal VLUs",
+        "title": "Modified Platform Trial Assessing Multiple Umbilical Cord-based CAMPs and SOC v SOC Alone in the Treatment of Hard-to-Heal DFUs",
         "summary": "The purpose of this study is to evaluate the efficacy of two dehydrated human umbilical cord-based medical devices, also defined as Cellular, Acellular, Matrix-like Products/skin substitutes, plus SOC versus SOC alone in achieving complete closure of…",
         "needsSummary": true,
         "readMore": null,
-        "url": "https://clinicaltrials.gov/study/NCT07449988",
+        "url": "https://clinicaltrials.gov/study/NCT07449975",
         "publishedAt": "2026-11-20T00:00:00+00:00",
         "subtopics": [
           "Wound care",
@@ -1697,13 +1730,13 @@
         "sources": [
           {
             "name": "ClinicalTrials.gov",
-            "url": "https://clinicaltrials.gov/study/NCT07449988",
+            "url": "https://clinicaltrials.gov/study/NCT07449975",
             "publishedAt": "2026-11-20T00:00:00+00:00",
             "tier": 2
           },
           {
             "name": "ClinicalTrials.gov",
-            "url": "https://clinicaltrials.gov/study/NCT07449975",
+            "url": "https://clinicaltrials.gov/study/NCT07449988",
             "publishedAt": "2026-11-20T00:00:00+00:00",
             "tier": 2
           }
@@ -1712,10 +1745,41 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 8.527,
+        "score": 8.415,
         "firstSeen": "2026-11-20T14:50:16.576699+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": true
+      },
+      {
+        "id": "b4e53305d01e",
+        "category": "medical",
+        "lang": "en",
+        "title": "Clinical Utility of an Amniotic Membrane Allograft for Diabetic Foot Ulcer Wound Management",
+        "summary": "The goal of this clinical trial is to learn if use of Orion™, a dual-layer amniotic membrane allograft, in addition to standard wound care treatment can improve patient outcomes for people over the age of 50 with diabetic foot ulcers. The study aims to…",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://clinicaltrials.gov/study/NCT06420245",
+        "publishedAt": "2026-12-01T00:00:00+00:00",
+        "subtopics": [
+          "Wound care",
+          "Clinical study"
+        ],
+        "sources": [
+          {
+            "name": "ClinicalTrials.gov",
+            "url": "https://clinicaltrials.gov/study/NCT06420245",
+            "publishedAt": "2026-12-01T00:00:00+00:00",
+            "tier": 2
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": true,
+        "score": 8.349,
+        "firstSeen": "2026-12-02T01:05:02.818586+00:00",
+        "evidence": "peer_reviewed",
+        "matridermRelevant": false
       },
       {
         "id": "4ff4256c1104",
@@ -1743,7 +1807,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 8.434,
+        "score": 8.335,
         "firstSeen": "2026-11-19T15:10:34.976582+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": true
@@ -1774,7 +1838,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 7.199,
+        "score": 6.997,
         "firstSeen": "2026-11-25T16:44:02.264845+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": false
@@ -1806,7 +1870,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.527,
+        "score": 6.415,
         "firstSeen": "2026-11-20T14:50:16.576699+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": false
@@ -1837,7 +1901,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.527,
+        "score": 5.415,
         "firstSeen": "2026-11-20T14:50:16.576699+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": false
@@ -1867,39 +1931,8 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.302,
+        "score": 5.045,
         "firstSeen": "2026-11-27T16:03:13.044839+00:00",
-        "evidence": "peer_reviewed",
-        "matridermRelevant": false
-      },
-      {
-        "id": "2b4773599de8",
-        "category": "medical",
-        "lang": "en",
-        "title": "Investigating Age Dependence of Fibroblast and Extracellular Matrix Responses to Cross-linked Hyaluronic Acid Filler in Human Skin",
-        "summary": "The purpose of the study is to investigate the impact of the injection of dermal filler on the quality of the skin dermal extracellular matrix in persons between the ages of 30-50 years. The quality of the dermal extracellular matrix will be assessed…",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://clinicaltrials.gov/study/NCT06195605",
-        "publishedAt": "2026-11-17T00:00:00+00:00",
-        "subtopics": [
-          "Biomaterials",
-          "Medical aesthetics"
-        ],
-        "sources": [
-          {
-            "name": "ClinicalTrials.gov",
-            "url": "https://clinicaltrials.gov/study/NCT06195605",
-            "publishedAt": "2026-11-17T00:00:00+00:00",
-            "tier": 2
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 5.278,
-        "firstSeen": "2026-11-17T15:26:37.631808+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": false
       },
@@ -1929,135 +1962,228 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.114,
+        "score": 4.896,
         "firstSeen": "2026-11-25T16:44:02.264845+00:00",
         "evidence": "trade_press",
         "matridermRelevant": false
-      },
+      }
+    ],
+    "growth": [
       {
-        "id": "319a37bd6f45",
-        "category": "medical",
+        "id": "6fcb18399670",
+        "category": "growth",
         "lang": "en",
-        "title": "Predicting Bone Cement Implantation Syndrome Using Artificial Intelligence Methods",
-        "summary": "This study aims to predict the development of bone cement syndrome, which may develop due to polymethylmethacrylate cement used to adhere the prosthesis to the bone in arthroplasty surgeries, which may cause intraoperative and postoperative mortality and…",
+        "title": "Paul Graham: Startups Are in the Perfect Position",
+        "summary": "\"Startups are in the perfect position. They've got nothing to lose.",
         "needsSummary": true,
         "readMore": null,
-        "url": "https://clinicaltrials.gov/study/NCT06777160",
-        "publishedAt": "2026-11-18T00:00:00+00:00",
+        "url": "https://www.youtube.com/shorts/7t-cUDouVkw",
+        "publishedAt": "2026-12-01T18:36:01+00:00",
         "subtopics": [
-          "AI & digital health",
-          "Orthopaedics",
-          "Clinical study"
+          "AI & smart tools",
+          "Entrepreneurship"
         ],
         "sources": [
           {
-            "name": "ClinicalTrials.gov",
-            "url": "https://clinicaltrials.gov/study/NCT06777160",
-            "publishedAt": "2026-11-18T00:00:00+00:00",
+            "name": "Y Combinator",
+            "url": "https://www.youtube.com/shorts/7t-cUDouVkw",
+            "publishedAt": "2026-12-01T18:36:01+00:00",
+            "tier": 3
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": true,
+        "score": 6.024,
+        "firstSeen": "2026-12-02T01:05:02.818586+00:00",
+        "kind": "video",
+        "video": {
+          "id": "7t-cUDouVkw",
+          "thumbUrl": "https://i4.ytimg.com/vi/7t-cUDouVkw/hqdefault.jpg",
+          "duration": null,
+          "watchUrl": "https://www.youtube.com/watch?v=7t-cUDouVkw",
+          "channel": "Y Combinator"
+        }
+      },
+      {
+        "id": "68f08b273e03",
+        "category": "growth",
+        "lang": "en",
+        "title": "Building the next cognitive network",
+        "summary": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and database management.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
+        "publishedAt": "2026-12-01T15:00:00+00:00",
+        "subtopics": [
+          "AI & smart tools",
+          "Leadership",
+          "Decision-making"
+        ],
+        "sources": [
+          {
+            "name": "MIT Technology Review",
+            "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
+            "publishedAt": "2026-12-01T15:00:00+00:00",
             "tier": 2
           }
         ],
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
-        "isNew": false,
-        "score": 5.051,
-        "firstSeen": "2026-11-18T15:01:22.899485+00:00",
-        "evidence": "peer_reviewed",
-        "matridermRelevant": false
+        "isNew": true,
+        "score": 5.382,
+        "firstSeen": "2026-12-02T01:05:02.818586+00:00",
+        "kind": "article"
       },
       {
-        "id": "c8a7d3a838a7",
-        "category": "medical",
+        "id": "bfcb99626570",
+        "category": "growth",
         "lang": "en",
-        "title": "Medtronic continues to see growth in cardiovascular business",
-        "summary": "The cardiovascular unit grew by double digits in the company’s fiscal second quarter, supported by its cardiac ablation solutions portfolio.",
+        "title": "The Download: AI’s impacts on cryptography and medicine",
+        "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Anthropic’s bombshell cryptography breakthrough is kind of fine, actually After days of wild rumors, Anthropic has…",
         "needsSummary": true,
         "readMore": null,
-        "url": "https://www.medtechdive.com/news/medtronic-continues-to-see-growth-in-cardiovascular-business/875613/",
-        "publishedAt": "2026-11-24T15:35:48+00:00",
+        "url": "https://www.technologyreview.com/2026/12/01/1150269/the-download-anthropic-cryptography-ai-medicine/",
+        "publishedAt": "2026-12-01T13:10:00+00:00",
         "subtopics": [
-          "Cardiovascular"
+          "AI & smart tools"
         ],
         "sources": [
           {
-            "name": "MedTech Dive",
-            "url": "https://www.medtechdive.com/news/medtronic-continues-to-see-growth-in-cardiovascular-business/875613/",
-            "publishedAt": "2026-11-24T15:35:48+00:00",
-            "tier": 5
+            "name": "MIT Technology Review",
+            "url": "https://www.technologyreview.com/2026/12/01/1150269/the-download-anthropic-cryptography-ai-medicine/",
+            "publishedAt": "2026-12-01T13:10:00+00:00",
+            "tier": 2
           }
         ],
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
-        "isNew": false,
-        "score": 3.938,
-        "firstSeen": "2026-11-24T16:54:51.322543+00:00",
-        "evidence": "trade_press",
-        "matridermRelevant": false
+        "isNew": true,
+        "score": 5.312,
+        "firstSeen": "2026-12-02T01:05:02.818586+00:00",
+        "kind": "article"
       },
       {
-        "id": "d36ca43d91f7",
-        "category": "medical",
+        "id": "37528cf87bf2",
+        "category": "growth",
         "lang": "en",
-        "title": "Who oversees digital health? Providers face a regulatory maze",
-        "summary": "Federal agencies split oversight of digital health tools, while states add their own rules on top. Experts explain how providers can navigate both without tripping up.",
+        "title": "Securing the enterprise with AI detection and response",
+        "summary": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results.",
         "needsSummary": true,
         "readMore": null,
-        "url": "https://www.medtechdive.com/news/who-oversees-digital-health-providers-face-a-regulatory-maze/875720/",
-        "publishedAt": "2026-11-24T14:00:00+00:00",
+        "url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
+        "publishedAt": "2026-12-01T13:00:00+00:00",
         "subtopics": [
-          "AI & digital health"
+          "AI & smart tools",
+          "Communication",
+          "Leadership"
         ],
         "sources": [
           {
-            "name": "MedTech Dive",
-            "url": "https://www.medtechdive.com/news/who-oversees-digital-health-providers-face-a-regulatory-maze/875720/",
-            "publishedAt": "2026-11-24T14:00:00+00:00",
-            "tier": 5
+            "name": "MIT Technology Review",
+            "url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
+            "publishedAt": "2026-12-01T13:00:00+00:00",
+            "tier": 2
           }
         ],
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
-        "isNew": false,
-        "score": 2.626,
-        "firstSeen": "2026-11-25T16:44:02.264845+00:00",
-        "evidence": "trade_press",
-        "matridermRelevant": false
+        "isNew": true,
+        "score": 5.306,
+        "firstSeen": "2026-12-02T01:05:02.818586+00:00",
+        "kind": "article"
       },
       {
-        "id": "d24060f2c039",
-        "category": "medical",
+        "id": "f9c7bc1db09b",
+        "category": "growth",
         "lang": "en",
-        "title": "Smith + Nephew names new CFO",
-        "summary": "Nick Alexos will join the orthopedics company later this month after holding CFO roles at Univar Solutions and Dentsply Sirona.",
+        "title": "Raising the stakes for enterprise networks with AI modernization",
+        "summary": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network.",
         "needsSummary": true,
         "readMore": null,
-        "url": "https://www.medtechdive.com/news/smith-nephew-names-new-cfo/875485/",
-        "publishedAt": "2026-11-23T16:28:15+00:00",
+        "url": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
+        "publishedAt": "2026-12-01T12:00:00+00:00",
         "subtopics": [
-          "Orthopaedics"
+          "AI & smart tools"
         ],
         "sources": [
           {
-            "name": "MedTech Dive",
-            "url": "https://www.medtechdive.com/news/smith-nephew-names-new-cfo/875485/",
-            "publishedAt": "2026-11-23T16:28:15+00:00",
-            "tier": 5
+            "name": "MIT Technology Review",
+            "url": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
+            "publishedAt": "2026-12-01T12:00:00+00:00",
+            "tier": 2
           }
         ],
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
-        "isNew": false,
-        "score": 1.582,
-        "firstSeen": "2026-11-23T17:15:48.630561+00:00",
-        "evidence": "trade_press",
-        "matridermRelevant": false
-      }
-    ],
-    "growth": [
+        "isNew": true,
+        "score": 5.269,
+        "firstSeen": "2026-12-02T01:05:02.818586+00:00",
+        "kind": "article"
+      },
+      {
+        "id": "e238c675d14d",
+        "category": "growth",
+        "lang": "en",
+        "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
+        "summary": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers. The news, which comes after days of speculation among AI and security…",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
+        "publishedAt": "2026-12-01T10:25:16+00:00",
+        "subtopics": [
+          "AI & smart tools"
+        ],
+        "sources": [
+          {
+            "name": "MIT Technology Review",
+            "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
+            "publishedAt": "2026-12-01T10:25:16+00:00",
+            "tier": 2
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": true,
+        "score": 5.212,
+        "firstSeen": "2026-12-02T01:05:02.818586+00:00",
+        "kind": "article"
+      },
+      {
+        "id": "5227694e899f",
+        "category": "growth",
+        "lang": "en",
+        "title": "Quoting Josh Dunsterville",
+        "summary": "Grok Build (previously Cursor, not to be confused with the previous Grok Build, now the Grok Build terminal) by SpaceXSI (previously SpaceXAI, previously xAI, aka XAI Corp, owner of X (previously Twitter) by X Corp) by SpaceX — Josh Dunsterville , responding…",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://simonwillison.net/2026/Dec/1/josh-dunsterville/",
+        "publishedAt": "2026-12-01T16:10:18+00:00",
+        "subtopics": [
+          "AI & smart tools"
+        ],
+        "sources": [
+          {
+            "name": "Simon Willison",
+            "url": "https://simonwillison.net/2026/Dec/1/josh-dunsterville/",
+            "publishedAt": "2026-12-01T16:10:18+00:00",
+            "tier": 3
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": true,
+        "score": 5.127,
+        "firstSeen": "2026-12-02T01:05:02.818586+00:00",
+        "kind": "article"
+      },
       {
         "id": "9826921c92e5",
         "category": "growth",
@@ -2091,7 +2217,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.09,
+        "score": 5.107,
         "firstSeen": "2026-11-07T21:23:34.498309+00:00",
         "kind": "video",
         "video": {
@@ -2126,8 +2252,8 @@
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
-        "isNew": true,
-        "score": 5.731,
+        "isNew": false,
+        "score": 4.698,
         "firstSeen": "2026-11-30T19:53:19.610723+00:00",
         "kind": "article"
       },
@@ -2157,7 +2283,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.66,
+        "score": 4.652,
         "firstSeen": "2026-11-30T18:15:32.348269+00:00",
         "kind": "article"
       },
@@ -2186,7 +2312,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.514,
+        "score": 4.558,
         "firstSeen": "2026-11-30T18:15:32.348269+00:00",
         "kind": "article"
       },
@@ -2216,8 +2342,37 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.508,
+        "score": 4.554,
         "firstSeen": "2026-11-30T18:15:32.348269+00:00",
+        "kind": "article"
+      },
+      {
+        "id": "f71fb3ccf250",
+        "category": "growth",
+        "lang": "en",
+        "title": "The Organizational AI Gap",
+        "summary": "Single-player AIs in a multiplayer world",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.oneusefulthing.org/p/the-organizational-ai-gap",
+        "publishedAt": "2026-11-30T22:03:20+00:00",
+        "subtopics": [
+          "AI & smart tools"
+        ],
+        "sources": [
+          {
+            "name": "One Useful Thing",
+            "url": "https://www.oneusefulthing.org/p/the-organizational-ai-gap",
+            "publishedAt": "2026-11-30T22:03:20+00:00",
+            "tier": 3
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": true,
+        "score": 4.507,
+        "firstSeen": "2026-12-02T01:05:02.818586+00:00",
         "kind": "article"
       },
       {
@@ -2245,39 +2400,37 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.389,
+        "score": 4.477,
         "firstSeen": "2026-11-30T18:15:32.348269+00:00",
         "kind": "article"
       },
       {
-        "id": "bac68c4c09ff",
+        "id": "806a7ddd101f",
         "category": "growth",
         "lang": "en",
-        "title": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
-        "summary": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison I made my second appearance on Lenny Rachitsky's podcast this morning (recorded on the 16th of November), a follow-up to our conversation back in April .",
+        "title": "Week Progress",
+        "summary": "Tool: Week Progress Another extremely specific tool: my Anthropic subscription limits reset every Wednesday at 11am, but Claude Code reports quotas in terms of percentages. I'm currently 72% of the way through my allowance and it's Monday at 2:30pm - so I…",
         "needsSummary": true,
         "readMore": null,
-        "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
-        "publishedAt": "2026-11-29T23:58:09+00:00",
+        "url": "https://simonwillison.net/2026/Nov/30/week-progress/",
+        "publishedAt": "2026-11-30T19:57:27+00:00",
         "subtopics": [
-          "AI & smart tools",
-          "Communication",
-          "Leadership"
+          "AI & smart tools"
         ],
         "sources": [
           {
             "name": "Simon Willison",
-            "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
-            "publishedAt": "2026-11-29T23:58:09+00:00",
+            "url": "https://simonwillison.net/2026/Nov/30/week-progress/",
+            "publishedAt": "2026-11-30T19:57:27+00:00",
             "tier": 3
           }
         ],
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
-        "isNew": false,
-        "score": 4.73,
-        "firstSeen": "2026-11-30T01:01:42.828995+00:00",
+        "isNew": true,
+        "score": 4.445,
+        "firstSeen": "2026-12-02T01:05:02.818586+00:00",
         "kind": "article"
       },
       {
@@ -2306,7 +2459,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 4.666,
+        "score": 4.184,
         "firstSeen": "2026-11-28T15:55:31.634593+00:00",
         "kind": "video",
         "video": {
@@ -2318,62 +2471,25 @@
         }
       },
       {
-        "id": "19ee9ec4a018",
+        "id": "bac68c4c09ff",
         "category": "growth",
         "lang": "en",
-        "title": "The “Godfather of AI” on the Risks That Worry Him Most | Geoffrey Hinton | TED",
-        "summary": "Geoffrey Hinton helped create the neural networks behind today's AI, won a Nobel Prize for it — and has spent the years since warning about where it's headed. In conversation with journalist Nicholas Thompson, Hinton shares the AI risks he's worried about,…",
+        "title": "Lenny's Podcast: Coding is solved—now what do we do?",
+        "summary": "I made my second appearance on Lenny Rachitsky's podcast this morning (recorded on the 16th of November), a follow-up to our conversation back in April . We talked about what has changed in software engineering over the past twelve months thanks to…",
         "needsSummary": true,
         "readMore": null,
-        "url": "https://www.youtube.com/watch?v=L8HdlknRkA4",
-        "publishedAt": "2026-11-24T18:00:35+00:00",
-        "subtopics": [
-          "AI & smart tools",
-          "Communication"
-        ],
-        "sources": [
-          {
-            "name": "TED",
-            "url": "https://www.youtube.com/watch?v=L8HdlknRkA4",
-            "publishedAt": "2026-11-24T18:00:35+00:00",
-            "tier": 2
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 3.942,
-        "firstSeen": "2026-11-24T18:33:38.859710+00:00",
-        "kind": "video",
-        "video": {
-          "id": "L8HdlknRkA4",
-          "thumbUrl": "https://i1.ytimg.com/vi/L8HdlknRkA4/hqdefault.jpg",
-          "duration": null,
-          "watchUrl": "https://www.youtube.com/watch?v=L8HdlknRkA4",
-          "channel": "TED"
-        }
-      },
-      {
-        "id": "71c7aad5f1d4",
-        "category": "growth",
-        "lang": "en",
-        "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
-        "summary": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors. If you ask these text-output models to create a 2D image (or a 3D model, as…",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-        "publishedAt": "2026-11-28T17:45:40+00:00",
+        "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
+        "publishedAt": "2026-11-29T23:58:09+00:00",
         "subtopics": [
           "AI & smart tools",
           "Communication",
-          "Presentation & speaking"
+          "Leadership"
         ],
         "sources": [
           {
             "name": "Simon Willison",
-            "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-            "publishedAt": "2026-11-28T17:45:40+00:00",
+            "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
+            "publishedAt": "2026-11-29T23:58:09+00:00",
             "tier": 3
           }
         ],
@@ -2381,8 +2497,8 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.923,
-        "firstSeen": "2026-11-28T23:18:21.935088+00:00",
+        "score": 3.944,
+        "firstSeen": "2026-11-30T01:01:42.828995+00:00",
         "kind": "article"
       },
       {
@@ -2410,7 +2526,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.871,
+        "score": 3.842,
         "firstSeen": "2026-11-29T23:39:36.226616+00:00",
         "kind": "video",
         "video": {
@@ -2446,7 +2562,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.824,
+        "score": 3.797,
         "firstSeen": "2026-11-27T17:08:01.829317+00:00",
         "kind": "video",
         "video": {
@@ -2482,7 +2598,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.802,
+        "score": 3.775,
         "firstSeen": "2026-11-26T16:17:57.340537+00:00",
         "kind": "video",
         "video": {
@@ -2518,7 +2634,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.764,
+        "score": 3.738,
         "firstSeen": "2026-11-25T01:52:24.422601+00:00",
         "kind": "video",
         "video": {
@@ -2555,7 +2671,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.762,
+        "score": 3.737,
         "firstSeen": "2026-11-25T01:52:24.422601+00:00",
         "kind": "video",
         "video": {
@@ -2565,41 +2681,6 @@
           "watchUrl": "https://www.youtube.com/watch?v=39-b_QsTfjU",
           "channel": "TED"
         }
-      },
-      {
-        "id": "c1554ceee74e",
-        "category": "growth",
-        "lang": "en",
-        "title": "datasette-charts-pie 0.1a0",
-        "summary": "Release: datasette-charts 0.1a0 I've been thinking about this problem for over a year now, but on Sunday I finally fired up Claude Fable 5.2 to build an initial prototype. The prototype went so well that this is now a full plugin.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie/",
-        "publishedAt": "2026-11-28T06:28:23+00:00",
-        "subtopics": [
-          "AI & smart tools"
-        ],
-        "sources": [
-          {
-            "name": "Simon Willison",
-            "url": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie/",
-            "publishedAt": "2026-11-28T06:28:23+00:00",
-            "tier": 3
-          },
-          {
-            "name": "Simon Willison",
-            "url": "https://simonwillison.net/2026/Nov/23/datasette-charts/",
-            "publishedAt": "2026-11-23T00:37:20+00:00",
-            "tier": 3
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 3.703,
-        "firstSeen": "2026-11-29T00:11:05.325072+00:00",
-        "kind": "article"
       },
       {
         "id": "c6b1daa8a71a",
@@ -2627,7 +2708,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.698,
+        "score": 3.675,
         "firstSeen": "2026-11-21T22:43:44.186297+00:00",
         "kind": "video",
         "video": {
@@ -2664,7 +2745,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.679,
+        "score": 3.656,
         "firstSeen": "2026-11-20T23:38:13.507722+00:00",
         "kind": "video",
         "video": {
@@ -2676,40 +2757,106 @@
         }
       },
       {
-        "id": "7ba936e2e34c",
+        "id": "770fdcb15a4d",
         "category": "growth",
         "lang": "en",
-        "title": "Why Clean Energy Is an Unstoppable Force | Michael Liebreich | TED",
-        "summary": "Have you heard the clean energy transition is failing? Energy analyst Michael Liebreich says to look again.",
+        "title": "Startup School Europe 2027!",
+        "summary": "Startup School is coming to the UK! Hear from Paul Graham, Garry Tan, and founders like James Hawkins from PostHog, Philip Johnston from Starcloud, and Hiroki Takeuchi from GoCardless.",
         "needsSummary": true,
         "readMore": null,
-        "url": "https://www.youtube.com/watch?v=ACCnhY1fKoI",
-        "publishedAt": "2026-11-19T16:00:15+00:00",
+        "url": "https://www.youtube.com/shorts/8gOkTwEHTP8",
+        "publishedAt": "2026-11-25T17:19:05+00:00",
         "subtopics": [
-          "Communication"
+          "Entrepreneurship"
         ],
         "sources": [
           {
-            "name": "TED",
-            "url": "https://www.youtube.com/watch?v=ACCnhY1fKoI",
-            "publishedAt": "2026-11-19T16:00:15+00:00",
-            "tier": 2
+            "name": "Y Combinator",
+            "url": "https://www.youtube.com/shorts/8gOkTwEHTP8",
+            "publishedAt": "2026-11-25T17:19:05+00:00",
+            "tier": 3
           }
         ],
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.66,
-        "firstSeen": "2026-11-20T00:14:56.801298+00:00",
+        "score": 3.455,
+        "firstSeen": "2026-11-25T17:44:48.092040+00:00",
         "kind": "video",
         "video": {
-          "id": "ACCnhY1fKoI",
-          "thumbUrl": "https://i2.ytimg.com/vi/ACCnhY1fKoI/hqdefault.jpg",
+          "id": "8gOkTwEHTP8",
+          "thumbUrl": "https://i1.ytimg.com/vi/8gOkTwEHTP8/hqdefault.jpg",
           "duration": null,
-          "watchUrl": "https://www.youtube.com/watch?v=ACCnhY1fKoI",
-          "channel": "TED"
+          "watchUrl": "https://www.youtube.com/watch?v=8gOkTwEHTP8",
+          "channel": "Y Combinator"
         }
+      },
+      {
+        "id": "71c7aad5f1d4",
+        "category": "growth",
+        "lang": "en",
+        "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+        "summary": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors. If you ask these text-output models to create a 2D image (or a 3D model, as…",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+        "publishedAt": "2026-11-28T17:45:40+00:00",
+        "subtopics": [
+          "AI & smart tools",
+          "Communication",
+          "Presentation & speaking"
+        ],
+        "sources": [
+          {
+            "name": "Simon Willison",
+            "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+            "publishedAt": "2026-11-28T17:45:40+00:00",
+            "tier": 3
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": false,
+        "score": 3.421,
+        "firstSeen": "2026-11-28T23:18:21.935088+00:00",
+        "kind": "article"
+      },
+      {
+        "id": "c1554ceee74e",
+        "category": "growth",
+        "lang": "en",
+        "title": "datasette-charts-pie 0.1a0",
+        "summary": "Release: datasette-charts 0.1a0 I've been thinking about this problem for over a year now, but on Sunday I finally fired up Claude Fable 5.2 to build an initial prototype. The prototype went so well that this is now a full plugin.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie/",
+        "publishedAt": "2026-11-28T06:28:23+00:00",
+        "subtopics": [
+          "AI & smart tools"
+        ],
+        "sources": [
+          {
+            "name": "Simon Willison",
+            "url": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie/",
+            "publishedAt": "2026-11-28T06:28:23+00:00",
+            "tier": 3
+          },
+          {
+            "name": "Simon Willison",
+            "url": "https://simonwillison.net/2026/Nov/23/datasette-charts/",
+            "publishedAt": "2026-11-23T00:37:20+00:00",
+            "tier": 3
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": false,
+        "score": 3.279,
+        "firstSeen": "2026-11-29T00:11:05.325072+00:00",
+        "kind": "article"
       },
       {
         "id": "3b1f8072ba29",
@@ -2782,111 +2929,8 @@
           }
         ],
         "isNew": false,
-        "score": 3.64,
+        "score": 3.238,
         "firstSeen": "2026-11-24T16:54:51.322543+00:00",
-        "kind": "article"
-      },
-      {
-        "id": "7fe7068339a2",
-        "category": "growth",
-        "lang": "en",
-        "title": "How To Build A Jet Engine From Scratch",
-        "summary": "On November 21, 2026, Boom Supersonic (YC W16) fired its prototype engine core for the first time. In this episode of Hard Tech, YC’s Jared Friedman goes inside Boom’s Colorado Superpower Superfactory with founder and CEO Blake Scholl to see how they are…",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.youtube.com/watch?v=-ieJwYq4j-o",
-        "publishedAt": "2026-11-24T15:00:08+00:00",
-        "subtopics": [
-          "AI & smart tools",
-          "Communication",
-          "Entrepreneurship"
-        ],
-        "sources": [
-          {
-            "name": "Y Combinator",
-            "url": "https://www.youtube.com/watch?v=-ieJwYq4j-o",
-            "publishedAt": "2026-11-24T15:00:08+00:00",
-            "tier": 3
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 3.627,
-        "firstSeen": "2026-11-24T16:54:51.322543+00:00",
-        "kind": "video",
-        "video": {
-          "id": "-ieJwYq4j-o",
-          "thumbUrl": "https://i2.ytimg.com/vi/-ieJwYq4j-o/hqdefault.jpg",
-          "duration": null,
-          "watchUrl": "https://www.youtube.com/watch?v=-ieJwYq4j-o",
-          "channel": "Y Combinator"
-        }
-      },
-      {
-        "id": "770fdcb15a4d",
-        "category": "growth",
-        "lang": "en",
-        "title": "Startup School Europe 2027!",
-        "summary": "Startup School is coming to the UK! Hear from Paul Graham, Garry Tan, and founders like James Hawkins from PostHog, Philip Johnston from Starcloud, and Hiroki Takeuchi from GoCardless.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.youtube.com/shorts/8gOkTwEHTP8",
-        "publishedAt": "2026-11-25T17:19:05+00:00",
-        "subtopics": [
-          "Entrepreneurship"
-        ],
-        "sources": [
-          {
-            "name": "Y Combinator",
-            "url": "https://www.youtube.com/shorts/8gOkTwEHTP8",
-            "publishedAt": "2026-11-25T17:19:05+00:00",
-            "tier": 3
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 3.481,
-        "firstSeen": "2026-11-25T17:44:48.092040+00:00",
-        "kind": "video",
-        "video": {
-          "id": "8gOkTwEHTP8",
-          "thumbUrl": "https://i1.ytimg.com/vi/8gOkTwEHTP8/hqdefault.jpg",
-          "duration": null,
-          "watchUrl": "https://www.youtube.com/watch?v=8gOkTwEHTP8",
-          "channel": "Y Combinator"
-        }
-      },
-      {
-        "id": "a085d574d697",
-        "category": "growth",
-        "lang": "en",
-        "title": "The Download: Better bionic hands and AI’s natural-gas boom",
-        "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The next generation of bionic hands is here—and they can feel Avi Davidson lost his left hand as a teenager.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.technologyreview.com/2026/11/26/1149934/the-download-better-bionic-hands-ai-natural-gas-boom/",
-        "publishedAt": "2026-11-26T13:10:00+00:00",
-        "subtopics": [
-          "AI & smart tools"
-        ],
-        "sources": [
-          {
-            "name": "MIT Technology Review",
-            "url": "https://www.technologyreview.com/2026/11/26/1149934/the-download-better-bionic-hands-ai-natural-gas-boom/",
-            "publishedAt": "2026-11-26T13:10:00+00:00",
-            "tier": 2
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 3.451,
-        "firstSeen": "2026-11-26T16:17:57.340537+00:00",
         "kind": "article"
       },
       {
@@ -2914,7 +2958,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.231,
+        "score": 3.213,
         "firstSeen": "2026-11-11T23:59:08.056619+00:00",
         "kind": "video",
         "video": {
@@ -2924,36 +2968,6 @@
           "watchUrl": "https://www.youtube.com/watch?v=iXWSYlAX5Lg",
           "channel": "Y Combinator"
         }
-      },
-      {
-        "id": "069f94445fa0",
-        "category": "growth",
-        "lang": "en",
-        "title": "Quoting Jack Despain Zhou",
-        "summary": "Among the many already existing effects of AI has been a great de-individualization. I open a YouTube video, and I hear Claude.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://simonwillison.net/2026/Nov/26/jack-despain-zhou/",
-        "publishedAt": "2026-11-26T15:09:31+00:00",
-        "subtopics": [
-          "AI & smart tools",
-          "Presentation & speaking"
-        ],
-        "sources": [
-          {
-            "name": "Simon Willison",
-            "url": "https://simonwillison.net/2026/Nov/26/jack-despain-zhou/",
-            "publishedAt": "2026-11-26T15:09:31+00:00",
-            "tier": 3
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 3.17,
-        "firstSeen": "2026-11-26T16:17:57.340537+00:00",
-        "kind": "article"
       },
       {
         "id": "5d7c86fdb19b",
@@ -2981,7 +2995,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.16,
+        "score": 3.145,
         "firstSeen": "2026-11-06T22:40:05.735370+00:00",
         "kind": "video",
         "video": {
@@ -3019,7 +3033,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.135,
+        "score": 3.12,
         "firstSeen": "2026-11-05T13:55:33.610822+00:00",
         "kind": "video",
         "video": {
@@ -3055,7 +3069,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.115,
+        "score": 3.102,
         "firstSeen": "2026-11-03T13:33:04.792558+00:00",
         "kind": "video",
         "video": {
@@ -3065,6 +3079,36 @@
           "watchUrl": "https://www.youtube.com/watch?v=lqdc1MeyIfs",
           "channel": "Y Combinator"
         }
+      },
+      {
+        "id": "069f94445fa0",
+        "category": "growth",
+        "lang": "en",
+        "title": "Quoting Jack Despain Zhou",
+        "summary": "Among the many already existing effects of AI has been a great de-individualization. I open a YouTube video, and I hear Claude.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://simonwillison.net/2026/Nov/26/jack-despain-zhou/",
+        "publishedAt": "2026-11-26T15:09:31+00:00",
+        "subtopics": [
+          "AI & smart tools",
+          "Presentation & speaking"
+        ],
+        "sources": [
+          {
+            "name": "Simon Willison",
+            "url": "https://simonwillison.net/2026/Nov/26/jack-despain-zhou/",
+            "publishedAt": "2026-11-26T15:09:31+00:00",
+            "tier": 3
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": false,
+        "score": 2.934,
+        "firstSeen": "2026-11-26T16:17:57.340537+00:00",
+        "kind": "article"
       },
       {
         "id": "7fcbebbe6634",
@@ -3091,7 +3135,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.086,
+        "score": 2.879,
         "firstSeen": "2026-11-26T16:17:57.340537+00:00",
         "kind": "article"
       },
@@ -3120,156 +3164,8 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.077,
+        "score": 2.874,
         "firstSeen": "2026-11-26T16:17:57.340537+00:00",
-        "kind": "article"
-      },
-      {
-        "id": "04a9805dfa55",
-        "category": "growth",
-        "lang": "en",
-        "title": "Quoting Scott Aaronson",
-        "summary": "It’s now obvious that we’ll be getting, not one-off solutions to this or that complexity question, but a whole new continent of mathematical truth, one that we’d previously only glimpsed through fog. Picture van Leeuwenhoek first training a microscope on…",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://simonwillison.net/2026/Nov/25/scott-aaronson/",
-        "publishedAt": "2026-11-25T23:26:32+00:00",
-        "subtopics": [
-          "AI & smart tools"
-        ],
-        "sources": [
-          {
-            "name": "Simon Willison",
-            "url": "https://simonwillison.net/2026/Nov/25/scott-aaronson/",
-            "publishedAt": "2026-11-25T23:26:32+00:00",
-            "tier": 3
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 3.03,
-        "firstSeen": "2026-11-26T01:29:33.997780+00:00",
-        "kind": "article"
-      },
-      {
-        "id": "945d5d526890",
-        "category": "growth",
-        "lang": "en",
-        "title": "The Download: Innovators Under 35 nominations are open, and a bionic window into the mind",
-        "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Our 2027 Innovators Under 35 competition is now open Every year, MIT Technology Review honors 35 of the world’s…",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.technologyreview.com/2026/11/27/1149960/the-download-the-download-innovators-under-35-nominations-bionic-hand/",
-        "publishedAt": "2026-11-27T13:00:00+00:00",
-        "subtopics": [
-          "Entrepreneurship"
-        ],
-        "sources": [
-          {
-            "name": "MIT Technology Review",
-            "url": "https://www.technologyreview.com/2026/11/27/1149960/the-download-the-download-innovators-under-35-nominations-bionic-hand/",
-            "publishedAt": "2026-11-27T13:00:00+00:00",
-            "tier": 2
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 3.021,
-        "firstSeen": "2026-11-27T16:03:13.044839+00:00",
-        "kind": "article"
-      },
-      {
-        "id": "7dc84e53b449",
-        "category": "growth",
-        "lang": "en",
-        "title": "Our 2027 Innovators Under 35 competition is now open",
-        "summary": "Every year, the editors at MIT Technology Review select 35 of the world’s top young scientists, entrepreneurs, and inventors to honor as our newest class of Innovators Under 35. And starting today, our 2027 competition is officially open for nominations.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.technologyreview.com/2026/11/27/1149857/2027-innovators-under-35-competition-nominate/",
-        "publishedAt": "2026-11-27T10:48:47+00:00",
-        "subtopics": [
-          "Entrepreneurship"
-        ],
-        "sources": [
-          {
-            "name": "MIT Technology Review",
-            "url": "https://www.technologyreview.com/2026/11/27/1149857/2027-innovators-under-35-competition-nominate/",
-            "publishedAt": "2026-11-27T10:48:47+00:00",
-            "tier": 2
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 3.019,
-        "firstSeen": "2026-11-27T16:03:13.044839+00:00",
-        "kind": "article"
-      },
-      {
-        "id": "6ff348e652c9",
-        "category": "growth",
-        "lang": "en",
-        "title": "Three LLM inflection points in twelve months",
-        "summary": "I gave a keynote at the AI Engineer Code Summit a couple of weeks ago, constructed around the idea that there have been three significant inflection points in the abilities of LLMs and coding agents in the past twelve months. Here's the video of the talk.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://simonwillison.net/2026/Nov/24/llm-inflection-points/",
-        "publishedAt": "2026-11-24T23:02:07+00:00",
-        "subtopics": [
-          "AI & smart tools",
-          "Presentation & speaking",
-          "Behaviour change"
-        ],
-        "sources": [
-          {
-            "name": "Simon Willison",
-            "url": "https://simonwillison.net/2026/Nov/24/llm-inflection-points/",
-            "publishedAt": "2026-11-24T23:02:07+00:00",
-            "tier": 3
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 2.869,
-        "firstSeen": "2026-11-25T01:52:24.422601+00:00",
-        "kind": "article"
-      },
-      {
-        "id": "f796e127a00b",
-        "category": "growth",
-        "lang": "en",
-        "title": "GPT 6.2 Astra Solves a Historical Mystery",
-        "summary": "GPT 6.2 Astra Solves a Historical Mystery Here's an interesting case-study in using GPT-6.2 Astra for historical research, from history professor Mark Humphries: With only minimal prompting, GPT-6.2 Astra was able to autonomously identify the creator of an…",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://simonwillison.net/2026/Nov/24/astra-historical-mystery/",
-        "publishedAt": "2026-11-24T16:53:59+00:00",
-        "subtopics": [
-          "AI & smart tools",
-          "Social skills"
-        ],
-        "sources": [
-          {
-            "name": "Simon Willison",
-            "url": "https://simonwillison.net/2026/Nov/24/astra-historical-mystery/",
-            "publishedAt": "2026-11-24T16:53:59+00:00",
-            "tier": 3
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 2.837,
-        "firstSeen": "2026-11-24T18:33:38.859710+00:00",
         "kind": "article"
       }
     ]
@@ -3308,7 +3204,7 @@
     {
       "id": "tagesschau-wirtschaft",
       "ok": true,
-      "items": 26,
+      "items": 40,
       "error": null
     },
     {
@@ -3409,9 +3305,9 @@
     },
     {
       "id": "behavioral-scientist",
-      "ok": false,
-      "items": 0,
-      "error": "HTTPError: HTTP Error 403: Forbidden"
+      "ok": true,
+      "items": 10,
+      "error": null
     },
     {
       "id": "onefutureuseful",
@@ -3451,9 +3347,9 @@
     }
   ],
   "filteredOut": {
-    "football": 69,
-    "news": 78,
-    "medical": 12,
-    "growth": 35
+    "football": 62,
+    "news": 89,
+    "medical": 16,
+    "growth": 37
   }
 }
