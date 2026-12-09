@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T03:10:06.649096+00:00",
+  "generatedAt": "2026-12-09T19:54:29.833271+00:00",
   "windowsDays": {
     "football": 3,
     "news": 7,
@@ -8,6 +8,36 @@
   },
   "tabs": {
     "football": [
+      {
+        "id": "6337c9db369b",
+        "category": "football",
+        "lang": "en",
+        "title": "PSG the late villains, Barça best City and Man Utd hold off Leipzig | Football Weekly video",
+        "summary": "Max Rushden is joined by Barry Glendenning, Nicky Bandini and John Brewin for a Champions League roundup that sees Manchester City lose 2-1 away to Barcelona and Manchester United and Aston Villa draw from winning positions. Continue reading...",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.theguardian.com/football/video/2026/dec/09/psg-the-late-villains-barca-best-city-and-man-utd-hold-off-leipzig-football-weekly-video",
+        "publishedAt": "2026-12-09T14:14:46+00:00",
+        "subtopics": [
+          "Barcelona",
+          "Champions League",
+          "Results"
+        ],
+        "sources": [
+          {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/football/video/2026/dec/09/psg-the-late-villains-barca-best-city-and-man-utd-hold-off-leipzig-football-weekly-video",
+            "publishedAt": "2026-12-09T14:14:46+00:00",
+            "tier": 2
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": true,
+        "score": 13.465,
+        "firstSeen": "2026-12-09T19:54:29.833271+00:00"
+      },
       {
         "id": "5d9f3a899b13",
         "category": "football",
@@ -34,8 +64,8 @@
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
-        "isNew": true,
-        "score": 13.699,
+        "isNew": false,
+        "score": 12.509,
         "firstSeen": "2026-12-09T03:10:06.649096+00:00"
       },
       {
@@ -63,8 +93,8 @@
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
-        "isNew": true,
-        "score": 13.551,
+        "isNew": false,
+        "score": 12.427,
         "firstSeen": "2026-12-09T03:10:06.649096+00:00"
       },
       {
@@ -93,30 +123,42 @@
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
-        "isNew": true,
-        "score": 13.516,
+        "isNew": false,
+        "score": 12.407,
         "firstSeen": "2026-12-09T03:10:06.649096+00:00"
       },
       {
-        "id": "79c879993fd7",
+        "id": "24e895657839",
         "category": "football",
         "lang": "en",
-        "title": "Raphinha fires Barcelona to statement victory over Man City",
-        "summary": "Barcelona delivered a statement of their Champions League credentials as Raphinha's winner secured a 2-1 victory over Manchester City.",
+        "title": "Liverpool v Porto: Champions League – live",
+        "summary": "⚽ Minute-by-minute updates from the 8pm GMT kick-off ⚽ Declan Rice signs new bumper Arsenal contract to 2031 ⚽ Live scores | League phase table | Email Scott Mikel Arteta speaks to TNT Sports. “The energy, the conviction, and the quality that we showed [in…",
         "needsSummary": true,
         "readMore": null,
-        "url": "https://www.skysports.com/football/barcelona-vs-manchester-city/report/577689",
-        "publishedAt": "2026-12-08T22:00:00+00:00",
+        "url": "https://www.theguardian.com/football/live/2026/dec/09/liverpool-v-porto-champions-league-live",
+        "publishedAt": "2026-12-09T19:33:41+00:00",
         "subtopics": [
-          "Barcelona",
+          "La Liga",
           "Champions League",
-          "Results"
+          "Transfers"
         ],
         "sources": [
           {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/football/live/2026/dec/09/liverpool-v-porto-champions-league-live",
+            "publishedAt": "2026-12-09T19:33:41+00:00",
+            "tier": 2
+          },
+          {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/football/live/2026/dec/09/arsenal-v-real-madrid-champions-league-live",
+            "publishedAt": "2026-12-09T19:27:49+00:00",
+            "tier": 2
+          },
+          {
             "name": "Sky Sports",
-            "url": "https://www.skysports.com/football/barcelona-vs-manchester-city/report/577689",
-            "publishedAt": "2026-12-08T22:00:00+00:00",
+            "url": "https://www.skysports.com/football/liverpool-vs-fc-porto/live/577700",
+            "publishedAt": "2026-12-09T17:05:00+00:00",
             "tier": 2
           }
         ],
@@ -124,8 +166,37 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": true,
-        "score": 13.507,
-        "firstSeen": "2026-12-09T03:10:06.649096+00:00"
+        "score": 12.264,
+        "firstSeen": "2026-12-09T19:54:29.833271+00:00",
+        "transfer": "RUMOUR"
+      },
+      {
+        "id": "f1aa73f98d5a",
+        "category": "football",
+        "lang": "en",
+        "title": "Spanish Supreme Court upholds Alves' rape acquittal",
+        "summary": "The acquittal of former Barcelona and Brazil right-back Dani Alves over a sexual assault charge is upheld by Spain's Supreme Court.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.bbc.co.uk/sport/football/articles/c6ly5p0xy88po?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-09T14:21:07+00:00",
+        "subtopics": [
+          "Barcelona"
+        ],
+        "sources": [
+          {
+            "name": "BBC Sport",
+            "url": "https://www.bbc.co.uk/sport/football/articles/c6ly5p0xy88po?at_medium=RSS&at_campaign=rss",
+            "publishedAt": "2026-12-09T14:21:07+00:00",
+            "tier": 2
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": true,
+        "score": 11.974,
+        "firstSeen": "2026-12-09T19:54:29.833271+00:00"
       },
       {
         "id": "b4568fc47b3c",
@@ -154,44 +225,74 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 11.498,
+        "score": 11.279,
         "firstSeen": "2026-12-06T23:52:21.745133+00:00"
       },
       {
-        "id": "72e204fd059d",
+        "id": "2ea881374adb",
         "category": "football",
         "lang": "en",
-        "title": "Is Rodri Barca's missing piece of Champions League jigsaw?",
-        "summary": "Rodri's Barcelona take on his former club Manchester City as the La Liga leaders aim to translate their domestic promise into European success.",
+        "title": "De Ligt praises Pochettino impact but admits new manager is ‘not a magician’",
+        "summary": "Manchester United defender says ‘you can’t expect miracles’ ‘You can feel and see some things that we are improving’ Matthijs de Ligt has praised Mauricio Pochettino’s impact at Manchester United but he admits patience is required because the new head coach…",
         "needsSummary": true,
         "readMore": null,
-        "url": "https://www.bbc.co.uk/sport/football/articles/cm20vddz7qp8o?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-08T08:46:12+00:00",
+        "url": "https://www.theguardian.com/football/2026/dec/09/matthijs-de-ligt-mauricio-pochettino-pochettino-manchester-united",
+        "publishedAt": "2026-12-09T12:00:38+00:00",
         "subtopics": [
-          "Barcelona",
-          "La Liga"
+          "Champions League",
+          "Premier League",
+          "Results"
         ],
         "sources": [
           {
-            "name": "BBC Sport",
-            "url": "https://www.bbc.co.uk/sport/football/articles/cm20vddz7qp8o?at_medium=RSS&at_campaign=rss",
-            "publishedAt": "2026-12-08T08:46:12+00:00",
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/football/2026/dec/09/matthijs-de-ligt-mauricio-pochettino-pochettino-manchester-united",
+            "publishedAt": "2026-12-09T12:00:38+00:00",
             "tier": 2
           }
         ],
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
-        "isNew": false,
-        "score": 11.084,
-        "firstSeen": "2026-12-08T17:36:12.946601+00:00"
+        "isNew": true,
+        "score": 9.28,
+        "firstSeen": "2026-12-09T19:54:29.833271+00:00"
+      },
+      {
+        "id": "6d72e8fa8b46",
+        "category": "football",
+        "lang": "en",
+        "title": "England, Spain and Kaka - what to expect from Women's World Cup draw",
+        "summary": "The draw for the 2027 Women's World Cup in Brazil, full of Fifa pomp and pageantry, will take place in Rio de Janeiro on Friday.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.bbc.co.uk/sport/football/articles/cmd71pzd7x1yo?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-09T10:24:41+00:00",
+        "subtopics": [
+          "World Cup",
+          "Results"
+        ],
+        "sources": [
+          {
+            "name": "BBC Sport",
+            "url": "https://www.bbc.co.uk/sport/football/articles/cmd71pzd7x1yo?at_medium=RSS&at_campaign=rss",
+            "publishedAt": "2026-12-09T10:24:41+00:00",
+            "tier": 2
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": true,
+        "score": 8.657,
+        "firstSeen": "2026-12-09T19:54:29.833271+00:00"
       },
       {
         "id": "b785c94bf624",
         "category": "football",
         "lang": "en",
-        "title": "No protests, but no win - Man Utd continue with baby steps",
-        "summary": "Manchester United's Champions League game passes off without incident but they are unable to claim a victory against RB Leipzig at Old Trafford.",
+        "title": "No protests, but no win - Man Utd take precautions after fan unrest",
+        "summary": "Manchester United players were told to make their own way to Old Trafford for their Champions League draw with RB Leipzig, and to arrive four hours before kick-off.",
         "needsSummary": true,
         "readMore": null,
         "url": "https://www.bbc.co.uk/sport/football/articles/cmjrep17e71vo?at_medium=RSS&at_campaign=rss",
@@ -211,9 +312,69 @@
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
-        "isNew": true,
-        "score": 7.674,
+        "isNew": false,
+        "score": 7.996,
         "firstSeen": "2026-12-09T03:10:06.649096+00:00"
+      },
+      {
+        "id": "263b7a87cb91",
+        "category": "football",
+        "lang": "en",
+        "title": "Fifa will order countries to pass on at least 30% of Women’s World Cup prize fund to players",
+        "summary": "Agreement in principle reached over £56m pot for players Fifa commits to reinvest profits into the women’s game Fifa will mandate national associations competing in next summer’s Women’s World Cup to pass on a minimum of 30% of the competition’s projected…",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.theguardian.com/football/2026/dec/09/fifa-will-order-countries-to-pass-on-at-least-30-of-womens-world-cup-prize-fund-to-players",
+        "publishedAt": "2026-12-09T17:04:40+00:00",
+        "subtopics": [
+          "World Cup",
+          "Results"
+        ],
+        "sources": [
+          {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/football/2026/dec/09/fifa-will-order-countries-to-pass-on-at-least-30-of-womens-world-cup-prize-fund-to-players",
+            "publishedAt": "2026-12-09T17:04:40+00:00",
+            "tier": 2
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": true,
+        "score": 7.719,
+        "firstSeen": "2026-12-09T19:54:29.833271+00:00"
+      },
+      {
+        "id": "c211bef74cf9",
+        "category": "football",
+        "lang": "en",
+        "title": "Football Daily | A hellish night for Bayern Lite as Slavia Prague come to town",
+        "summary": "Sign up now! Sign up now!",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.theguardian.com/football/2026/dec/09/bayern-munich-slavia-prague-football-daily-newsletter",
+        "publishedAt": "2026-12-09T15:15:20+00:00",
+        "subtopics": [
+          "World Cup",
+          "Bundesliga",
+          "Transfers"
+        ],
+        "sources": [
+          {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/football/2026/dec/09/bayern-munich-slavia-prague-football-daily-newsletter",
+            "publishedAt": "2026-12-09T15:15:20+00:00",
+            "tier": 2
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": true,
+        "score": 7.552,
+        "firstSeen": "2026-12-09T19:54:29.833271+00:00",
+        "transfer": "RUMOUR"
       },
       {
         "id": "e9e21e967544",
@@ -240,127 +401,10 @@
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
-        "isNew": true,
-        "score": 7.673,
+        "isNew": false,
+        "score": 6.495,
         "firstSeen": "2026-12-09T03:10:06.649096+00:00",
         "transfer": "RUMOUR"
-      },
-      {
-        "id": "17d42b7b7b63",
-        "category": "football",
-        "lang": "en",
-        "title": "Champions League: Bayern Munich stunned in eight-goal Slavia Prague thriller",
-        "summary": "Czech side win first game in competition for 19 years AEK Athens and Galatasaray players clash in 3-3 draw Bayern Munich ’s hopes of booking a top-eight place in the Champions League are all but over after the injury-hit Bundesliga champions crashed to a 5-3…",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.theguardian.com/football/2026/dec/08/champions-league-bayern-munich-stunned-in-eight-goal-slavia-prague-thriller",
-        "publishedAt": "2026-12-08T23:04:22+00:00",
-        "subtopics": [
-          "Champions League",
-          "Bundesliga",
-          "Results"
-        ],
-        "sources": [
-          {
-            "name": "The Guardian",
-            "url": "https://www.theguardian.com/football/2026/dec/08/champions-league-bayern-munich-stunned-in-eight-goal-slavia-prague-thriller",
-            "publishedAt": "2026-12-08T23:04:22+00:00",
-            "tier": 2
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": true,
-        "score": 7.602,
-        "firstSeen": "2026-12-09T03:10:06.649096+00:00"
-      },
-      {
-        "id": "bee65bc38a28",
-        "category": "football",
-        "lang": "en",
-        "title": "Willan Pacho rescues European champions PSG to force Aston Villa draw",
-        "summary": "In the claret-and-blue corner, Prince William was on his feet applauding in the directors’ box when Leon ­Goretzka was withdrawn to a near-universal standing ovation on 79 minutes. At that point, the much-­decorated former Bayern Munich midfielder looked…",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.theguardian.com/football/2026/dec/08/aston-villa-paris-saint-germain-psg-champions-league-match-report",
-        "publishedAt": "2026-12-08T22:02:13+00:00",
-        "subtopics": [
-          "Bundesliga",
-          "Results"
-        ],
-        "sources": [
-          {
-            "name": "The Guardian",
-            "url": "https://www.theguardian.com/football/2026/dec/08/aston-villa-paris-saint-germain-psg-champions-league-match-report",
-            "publishedAt": "2026-12-08T22:02:13+00:00",
-            "tier": 2
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": true,
-        "score": 7.51,
-        "firstSeen": "2026-12-09T03:10:06.649096+00:00"
-      },
-      {
-        "id": "c34fbb3b7a94",
-        "category": "football",
-        "lang": "en",
-        "title": "Man Utd battle to valiant draw with RB Leipzig despite conceding 28 shots",
-        "summary": "Manchester United battled to a valiant 1-1 draw with RB Leipzig in the Champions League despite spending the majority of the game under immense pressure and conceding a total of 28 shots.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.skysports.com/football/manchester-united-vs-rb-leipzig/report/577691",
-        "publishedAt": "2026-12-08T22:00:00+00:00",
-        "subtopics": [
-          "Champions League",
-          "Results"
-        ],
-        "sources": [
-          {
-            "name": "Sky Sports",
-            "url": "https://www.skysports.com/football/manchester-united-vs-rb-leipzig/report/577691",
-            "publishedAt": "2026-12-08T22:00:00+00:00",
-            "tier": 2
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": true,
-        "score": 7.507,
-        "firstSeen": "2026-12-09T03:10:06.649096+00:00"
-      },
-      {
-        "id": "4afcbb50d13a",
-        "category": "football",
-        "lang": "en",
-        "title": "Late PSG leveller denies Villa memorable win",
-        "summary": "Aston Villa were cruelly denied a memorable Champions League win over Paris Saint-Germain as Willian Pacho's late goal earned the holders a 1-1 draw.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.skysports.com/football/aston-villa-vs-paris-saint-germain/report/577688",
-        "publishedAt": "2026-12-08T22:00:00+00:00",
-        "subtopics": [
-          "Champions League",
-          "Results"
-        ],
-        "sources": [
-          {
-            "name": "Sky Sports",
-            "url": "https://www.skysports.com/football/aston-villa-vs-paris-saint-germain/report/577688",
-            "publishedAt": "2026-12-08T22:00:00+00:00",
-            "tier": 2
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": true,
-        "score": 7.507,
-        "firstSeen": "2026-12-09T03:10:06.649096+00:00"
       },
       {
         "id": "05ed6b076c33",
@@ -388,37 +432,8 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.786,
+        "score": 5.999,
         "firstSeen": "2026-12-08T17:36:12.946601+00:00"
-      },
-      {
-        "id": "e03f5c19dc0d",
-        "category": "football",
-        "lang": "en",
-        "title": "When is the Women's World Cup draw and how does it work?",
-        "summary": "Our Ask Me Anything team tell you all you need to know ahead of the Women's World Cup draw.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.bbc.co.uk/sport/football/articles/cvglrd20x96go?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-08T11:33:47+00:00",
-        "subtopics": [
-          "World Cup",
-          "Results"
-        ],
-        "sources": [
-          {
-            "name": "BBC Sport",
-            "url": "https://www.bbc.co.uk/sport/football/articles/cvglrd20x96go?at_medium=RSS&at_campaign=rss",
-            "publishedAt": "2026-12-08T11:33:47+00:00",
-            "tier": 2
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": true,
-        "score": 6.745,
-        "firstSeen": "2026-12-09T03:10:06.649096+00:00"
       },
       {
         "id": "113c91abf5a6",
@@ -447,7 +462,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.678,
+        "score": 5.938,
         "firstSeen": "2026-12-08T17:36:12.946601+00:00",
         "transfer": "REPORTED"
       },
@@ -477,29 +492,29 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.008,
+        "score": 5.564,
         "firstSeen": "2026-12-07T20:26:44.687709+00:00",
         "transfer": "RUMOUR"
       },
       {
-        "id": "b3c2f704bd22",
+        "id": "dcd278d24840",
         "category": "football",
         "lang": "en",
-        "title": "Manchester United not planning to alter pre-match travel plans after fans’ blockade",
-        "summary": "Mauricio Pochettino: ‘We are going to follow our plan’ Leny Yoro sustained muscle injury against Coventry Manchester United will not alter travel plans despite their win against Coventry on Saturday being delayed by 95 minutes because of a fan protest.…",
+        "title": "Mourinho criticises VAR officials after Real red card",
+        "summary": "Real Madrid manager Jose Mourinho questions the consistency of VAR officials after they stepped in to send off Aurelien Tchouameni in his side's 1-1 draw with Atheltic Bilbao.",
         "needsSummary": true,
         "readMore": null,
-        "url": "https://www.theguardian.com/football/2026/dec/07/manchester-united-have-no-plans-to-alter-pre-match-travel-plans-after-fans-blockade",
-        "publishedAt": "2026-12-07T16:10:45+00:00",
+        "url": "https://www.bbc.co.uk/sport/football/videos/cr62pjd87gz6o?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-07T11:31:46+00:00",
         "subtopics": [
-          "Champions League",
+          "La Liga",
           "Results"
         ],
         "sources": [
           {
-            "name": "The Guardian",
-            "url": "https://www.theguardian.com/football/2026/dec/07/manchester-united-have-no-plans-to-alter-pre-match-travel-plans-after-fans-blockade",
-            "publishedAt": "2026-12-07T16:10:45+00:00",
+            "name": "BBC Sport",
+            "url": "https://www.bbc.co.uk/sport/football/videos/cr62pjd87gz6o?at_medium=RSS&at_campaign=rss",
+            "publishedAt": "2026-12-07T11:31:46+00:00",
             "tier": 2
           }
         ],
@@ -507,7 +522,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.89,
+        "score": 5.424,
         "firstSeen": "2026-12-07T18:20:51.430719+00:00"
       },
       {
@@ -536,160 +551,626 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.503,
+        "score": 5.281,
         "firstSeen": "2026-12-07T00:50:56.931304+00:00"
-      },
-      {
-        "id": "30275546a644",
-        "category": "football",
-        "lang": "en",
-        "title": "Why is Crystal Palace v Man United at 7pm on Sunday?",
-        "summary": "Crystal Palace host Manchester United on Sunday in a meeting between the Premier League's current bottom two",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.bbc.co.uk/sport/football/articles/cr868d3qvw5xo?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-08T16:52:06+00:00",
-        "subtopics": [
-          "Premier League",
-          "Upcoming"
-        ],
-        "sources": [
-          {
-            "name": "BBC Sport",
-            "url": "https://www.bbc.co.uk/sport/football/articles/cr868d3qvw5xo?at_medium=RSS&at_campaign=rss",
-            "publishedAt": "2026-12-08T16:52:06+00:00",
-            "tier": 2
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": true,
-        "score": 5.098,
-        "firstSeen": "2026-12-09T03:10:06.649096+00:00"
-      },
-      {
-        "id": "f98ba781b099",
-        "category": "football",
-        "lang": "en",
-        "title": "Barrow and Exeter get chance to slay Premier League giants in FA Cup third-round draw",
-        "summary": "Non-league side face Coventry, Manchester City visit Devon Pochettino returns to Chelsea as they draw United The FA Cup third-round draw has served up a number of possible giantkilling ties, with non-league Barrow drawn away at Coventry and Manchester City…",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.theguardian.com/football/2026/dec/07/fa-cup-third-round-draw-barrow-coventry-exeter-manchester-city-united-chelsea",
-        "publishedAt": "2026-12-07T21:30:02+00:00",
-        "subtopics": [
-          "Premier League",
-          "Results"
-        ],
-        "sources": [
-          {
-            "name": "The Guardian",
-            "url": "https://www.theguardian.com/football/2026/dec/07/fa-cup-third-round-draw-barrow-coventry-exeter-manchester-city-united-chelsea",
-            "publishedAt": "2026-12-07T21:30:02+00:00",
-            "tier": 2
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 4.571,
-        "firstSeen": "2026-12-08T17:36:12.946601+00:00"
-      },
-      {
-        "id": "51612878aa6d",
-        "category": "football",
-        "lang": "en",
-        "title": "Manchester mayhem, north London stalemate and Black Cats get lucky again | Football Weekly – video",
-        "summary": "Max Rushden is joined by Jacob Steinberg, Lars Sivertsen and Sam Dalling as Manchester United are held hostage in their training ground before their win over Coventry and the Premier League drops its 958-page report on Manchester City Continue reading...",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.theguardian.com/football/video/2026/dec/07/manchester-mayhem-north-london-stalemate-and-black-cats-get-lucky-again-football-weekly-video",
-        "publishedAt": "2026-12-07T14:03:07+00:00",
-        "subtopics": [
-          "Premier League",
-          "Results"
-        ],
-        "sources": [
-          {
-            "name": "The Guardian",
-            "url": "https://www.theguardian.com/football/video/2026/dec/07/manchester-mayhem-north-london-stalemate-and-black-cats-get-lucky-again-football-weekly-video",
-            "publishedAt": "2026-12-07T14:03:07+00:00",
-            "tier": 2
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 4.327,
-        "firstSeen": "2026-12-07T18:20:51.430719+00:00"
       }
     ],
     "news": [
       {
-        "id": "cf48e153dddc",
+        "id": "20d8d3630499",
         "category": "news",
         "lang": "de",
-        "title": "AfD in Sachsen-Anhalt: So reagiert der Norden auf die Wahl von Siegmund",
-        "summary": "Der AfD-Politiker Siegmund ist zum Ministerpräsidenten von Sachsen-Anhalt gewählt und vereidigt worden. Er bekam im zweiten Wahlgang 44 Stimmen - fünf mehr, als die AfD Abgeordnete hat.",
+        "title": "Nach Siegmund-Wahl in Sachsen-Anhalt: Der geschwächte Kanzler",
+        "summary": "Der AfD-Politiker Siegmund ist zum Regierungschef Sachsen-Anhalts gewählt worden. Für den Rechtsextremismus-Experten Begrich ist das ein \"tiefer zeitgeschichtlicher Einschnitt\".",
         "needsSummary": true,
         "readMore": null,
-        "url": "https://www.ndr.de/nachrichten/info/afd-in-sachsen-anhalt-so-reagiert-der-norden-auf-die-wahl-siegmunds,sachsen-anhalt-224.html",
-        "publishedAt": "2026-12-08T22:50:15+00:00",
+        "url": "https://www.tagesschau.de/inland/innenpolitik/merz-nach-wahl-sachsen-anhalt-100.html",
+        "publishedAt": "2026-12-09T19:00:35+00:00",
         "subtopics": [
           "Hamburg",
           "Elections"
         ],
         "sources": [
           {
-            "name": "NDR",
-            "url": "https://www.ndr.de/nachrichten/info/afd-in-sachsen-anhalt-so-reagiert-der-norden-auf-die-wahl-siegmunds,sachsen-anhalt-224.html",
-            "publishedAt": "2026-12-08T22:50:15+00:00",
+            "name": "Tagesschau",
+            "url": "https://www.tagesschau.de/inland/innenpolitik/merz-nach-wahl-sachsen-anhalt-100.html",
+            "publishedAt": "2026-12-09T19:00:35+00:00",
+            "tier": 1
+          },
+          {
+            "name": "Tagesschau",
+            "url": "https://www.tagesschau.de/inland/innenpolitik/merz-nach-wahl-sachsen-anhalt-100.html",
+            "publishedAt": "2026-12-09T19:00:35+00:00",
+            "tier": 1
+          },
+          {
+            "name": "Tagesschau",
+            "url": "https://www.tagesschau.de/inland/innenpolitik/merz-befragung-tumulte-100.html",
+            "publishedAt": "2026-12-09T16:28:00+00:00",
+            "tier": 1
+          },
+          {
+            "name": "Tagesschau",
+            "url": "https://www.tagesschau.de/inland/innenpolitik/merz-befragung-tumulte-100.html",
+            "publishedAt": "2026-12-09T16:28:00+00:00",
+            "tier": 1
+          },
+          {
+            "name": "Tagesschau",
+            "url": "https://www.tagesschau.de/inland/innenpolitik/afd-ministerpraesident-sachsen-anhalt-folgen-100.html",
+            "publishedAt": "2026-12-09T07:37:14+00:00",
+            "tier": 1
+          },
+          {
+            "name": "Tagesschau",
+            "url": "https://www.tagesschau.de/inland/innenpolitik/afd-ministerpraesident-sachsen-anhalt-folgen-100.html",
+            "publishedAt": "2026-12-09T07:37:14+00:00",
             "tier": 1
           },
           {
             "name": "NDR",
             "url": "https://www.ndr.de/nachrichten/hamburg/proteste-in-hamburg-nach-siegmund-wahl-in-sachsen-anhalt,protest-324.html",
-            "publishedAt": "2026-12-08T21:08:42+00:00",
-            "tier": 1
-          },
-          {
-            "name": "NDR",
-            "url": "https://www.ndr.de/fernsehen/sendungen/hamburg_journal/siegmund-gewinnt-ministerpraesidenten-wahl-in-sachsen-anhalt,hamj-17270.html",
-            "publishedAt": "2026-12-08T18:49:13+00:00",
-            "tier": 1
-          },
-          {
-            "name": "Tagesschau",
-            "url": "https://www.tagesschau.de/inland/sachsen-anhalt-siegmund-gewaehlt-100.html",
-            "publishedAt": "2026-12-08T12:39:05+00:00",
+            "publishedAt": "2026-12-09T06:08:40+00:00",
             "tier": 1
           }
         ],
         "developing": true,
-        "latestUpdate": "AfD in Sachsen-Anhalt: So reagiert der Norden auf die Wahl von Siegmund",
+        "latestUpdate": "Nach Siegmund-Wahl in Sachsen-Anhalt: Der geschwächte Kanzler",
         "earlier": [
           {
-            "title": "Proteste in Hamburg nach Siegmund-Wahl in Sachsen-Anhalt",
-            "source": "NDR",
-            "publishedAt": "2026-12-08T21:08:42+00:00"
-          },
-          {
-            "title": "Siegmund gewinnt Ministerpräsidenten-Wahl in Sachsen-Anhalt",
-            "source": "NDR",
-            "publishedAt": "2026-12-08T18:49:13+00:00"
-          },
-          {
-            "title": "AfD-Kandidat Siegmund ist Ministerpräsident von Sachsen-Anhalt",
+            "title": "Nach Siegmund-Wahl in Sachsen-Anhalt: Der geschwächte Kanzler",
             "source": "Tagesschau",
-            "publishedAt": "2026-12-08T12:39:05+00:00"
+            "publishedAt": "2026-12-09T19:00:35+00:00"
+          },
+          {
+            "title": "Nach Siegmund-Wahl in Sachsen-Anhalt: Tumulte im Bundestag",
+            "source": "Tagesschau",
+            "publishedAt": "2026-12-09T16:28:00+00:00"
+          },
+          {
+            "title": "Nach Siegmund-Wahl in Sachsen-Anhalt: Tumulte im Bundestag",
+            "source": "Tagesschau",
+            "publishedAt": "2026-12-09T16:28:00+00:00"
+          },
+          {
+            "title": "Nach Siegmund-Wahl: \"AfD wird in Sachsen-Anhalt ein Modell sehen\"",
+            "source": "Tagesschau",
+            "publishedAt": "2026-12-09T07:37:14+00:00"
+          },
+          {
+            "title": "Nach Siegmund-Wahl: \"AfD wird in Sachsen-Anhalt ein Modell sehen\"",
+            "source": "Tagesschau",
+            "publishedAt": "2026-12-09T07:37:14+00:00"
+          }
+        ],
+        "isNew": true,
+        "score": 8.36,
+        "firstSeen": "2026-12-09T19:54:29.833271+00:00"
+      },
+      {
+        "id": "486b5f86b29b",
+        "category": "news",
+        "lang": "de",
+        "title": "Schwesig will für SPD-Parteivorsitz kandidieren",
+        "summary": "Mitte Januar wird auf einem Bundesparteitag die komplette Führung der SPD neu gewählt. Nach Ex-Arbeitsminister Heil hat nun auch die Ministerpräsidentin von Mecklenburg-Vorpommern, Schwesig, ihre Kandidatur bekanntgegeben.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.tagesschau.de/inland/innenpolitik/spd-schwesig-kandidatur-100.html",
+        "publishedAt": "2026-12-09T19:39:49+00:00",
+        "subtopics": [
+          "Germany",
+          "Government"
+        ],
+        "sources": [
+          {
+            "name": "Tagesschau",
+            "url": "https://www.tagesschau.de/inland/innenpolitik/spd-schwesig-kandidatur-100.html",
+            "publishedAt": "2026-12-09T19:39:49+00:00",
+            "tier": 1
+          },
+          {
+            "name": "Tagesschau",
+            "url": "https://www.tagesschau.de/inland/innenpolitik/spd-schwesig-kandidatur-100.html",
+            "publishedAt": "2026-12-09T19:39:49+00:00",
+            "tier": 1
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": true,
+        "score": 7.989,
+        "firstSeen": "2026-12-09T19:54:29.833271+00:00"
+      },
+      {
+        "id": "9217b549dcd8",
+        "category": "news",
+        "lang": "de",
+        "title": "Wirtschaft vor acht vom 09.12.2026",
+        "summary": "Wirtschaft vor acht vom 09.12.2026",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.tagesschau.de/video/video-1698578.html",
+        "publishedAt": "2026-12-09T18:56:33+00:00",
+        "subtopics": [
+          "Germany",
+          "Economy"
+        ],
+        "sources": [
+          {
+            "name": "Tagesschau",
+            "url": "https://www.tagesschau.de/video/video-1698578.html",
+            "publishedAt": "2026-12-09T18:56:33+00:00",
+            "tier": 1
+          },
+          {
+            "name": "Tagesschau",
+            "url": "https://www.tagesschau.de/multimedia/sendung/tagesschau24/boerselive/video-1698090.html",
+            "publishedAt": "2026-12-09T09:05:54+00:00",
+            "tier": 1
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": true,
+        "score": 7.957,
+        "firstSeen": "2026-12-09T19:54:29.833271+00:00"
+      },
+      {
+        "id": "ec8b6b597156",
+        "category": "news",
+        "lang": "de",
+        "title": "Marktbericht: DAX auf Klettertour",
+        "summary": "Der DAX hat sich zur Wochenmitte robust gezeigt und zugelegt. Dies trotz der Aussicht auf eine weitere Zinserhöhung in den USA sowie einer weiteren Gewinnwarnung von Volkswagen.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-nasdaq-fed-100.html",
+        "publishedAt": "2026-12-09T17:06:50+00:00",
+        "subtopics": [
+          "US",
+          "Germany",
+          "Markets"
+        ],
+        "sources": [
+          {
+            "name": "Tagesschau",
+            "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-nasdaq-fed-100.html",
+            "publishedAt": "2026-12-09T17:06:50+00:00",
+            "tier": 1
+          },
+          {
+            "name": "Tagesschau",
+            "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-nasdaq-fed-100.html",
+            "publishedAt": "2026-12-09T17:06:50+00:00",
+            "tier": 1
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": true,
+        "score": 7.878,
+        "firstSeen": "2026-12-09T19:54:29.833271+00:00"
+      },
+      {
+        "id": "362c5479c0da",
+        "category": "news",
+        "lang": "de",
+        "title": "Das Fachwissen sitzt im Kabinett Siegmund in der zweiten Reihe",
+        "summary": "Erstmals stellt die AfD in Sachsen-Anhalt eine Regierung. Acht Minister sollen das Parteiprogramm schnell umsetzen.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.tagesschau.de/inland/innenpolitik/kabinett-siegmund-sachsen-anhalt-100.html",
+        "publishedAt": "2026-12-09T15:50:02+00:00",
+        "subtopics": [
+          "Germany",
+          "Government"
+        ],
+        "sources": [
+          {
+            "name": "Tagesschau",
+            "url": "https://www.tagesschau.de/inland/innenpolitik/kabinett-siegmund-sachsen-anhalt-100.html",
+            "publishedAt": "2026-12-09T15:50:02+00:00",
+            "tier": 1
+          },
+          {
+            "name": "Tagesschau",
+            "url": "https://www.tagesschau.de/inland/innenpolitik/kabinett-siegmund-sachsen-anhalt-100.html",
+            "publishedAt": "2026-12-09T15:50:02+00:00",
+            "tier": 1
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": true,
+        "score": 7.824,
+        "firstSeen": "2026-12-09T19:54:29.833271+00:00"
+      },
+      {
+        "id": "6893ba408383",
+        "category": "news",
+        "lang": "de",
+        "title": "Sachsen-Anhalt: Was die AfD-Regierung für die Wirtschaft bedeutet",
+        "summary": "Mit Sachsen-Anhalt wird zum ersten Mal ein Bundesland von einer Partei regiert, die vom Verfassungsschutz als gesichert rechtsextremistisch eingestuft ist. Auch ohne eigene Mehrheit hat sie einen gewissen Handlungsspielraum.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.tagesschau.de/wirtschaft/konjunktur/afd-sachsen-anhalt-wirtschaft-100.html",
+        "publishedAt": "2026-12-09T14:59:16+00:00",
+        "subtopics": [
+          "Germany",
+          "Elections"
+        ],
+        "sources": [
+          {
+            "name": "Tagesschau",
+            "url": "https://www.tagesschau.de/wirtschaft/konjunktur/afd-sachsen-anhalt-wirtschaft-100.html",
+            "publishedAt": "2026-12-09T14:59:16+00:00",
+            "tier": 1
+          },
+          {
+            "name": "Tagesschau",
+            "url": "https://www.tagesschau.de/inland/innenpolitik/afd-sachsen-anhalt-protest-100.html",
+            "publishedAt": "2026-12-08T21:03:39+00:00",
+            "tier": 1
+          },
+          {
+            "name": "Tagesschau",
+            "url": "https://www.tagesschau.de/inland/innenpolitik/afd-sachsen-anhalt-protest-100.html",
+            "publishedAt": "2026-12-08T21:03:39+00:00",
+            "tier": 1
+          },
+          {
+            "name": "Tagesschau",
+            "url": "https://www.tagesschau.de/inland/innenpolitik/erste-afd-regierung-einfluss-100.html",
+            "publishedAt": "2026-12-08T15:03:52+00:00",
+            "tier": 1
+          },
+          {
+            "name": "Tagesschau",
+            "url": "https://www.tagesschau.de/inland/innenpolitik/erste-afd-regierung-einfluss-100.html",
+            "publishedAt": "2026-12-08T15:03:52+00:00",
+            "tier": 1
+          }
+        ],
+        "developing": true,
+        "latestUpdate": "Sachsen-Anhalt: Was die AfD-Regierung für die Wirtschaft bedeutet",
+        "earlier": [
+          {
+            "title": "Tausende demonstrieren bundesweit gegen AfD-Regierung in Sachsen-Anhalt",
+            "source": "Tagesschau",
+            "publishedAt": "2026-12-08T21:03:39+00:00"
+          },
+          {
+            "title": "Tausende demonstrieren bundesweit gegen AfD-Regierung in Sachsen-Anhalt",
+            "source": "Tagesschau",
+            "publishedAt": "2026-12-08T21:03:39+00:00"
+          },
+          {
+            "title": "Sachsen-Anhalt: Was eine AfD-Regierung ohne eigene Mehrheit verändern könnte",
+            "source": "Tagesschau",
+            "publishedAt": "2026-12-08T15:03:52+00:00"
+          },
+          {
+            "title": "Sachsen-Anhalt: Was eine AfD-Regierung ohne eigene Mehrheit verändern könnte",
+            "source": "Tagesschau",
+            "publishedAt": "2026-12-08T15:03:52+00:00"
           }
         ],
         "isNew": false,
-        "score": 8.213,
-        "firstSeen": "2026-12-08T17:36:12.946601+00:00"
+        "score": 7.788,
+        "firstSeen": "2026-12-09T03:10:06.649096+00:00"
+      },
+      {
+        "id": "5fe77d780f03",
+        "category": "news",
+        "lang": "de",
+        "title": "Politologe zur AfD: \"Die Entzauberung wird mitnichten eintreten\"",
+        "summary": "Fehlende Mehrheiten und rechtliche Hürden - nach Einschätzung des Politologen Höhne wird die AfD-Regierung in Sachsen-Anhalt kein Selbstläufer. Dennoch werde die Partei versuchen, professionell aufzutreten.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.tagesschau.de/inland/innenpolitik/afd-regierung-sachsen-anhalt-102.html",
+        "publishedAt": "2026-12-09T13:22:25+00:00",
+        "subtopics": [
+          "Germany",
+          "Government"
+        ],
+        "sources": [
+          {
+            "name": "Tagesschau",
+            "url": "https://www.tagesschau.de/inland/innenpolitik/afd-regierung-sachsen-anhalt-102.html",
+            "publishedAt": "2026-12-09T13:22:25+00:00",
+            "tier": 1
+          },
+          {
+            "name": "Tagesschau",
+            "url": "https://www.tagesschau.de/inland/innenpolitik/afd-regierung-sachsen-anhalt-102.html",
+            "publishedAt": "2026-12-09T13:22:25+00:00",
+            "tier": 1
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": true,
+        "score": 7.722,
+        "firstSeen": "2026-12-09T19:54:29.833271+00:00"
+      },
+      {
+        "id": "5d6d83daa774",
+        "category": "news",
+        "lang": "de",
+        "title": "Marktbericht: Trump attackiert US-Notenbank vor Zinsentscheid",
+        "summary": "An den Kapitalmärkten gibt es keine Zweifel: Die US-Notenbank Federal Reserve (Fed) wird am Abend die Zinsen weiter erhöhen. Störfeuer kommt aber weiter aus dem politischen Washington.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.tagesschau.de/wirtschaft/finanzen/mb-mittag-fed-100.html",
+        "publishedAt": "2026-12-09T13:22:13+00:00",
+        "subtopics": [
+          "US",
+          "Germany",
+          "Economy"
+        ],
+        "sources": [
+          {
+            "name": "Tagesschau",
+            "url": "https://www.tagesschau.de/wirtschaft/finanzen/mb-mittag-fed-100.html",
+            "publishedAt": "2026-12-09T13:22:13+00:00",
+            "tier": 1
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": true,
+        "score": 7.722,
+        "firstSeen": "2026-12-09T19:54:29.833271+00:00"
+      },
+      {
+        "id": "369c74b82e19",
+        "category": "news",
+        "lang": "de",
+        "title": "DIW erwartet weniger Wachstum für Deutschland",
+        "summary": "Das Deutsche Institut für Wirtschaftsforschung hat seine Wachstumsprognosen für die deutsche Wirtschaft für die kommenden Jahre gesenkt. Gründe dafür sind hohe Energiepreise und Zinsen.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.tagesschau.de/wirtschaft/konjunktur/diw-prognose-steigende-inflation-wachstum-100.html",
+        "publishedAt": "2026-12-09T12:36:58+00:00",
+        "subtopics": [
+          "Germany",
+          "Economy"
+        ],
+        "sources": [
+          {
+            "name": "Tagesschau",
+            "url": "https://www.tagesschau.de/wirtschaft/konjunktur/diw-prognose-steigende-inflation-wachstum-100.html",
+            "publishedAt": "2026-12-09T12:36:58+00:00",
+            "tier": 1
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": true,
+        "score": 7.691,
+        "firstSeen": "2026-12-09T19:54:29.833271+00:00"
+      },
+      {
+        "id": "f89851160c6a",
+        "category": "news",
+        "lang": "de",
+        "title": "Schwacher Konsum belastet TUI-Ergebnis",
+        "summary": "Hohe Inflation in vielen Urlaubsländern und geopolitische Spannungen haben das Geschäft des TUI-Konzerns verhagelt. Der Betriebsgewinn sank deutlich.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.tagesschau.de/wirtschaft/unternehmen/reisen-tourismus-tui-konsum-100.html",
+        "publishedAt": "2026-12-09T11:37:09+00:00",
+        "subtopics": [
+          "Germany",
+          "Economy"
+        ],
+        "sources": [
+          {
+            "name": "Tagesschau",
+            "url": "https://www.tagesschau.de/wirtschaft/unternehmen/reisen-tourismus-tui-konsum-100.html",
+            "publishedAt": "2026-12-09T11:37:09+00:00",
+            "tier": 1
+          },
+          {
+            "name": "Tagesschau",
+            "url": "https://www.tagesschau.de/wirtschaft/unternehmen/reisen-tourismus-tui-konsum-100.html",
+            "publishedAt": "2026-12-09T11:37:09+00:00",
+            "tier": 1
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": true,
+        "score": 7.652,
+        "firstSeen": "2026-12-09T19:54:29.833271+00:00"
+      },
+      {
+        "id": "c12a1033a2e4",
+        "category": "news",
+        "lang": "de",
+        "title": "Debatte um Stimmen für Siegmund aus anderen Fraktionen",
+        "summary": "Wer außerhalb der AfD stimmte für Siegmund und verhalf ihm damit zum Amt des Ministerpräsidenten von Sachsen-Anhalt? Darüber wird viel spekuliert.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.tagesschau.de/inland/wahl-siegmund-ministerpraesident-stimmen-100.html",
+        "publishedAt": "2026-12-09T11:26:37+00:00",
+        "subtopics": [
+          "Germany",
+          "Government"
+        ],
+        "sources": [
+          {
+            "name": "Tagesschau",
+            "url": "https://www.tagesschau.de/inland/wahl-siegmund-ministerpraesident-stimmen-100.html",
+            "publishedAt": "2026-12-09T11:26:37+00:00",
+            "tier": 1
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": true,
+        "score": 7.645,
+        "firstSeen": "2026-12-09T19:54:29.833271+00:00"
+      },
+      {
+        "id": "67a0a6dc17da",
+        "category": "news",
+        "lang": "de",
+        "title": "Airlines fliegen wegen Iran-Krieg 73 Millionen Kilometer Umweg",
+        "summary": "95 Flüge zum Mond und zurück - so viele Extra-Kilometer haben Fluggesellschaften laut einer Studie wegen des Iran-Kriegs zurücklegen müssen. Das hat auch Folgen für die Emissionen.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.tagesschau.de/wirtschaft/luftfahrt-umwege-irankrieg-100.html",
+        "publishedAt": "2026-12-09T09:41:41+00:00",
+        "subtopics": [
+          "Iran",
+          "Germany",
+          "Conflict"
+        ],
+        "sources": [
+          {
+            "name": "Tagesschau",
+            "url": "https://www.tagesschau.de/wirtschaft/luftfahrt-umwege-irankrieg-100.html",
+            "publishedAt": "2026-12-09T09:41:41+00:00",
+            "tier": 1
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": true,
+        "score": 7.577,
+        "firstSeen": "2026-12-09T19:54:29.833271+00:00"
+      },
+      {
+        "id": "30bd20e0c5c5",
+        "category": "news",
+        "lang": "de",
+        "title": "Gescheiterte City-Toilette: Kosten steigen auf 2,6 Mio. Euro",
+        "summary": "Die zugeschüttete Toilette am Gerhart-Hauptmann-Platz in der Hamburger Innenstadt wird noch teurer. Ein öffentliches WC gibt es dort weiterhin nicht.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.ndr.de/nachrichten/hamburg/gescheiterte-city-toilette-kosten-steigen-auf-26-mio-euro,city-toilette-100.html",
+        "publishedAt": "2026-12-09T16:05:30+00:00",
+        "subtopics": [
+          "Hamburg",
+          "Markets"
+        ],
+        "sources": [
+          {
+            "name": "NDR",
+            "url": "https://www.ndr.de/nachrichten/hamburg/gescheiterte-city-toilette-kosten-steigen-auf-26-mio-euro,city-toilette-100.html",
+            "publishedAt": "2026-12-09T16:05:30+00:00",
+            "tier": 1
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": true,
+        "score": 7.434,
+        "firstSeen": "2026-12-09T19:54:29.833271+00:00"
+      },
+      {
+        "id": "1acb5ea62dde",
+        "category": "news",
+        "lang": "de",
+        "title": "Wie die AfD-Regierung in Magdeburg die Berliner Koalition belastet",
+        "summary": "Die AfD-Regierung in Sachsen-Anhalt wird zur Belastungsprobe für die schwarz-rote Koalition im Bund. Die Frage nach den Stimmen aus anderen Fraktionen und frühere CDU-Politiker im Regierungsteam erhöhen den Druck.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.tagesschau.de/inland/innenpolitik/afd-regierung-sachsen-anhalt-cdu-spd-100.html",
+        "publishedAt": "2026-12-09T04:22:34+00:00",
+        "subtopics": [
+          "Germany",
+          "Government"
+        ],
+        "sources": [
+          {
+            "name": "Tagesschau",
+            "url": "https://www.tagesschau.de/inland/innenpolitik/afd-regierung-sachsen-anhalt-cdu-spd-100.html",
+            "publishedAt": "2026-12-09T04:22:34+00:00",
+            "tier": 1
+          },
+          {
+            "name": "Tagesschau",
+            "url": "https://www.tagesschau.de/inland/innenpolitik/afd-regierung-sachsen-anhalt-cdu-spd-100.html",
+            "publishedAt": "2026-12-09T04:22:34+00:00",
+            "tier": 1
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": true,
+        "score": 7.381,
+        "firstSeen": "2026-12-09T19:54:29.833271+00:00"
+      },
+      {
+        "id": "3dd1d8717d46",
+        "category": "news",
+        "lang": "de",
+        "title": "Buchhalter von Hamburger Drogenboss Mansour Ismail verurteilt",
+        "summary": "Vom Buchhalter zum Drogenboss: Der 30-Jährige war führendes Mitglied einer Bande, die tonnenweise mit Kokain gehandelt hat.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.ndr.de/nachrichten/hamburg/buchhalter-von-hamburger-drogenboss-mansour-ismail-verurteilt,drogenprozessbandemansourismail-104.html",
+        "publishedAt": "2026-12-09T13:33:31+00:00",
+        "subtopics": [
+          "Hamburg",
+          "Conflict"
+        ],
+        "sources": [
+          {
+            "name": "NDR",
+            "url": "https://www.ndr.de/nachrichten/hamburg/buchhalter-von-hamburger-drogenboss-mansour-ismail-verurteilt,drogenprozessbandemansourismail-104.html",
+            "publishedAt": "2026-12-09T13:33:31+00:00",
+            "tier": 1
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": true,
+        "score": 7.33,
+        "firstSeen": "2026-12-09T19:54:29.833271+00:00"
+      },
+      {
+        "id": "f533b6df6ba4",
+        "category": "news",
+        "lang": "de",
+        "title": "Bund gibt 145 Millionen Euro für Fusionsforschung im Norden",
+        "summary": "Mit dem Geld soll am superhellen Laser zwischen der Science City Bahrenfeld und Schenefeld eine spezielle Experimentierstation gebaut werden.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.ndr.de/nachrichten/hamburg/bund-gibt-145-millionen-euro-fuer-fusionsforschung-im-norden,fusionsforschung-102.html",
+        "publishedAt": "2026-12-09T11:08:40+00:00",
+        "subtopics": [
+          "Hamburg",
+          "Markets"
+        ],
+        "sources": [
+          {
+            "name": "NDR",
+            "url": "https://www.ndr.de/nachrichten/hamburg/bund-gibt-145-millionen-euro-fuer-fusionsforschung-im-norden,fusionsforschung-102.html",
+            "publishedAt": "2026-12-09T11:08:40+00:00",
+            "tier": 1
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": true,
+        "score": 7.233,
+        "firstSeen": "2026-12-09T19:54:29.833271+00:00"
       },
       {
         "id": "076999dd149d",
@@ -722,43 +1203,8 @@
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
-        "isNew": true,
-        "score": 7.82,
-        "firstSeen": "2026-12-09T03:10:06.649096+00:00"
-      },
-      {
-        "id": "6893ba408383",
-        "category": "news",
-        "lang": "de",
-        "title": "Tausende demonstrieren bundesweit gegen AfD-Regierung in Sachsen-Anhalt",
-        "summary": "Nach der Wahl von Ulrich Siegmund zum ersten AfD-Ministerpräsidenten hat es bundesweit Demonstrationen gegeben. In Magdeburg kamen rund 2.000 Menschen zusammen, in München und Frankfurt nahmen auch die Oberbürgermeister teil.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.tagesschau.de/inland/innenpolitik/afd-sachsen-anhalt-protest-100.html",
-        "publishedAt": "2026-12-08T21:03:39+00:00",
-        "subtopics": [
-          "Germany",
-          "Elections"
-        ],
-        "sources": [
-          {
-            "name": "Tagesschau",
-            "url": "https://www.tagesschau.de/inland/innenpolitik/afd-sachsen-anhalt-protest-100.html",
-            "publishedAt": "2026-12-08T21:03:39+00:00",
-            "tier": 1
-          },
-          {
-            "name": "Tagesschau",
-            "url": "https://www.tagesschau.de/inland/innenpolitik/afd-sachsen-anhalt-protest-100.html",
-            "publishedAt": "2026-12-08T21:03:39+00:00",
-            "tier": 1
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": true,
-        "score": 7.739,
+        "isNew": false,
+        "score": 7.198,
         "firstSeen": "2026-12-09T03:10:06.649096+00:00"
       },
       {
@@ -793,7 +1239,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 7.688,
+        "score": 7.095,
         "firstSeen": "2026-12-08T17:36:12.946601+00:00"
       },
       {
@@ -828,79 +1274,8 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 7.684,
+        "score": 7.092,
         "firstSeen": "2026-12-08T19:15:14.291371+00:00"
-      },
-      {
-        "id": "e9cc107ada99",
-        "category": "news",
-        "lang": "de",
-        "title": "Wirtschaft vor acht vom 08.12.2026",
-        "summary": "Wirtschaft vor acht vom 08.12.2026",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.tagesschau.de/video/video-1697876.html",
-        "publishedAt": "2026-12-08T19:06:38+00:00",
-        "subtopics": [
-          "Germany",
-          "Economy"
-        ],
-        "sources": [
-          {
-            "name": "Tagesschau",
-            "url": "https://www.tagesschau.de/video/video-1697876.html",
-            "publishedAt": "2026-12-08T19:06:38+00:00",
-            "tier": 1
-          },
-          {
-            "name": "Tagesschau",
-            "url": "https://www.tagesschau.de/multimedia/sendung/tagesschau24/boerselive/video-1696534.html",
-            "publishedAt": "2026-12-07T09:34:02+00:00",
-            "tier": 1
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 7.661,
-        "firstSeen": "2026-12-08T19:15:14.291371+00:00"
-      },
-      {
-        "id": "36dd7e680f27",
-        "category": "news",
-        "lang": "de",
-        "title": "Marktbericht: DAX driftet erneut ins Minus",
-        "summary": "Wieder konnte der DAX heute frühe Gewinne nicht halten. Angesichts schwacher Konjunkturdaten und des in den USA anstehenden Zinsentscheids hielten sich die Anleger mit Käufen zurück.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-tesla-nvidia-fed-100.html",
-        "publishedAt": "2026-12-08T17:16:45+00:00",
-        "subtopics": [
-          "US",
-          "Germany",
-          "Markets"
-        ],
-        "sources": [
-          {
-            "name": "Tagesschau",
-            "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-tesla-nvidia-fed-100.html",
-            "publishedAt": "2026-12-08T17:16:45+00:00",
-            "tier": 1
-          },
-          {
-            "name": "Tagesschau",
-            "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-tesla-nvidia-fed-100.html",
-            "publishedAt": "2026-12-08T17:16:45+00:00",
-            "tier": 1
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 7.589,
-        "firstSeen": "2026-12-08T17:36:12.946601+00:00"
       },
       {
         "id": "7f9ebee4274e",
@@ -934,42 +1309,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 7.521,
-        "firstSeen": "2026-12-08T17:36:12.946601+00:00"
-      },
-      {
-        "id": "22ed4bef3281",
-        "category": "news",
-        "lang": "de",
-        "title": "Sachsen-Anhalt: Was eine AfD-Regierung ohne eigene Mehrheit verändern könnte",
-        "summary": "Mit Sachsen-Anhalt wird zum ersten Mal ein Bundesland von einer Partei regiert, die vom Verfassungsschutz als gesichert rechtsextremistisch eingestuft ist. Auch ohne eigene Mehrheit hat sie einen gewissen Handlungsspielraum.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.tagesschau.de/inland/innenpolitik/erste-afd-regierung-einfluss-100.html",
-        "publishedAt": "2026-12-08T15:03:52+00:00",
-        "subtopics": [
-          "Germany",
-          "Government"
-        ],
-        "sources": [
-          {
-            "name": "Tagesschau",
-            "url": "https://www.tagesschau.de/inland/innenpolitik/erste-afd-regierung-einfluss-100.html",
-            "publishedAt": "2026-12-08T15:03:52+00:00",
-            "tier": 1
-          },
-          {
-            "name": "Tagesschau",
-            "url": "https://www.tagesschau.de/inland/innenpolitik/erste-afd-regierung-einfluss-100.html",
-            "publishedAt": "2026-12-08T15:03:52+00:00",
-            "tier": 1
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 7.506,
+        "score": 6.965,
         "firstSeen": "2026-12-08T17:36:12.946601+00:00"
       },
       {
@@ -1004,8 +1344,60 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 7.47,
+        "score": 6.925,
         "firstSeen": "2026-12-08T17:36:12.946601+00:00"
+      },
+      {
+        "id": "d47c13baabb4",
+        "category": "news",
+        "lang": "de",
+        "title": "AfD-Kandidat Siegmund ist Ministerpräsident von Sachsen-Anhalt",
+        "summary": "Der AfD-Politiker Siegmund ist zum Ministerpräsidenten von Sachsen-Anhalt gewählt und vereidigt worden. Er bekam im zweiten Wahlgang 44 Stimmen - fünf mehr, als die AfD Abgeordnete hat.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.tagesschau.de/inland/sachsen-anhalt-siegmund-gewaehlt-100.html",
+        "publishedAt": "2026-12-08T12:39:05+00:00",
+        "subtopics": [
+          "Germany",
+          "Elections"
+        ],
+        "sources": [
+          {
+            "name": "Tagesschau",
+            "url": "https://www.tagesschau.de/inland/sachsen-anhalt-siegmund-gewaehlt-100.html",
+            "publishedAt": "2026-12-08T12:39:05+00:00",
+            "tier": 1
+          },
+          {
+            "name": "Tagesschau",
+            "url": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-afd-ministerpraesident-siegmund-102.html",
+            "publishedAt": "2026-12-07T12:46:17+00:00",
+            "tier": 1
+          },
+          {
+            "name": "Tagesschau",
+            "url": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-afd-ministerpraesident-siegmund-102.html",
+            "publishedAt": "2026-12-07T12:46:17+00:00",
+            "tier": 1
+          }
+        ],
+        "developing": true,
+        "latestUpdate": "AfD-Kandidat Siegmund ist Ministerpräsident von Sachsen-Anhalt",
+        "earlier": [
+          {
+            "title": "Warum Siegmund in Sachsen-Anhalt Ministerpräsident werden könnte",
+            "source": "Tagesschau",
+            "publishedAt": "2026-12-07T12:46:17+00:00"
+          },
+          {
+            "title": "Warum Siegmund in Sachsen-Anhalt Ministerpräsident werden könnte",
+            "source": "Tagesschau",
+            "publishedAt": "2026-12-07T12:46:17+00:00"
+          }
+        ],
+        "isNew": false,
+        "score": 6.884,
+        "firstSeen": "2026-12-07T18:20:51.430719+00:00"
       },
       {
         "id": "f7fad5a85a55",
@@ -1039,7 +1431,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 7.355,
+        "score": 6.836,
         "firstSeen": "2026-12-08T17:36:12.946601+00:00"
       },
       {
@@ -1074,11 +1466,11 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 7.342,
+        "score": 6.826,
         "firstSeen": "2026-12-08T17:36:12.946601+00:00"
       },
       {
-        "id": "18b7d405fcdf",
+        "id": "dd0f32c5ce81",
         "category": "news",
         "lang": "de",
         "title": "So läuft die Ministerpräsidentenwahl in Sachsen-Anhalt ab",
@@ -1109,18 +1501,6 @@
             "url": "https://www.tagesschau.de/inland/gesellschaft/proteste-ministerpraesidentenwahl-magdeburg-100.html",
             "publishedAt": "2026-12-08T01:55:29+00:00",
             "tier": 1
-          },
-          {
-            "name": "Tagesschau",
-            "url": "https://www.tagesschau.de/inland/innenpolitik/wahl-ministerpraesident-sachsen-anhalt-102.html",
-            "publishedAt": "2026-12-07T19:28:45+00:00",
-            "tier": 1
-          },
-          {
-            "name": "Tagesschau",
-            "url": "https://www.tagesschau.de/inland/innenpolitik/wahl-ministerpraesident-sachsen-anhalt-102.html",
-            "publishedAt": "2026-12-07T19:28:45+00:00",
-            "tier": 1
           }
         ],
         "developing": true,
@@ -1135,41 +1515,37 @@
             "title": "Zahlreiche Proteste geplant zur Ministerpräsidentenwahl in Sachsen-Anhalt",
             "source": "Tagesschau",
             "publishedAt": "2026-12-08T01:55:29+00:00"
-          },
-          {
-            "title": "Sachsen-Anhalt: Das Wichtigste zur Ministerpräsidentenwahl im Landtag",
-            "source": "Tagesschau",
-            "publishedAt": "2026-12-07T19:28:45+00:00"
-          },
-          {
-            "title": "Sachsen-Anhalt: Das Wichtigste zur Ministerpräsidentenwahl im Landtag",
-            "source": "Tagesschau",
-            "publishedAt": "2026-12-07T19:28:45+00:00"
           }
         ],
-        "isNew": false,
-        "score": 7.269,
-        "firstSeen": "2026-12-07T18:20:51.430719+00:00"
+        "isNew": true,
+        "score": 6.769,
+        "firstSeen": "2026-12-09T19:54:29.833271+00:00"
       },
       {
-        "id": "4ddb0bb5d55c",
+        "id": "ac8beb311044",
         "category": "news",
         "lang": "de",
-        "title": "Hamburgs Innensenator Andy Grote (SPD) zur Wahl in Sachsen-Anhalt",
-        "summary": "Wie blickt der Hamburger Innensenator auf die Wahl des AfD-Politikers Ulrich Sigmund zum Ministerpräsidenten von Sachsen-Anhalt?",
+        "title": "Gericht erlaubt Versandapotheke von dm",
+        "summary": "Die Drogeriemarktkette dm darf die Online-Apotheke dm-med weiter betreiben. Das hat das Landgericht Karlsruhe entschieden und damit eine Klage der Wettbewerbszentrale in erster Instanz abgewiesen.",
         "needsSummary": true,
         "readMore": null,
-        "url": "https://www.ndr.de/fernsehen/sendungen/hamburg_journal/hamburgs-innensenator-andy-grote-spd-zur-wahl-in-sachsen-anhalt,hamj-17282.html",
-        "publishedAt": "2026-12-08T18:50:42+00:00",
+        "url": "https://www.tagesschau.de/wirtschaft/unternehmen/dm-online-apotheke-urteil-100.html",
+        "publishedAt": "2026-12-09T14:20:31+00:00",
         "subtopics": [
-          "Hamburg",
-          "Elections"
+          "Germany",
+          "Law & Policy"
         ],
         "sources": [
           {
-            "name": "NDR",
-            "url": "https://www.ndr.de/fernsehen/sendungen/hamburg_journal/hamburgs-innensenator-andy-grote-spd-zur-wahl-in-sachsen-anhalt,hamj-17282.html",
-            "publishedAt": "2026-12-08T18:50:42+00:00",
+            "name": "Tagesschau",
+            "url": "https://www.tagesschau.de/wirtschaft/unternehmen/dm-online-apotheke-urteil-100.html",
+            "publishedAt": "2026-12-09T14:20:31+00:00",
+            "tier": 1
+          },
+          {
+            "name": "Tagesschau",
+            "url": "https://www.tagesschau.de/wirtschaft/unternehmen/dm-online-apotheke-urteil-100.html",
+            "publishedAt": "2026-12-09T14:20:31+00:00",
             "tier": 1
           }
         ],
@@ -1177,8 +1553,8 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": true,
-        "score": 7.251,
-        "firstSeen": "2026-12-09T03:10:06.649096+00:00"
+        "score": 6.762,
+        "firstSeen": "2026-12-09T19:54:29.833271+00:00"
       },
       {
         "id": "8c48545a5f87",
@@ -1212,7 +1588,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 7.157,
+        "score": 6.681,
         "firstSeen": "2026-12-08T17:36:12.946601+00:00"
       },
       {
@@ -1247,8 +1623,36 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 7.027,
+        "score": 6.58,
         "firstSeen": "2026-12-08T17:36:12.946601+00:00"
+      },
+      {
+        "id": "9d3b1d00b09f",
+        "category": "news",
+        "lang": "de",
+        "title": "SAGA evakuiert \"Katzenhaus\" in Harvestehude",
+        "summary": "Um 21 Uhr mussten alle raus. Der Grund: Sorgen um die Stabilität der Fassade.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.ndr.de/fernsehen/sendungen/hamburg_journal/saga-evakuiert-katzenhaus-in-harvestehude,hamj-17302.html",
+        "publishedAt": "2026-12-09T18:44:24+00:00",
+        "subtopics": [
+          "Hamburg"
+        ],
+        "sources": [
+          {
+            "name": "NDR",
+            "url": "https://www.ndr.de/fernsehen/sendungen/hamburg_journal/saga-evakuiert-katzenhaus-in-harvestehude,hamj-17302.html",
+            "publishedAt": "2026-12-09T18:44:24+00:00",
+            "tier": 1
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": true,
+        "score": 6.548,
+        "firstSeen": "2026-12-09T19:54:29.833271+00:00"
       },
       {
         "id": "5cf44c71d45b",
@@ -1332,7 +1736,7 @@
           }
         ],
         "isNew": false,
-        "score": 6.877,
+        "score": 6.463,
         "firstSeen": "2026-12-07T18:20:51.430719+00:00"
       },
       {
@@ -1361,7 +1765,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.841,
+        "score": 6.435,
         "firstSeen": "2026-12-07T20:26:44.687709+00:00"
       },
       {
@@ -1390,42 +1794,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.707,
-        "firstSeen": "2026-12-07T18:20:51.430719+00:00"
-      },
-      {
-        "id": "d47c13baabb4",
-        "category": "news",
-        "lang": "de",
-        "title": "Warum Siegmund in Sachsen-Anhalt Ministerpräsident werden könnte",
-        "summary": "Drei Stimmen der AfD fehlen dem Kandidaten Siegmund, um Ministerpräsident von Sachsen-Anhalt zu werden. Dass es so weit kommen konnte, liegt auch am verschlafenen Wahlkampf der politischen Konkurrenz.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-afd-ministerpraesident-siegmund-102.html",
-        "publishedAt": "2026-12-07T12:46:17+00:00",
-        "subtopics": [
-          "Germany",
-          "Elections"
-        ],
-        "sources": [
-          {
-            "name": "Tagesschau",
-            "url": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-afd-ministerpraesident-siegmund-102.html",
-            "publishedAt": "2026-12-07T12:46:17+00:00",
-            "tier": 1
-          },
-          {
-            "name": "Tagesschau",
-            "url": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-afd-ministerpraesident-siegmund-102.html",
-            "publishedAt": "2026-12-07T12:46:17+00:00",
-            "tier": 1
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 6.694,
+        "score": 6.33,
         "firstSeen": "2026-12-07T18:20:51.430719+00:00"
       },
       {
@@ -1454,7 +1823,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.572,
+        "score": 6.225,
         "firstSeen": "2026-12-07T18:20:51.430719+00:00"
       },
       {
@@ -1483,7 +1852,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.52,
+        "score": 6.185,
         "firstSeen": "2026-12-07T18:20:51.430719+00:00"
       },
       {
@@ -1512,387 +1881,8 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.243,
+        "score": 5.969,
         "firstSeen": "2026-12-06T16:05:12.435265+00:00"
-      },
-      {
-        "id": "fa3a855c5aba",
-        "category": "news",
-        "lang": "de",
-        "title": "Wo die Energiewende gerade in Fahrt kommt",
-        "summary": "In Norddeutschland wird Wasserstoff aus Windstrom erzeugt, in ehemaligen Gaskavernen wird er eingelagert, und auf dem Gelände früherer Atomkraftwerke entstehen Stromspeicher. Ist Deutschland auf dem Weg in ein neues Energiezeitalter?",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.tagesschau.de/wirtschaft/energie/energiewende-strom-speicher-100.html",
-        "publishedAt": "2026-12-06T13:51:20+00:00",
-        "subtopics": [
-          "Germany",
-          "Conflict"
-        ],
-        "sources": [
-          {
-            "name": "Tagesschau",
-            "url": "https://www.tagesschau.de/wirtschaft/energie/energiewende-strom-speicher-100.html",
-            "publishedAt": "2026-12-06T13:51:20+00:00",
-            "tier": 1
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 6.205,
-        "firstSeen": "2026-12-06T15:09:27.836165+00:00"
-      },
-      {
-        "id": "5e211f2e0f7c",
-        "category": "news",
-        "lang": "de",
-        "title": "CDU-Spitze warnt vor Stimmen für AfD-Mann Siegmund: \"Das darf nicht passieren\"",
-        "summary": "Am Dienstag will sich der AfD-Politiker Siegmund zum Ministerpräsidenten von Sachsen-Anhalt wählen lassen. Dafür braucht er Stimmen von anderen Parteien.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.tagesschau.de/inland/cdu-sachsen-anhalt-wahl-ministerpraesident-afd-100.html",
-        "publishedAt": "2026-12-06T08:38:09+00:00",
-        "subtopics": [
-          "Germany",
-          "Government"
-        ],
-        "sources": [
-          {
-            "name": "Tagesschau",
-            "url": "https://www.tagesschau.de/inland/cdu-sachsen-anhalt-wahl-ministerpraesident-afd-100.html",
-            "publishedAt": "2026-12-06T08:38:09+00:00",
-            "tier": 1
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 6.115,
-        "firstSeen": "2026-12-06T15:09:27.836165+00:00"
-      },
-      {
-        "id": "11cc2b498155",
-        "category": "news",
-        "lang": "de",
-        "title": "Anstehende Pflegereform: Deutlich mehr Anträge bei großen Pflegekassen",
-        "summary": "Die Koalition will vor Weihnachten ein Spargesetz für die Pflegeversicherung beschließen. Einer Befragung großer Pflegekassen zufolge reichen deshalb viele Menschen jetzt noch ihre Anträge ein.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.tagesschau.de/inland/gesellschaft/antraege-pflegekassen-100.html",
-        "publishedAt": "2026-12-06T03:03:40+00:00",
-        "subtopics": [
-          "Germany",
-          "Government"
-        ],
-        "sources": [
-          {
-            "name": "Tagesschau",
-            "url": "https://www.tagesschau.de/inland/gesellschaft/antraege-pflegekassen-100.html",
-            "publishedAt": "2026-12-06T03:03:40+00:00",
-            "tier": 1
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 6.026,
-        "firstSeen": "2026-12-06T15:09:27.836165+00:00"
-      },
-      {
-        "id": "6bc8be9a093d",
-        "category": "news",
-        "lang": "de",
-        "title": "Mercedes-Benz will alle deutschen Werke erhalten",
-        "summary": "Seit Wochen gibt es Streit bei Mercedes-Benz: Das Unternehmen will sparen, die Arbeitnehmer sind besorgt. Auch Werksschließungen standen zuletzt im Raum.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.tagesschau.de/wirtschaft/unternehmen/mercedes-benz-werke-100.html",
-        "publishedAt": "2026-12-05T17:24:38+00:00",
-        "subtopics": [
-          "Germany",
-          "Business"
-        ],
-        "sources": [
-          {
-            "name": "Tagesschau",
-            "url": "https://www.tagesschau.de/wirtschaft/unternehmen/mercedes-benz-werke-100.html",
-            "publishedAt": "2026-12-05T17:24:38+00:00",
-            "tier": 1
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 5.889,
-        "firstSeen": "2026-12-05T23:47:26.865743+00:00"
-      },
-      {
-        "id": "73d73e0411f3",
-        "category": "news",
-        "lang": "de",
-        "title": "Union will Nachbesserungen: Energiepaket der Koalition verzögert sich",
-        "summary": "Das Energiepaket von Union und SPD wird voraussichtlich nicht wie geplant in der kommenden Woche im Bundestag verabschiedet. Grund ist weiterer Abstimmungsbedarf innerhalb der Union.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.tagesschau.de/inland/innenpolitik/energiepolitik-reform-100.html",
-        "publishedAt": "2026-12-05T14:25:26+00:00",
-        "subtopics": [
-          "Germany",
-          "Government"
-        ],
-        "sources": [
-          {
-            "name": "Tagesschau",
-            "url": "https://www.tagesschau.de/inland/innenpolitik/energiepolitik-reform-100.html",
-            "publishedAt": "2026-12-05T14:25:26+00:00",
-            "tier": 1
-          },
-          {
-            "name": "Tagesschau",
-            "url": "https://www.tagesschau.de/inland/innenpolitik/energiepolitik-reform-100.html",
-            "publishedAt": "2026-12-05T14:25:26+00:00",
-            "tier": 1
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 5.85,
-        "firstSeen": "2026-12-05T15:09:25.966246+00:00"
-      },
-      {
-        "id": "79c5a3a4721f",
-        "category": "news",
-        "lang": "de",
-        "title": "Sachsen-Anhalt: Sepp Müller neuer CDU-Landeschef",
-        "summary": "Drei Monate nach der Niederlage bei der Landtagswahl ist Sepp Müller zum Vorsitzenden der CDU Sachsen-Anhalt gewählt worden. Am Dienstag steht der Fraktion im Landtag bei der Ministerpräsidentenwahl eine Bewährungsprobe bevor.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.tagesschau.de/inland/innenpolitik/cdu-sachsen-anhalt-vorsitz-mueller-100.html",
-        "publishedAt": "2026-12-05T14:08:03+00:00",
-        "subtopics": [
-          "Germany",
-          "Government"
-        ],
-        "sources": [
-          {
-            "name": "Tagesschau",
-            "url": "https://www.tagesschau.de/inland/innenpolitik/cdu-sachsen-anhalt-vorsitz-mueller-100.html",
-            "publishedAt": "2026-12-05T14:08:03+00:00",
-            "tier": 1
-          },
-          {
-            "name": "Tagesschau",
-            "url": "https://www.tagesschau.de/inland/innenpolitik/cdu-sachsen-anhalt-vorsitz-mueller-100.html",
-            "publishedAt": "2026-12-05T14:08:03+00:00",
-            "tier": 1
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 5.846,
-        "firstSeen": "2026-12-05T15:09:25.966246+00:00"
-      },
-      {
-        "id": "cef9042b2b02",
-        "category": "news",
-        "lang": "de",
-        "title": "Großspender treten nach Annäherung an AfD aus dem BSW aus",
-        "summary": "Mehr als acht Millionen Euro haben Lotte Salingré und Thomas Stanger dem BSW gespendet. Nun verlassen sie die Partei.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.tagesschau.de/inland/innenpolitik/bsw-grossspender-treten-aus-100.html",
-        "publishedAt": "2026-12-05T09:44:55+00:00",
-        "subtopics": [
-          "Germany",
-          "Markets"
-        ],
-        "sources": [
-          {
-            "name": "Tagesschau",
-            "url": "https://www.tagesschau.de/inland/innenpolitik/bsw-grossspender-treten-aus-100.html",
-            "publishedAt": "2026-12-05T09:44:55+00:00",
-            "tier": 1
-          },
-          {
-            "name": "Tagesschau",
-            "url": "https://www.tagesschau.de/inland/innenpolitik/bsw-grossspender-treten-aus-100.html",
-            "publishedAt": "2026-12-05T09:44:55+00:00",
-            "tier": 1
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 5.793,
-        "firstSeen": "2026-12-05T15:09:25.966246+00:00"
-      },
-      {
-        "id": "cd05ad9d39b0",
-        "category": "news",
-        "lang": "de",
-        "title": "Bundesparteitag: Grüne wählen Parteivorsitz neu",
-        "summary": "Die Grünen setzen ihren Bundesparteitag fort, heute steht die Wahl des Vorstands auf dem Programm. Die Vorsitzenden Brantner und Banaszak kandidieren erneut.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.tagesschau.de/inland/innenpolitik/gruene-parteivorsitz-wahl-100.html",
-        "publishedAt": "2026-12-05T05:31:23+00:00",
-        "subtopics": [
-          "Germany",
-          "Elections"
-        ],
-        "sources": [
-          {
-            "name": "Tagesschau",
-            "url": "https://www.tagesschau.de/inland/innenpolitik/gruene-parteivorsitz-wahl-100.html",
-            "publishedAt": "2026-12-05T05:31:23+00:00",
-            "tier": 1
-          },
-          {
-            "name": "Tagesschau",
-            "url": "https://www.tagesschau.de/inland/innenpolitik/gruene-parteivorsitz-wahl-100.html",
-            "publishedAt": "2026-12-05T05:31:23+00:00",
-            "tier": 1
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 5.745,
-        "firstSeen": "2026-12-05T15:09:25.966246+00:00"
-      },
-      {
-        "id": "e71d696c94e1",
-        "category": "news",
-        "lang": "de",
-        "title": "Hells-Angels-Rocker wegen Mordes an V-Mann schuldig gesprochen",
-        "summary": "In Spanien ist ein deutscher Hells-Angels-Rocker wegen des Mordes an einem Mann aus Hessen schuldig gesprochen worden. Das Opfer war ein V-Mann der Frankfurter Polizei, der im Kokain-Geschäft eingesetzt wurde.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.tagesschau.de/inland/schuldspruch-mord-v-mann-100.html",
-        "publishedAt": "2026-12-04T16:04:03+00:00",
-        "subtopics": [
-          "Germany",
-          "Conflict"
-        ],
-        "sources": [
-          {
-            "name": "Tagesschau",
-            "url": "https://www.tagesschau.de/inland/schuldspruch-mord-v-mann-100.html",
-            "publishedAt": "2026-12-04T16:04:03+00:00",
-            "tier": 1
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 5.609,
-        "firstSeen": "2026-12-05T00:35:25.315067+00:00"
-      },
-      {
-        "id": "b41f68444f87",
-        "category": "news",
-        "lang": "de",
-        "title": "Droht dem Bitcoin jetzt der Crash?",
-        "summary": "Der Bitcoin bleibt auch nach dem jüngsten heftigen Kursrutsch unter Druck. Risiken bei der Datenverschlüsselung sorgen für viel Verunsicherung.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.tagesschau.de/wirtschaft/finanzen/bitcoin-absturz-verschluesselung-kryptografie-100.html",
-        "publishedAt": "2026-12-04T14:57:25+00:00",
-        "subtopics": [
-          "Germany",
-          "Markets"
-        ],
-        "sources": [
-          {
-            "name": "Tagesschau",
-            "url": "https://www.tagesschau.de/wirtschaft/finanzen/bitcoin-absturz-verschluesselung-kryptografie-100.html",
-            "publishedAt": "2026-12-04T14:57:25+00:00",
-            "tier": 1
-          },
-          {
-            "name": "Tagesschau",
-            "url": "https://www.tagesschau.de/wirtschaft/finanzen/bitcoin-absturz-verschluesselung-kryptografie-100.html",
-            "publishedAt": "2026-12-04T14:57:25+00:00",
-            "tier": 1
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 5.599,
-        "firstSeen": "2026-12-05T00:35:25.315067+00:00"
-      },
-      {
-        "id": "3b91a22865e6",
-        "category": "news",
-        "lang": "de",
-        "title": "Grimm-Benne in Sachsen-Anhalt: \"AfD-Ministerpräsident ist verhinderbar\"",
-        "summary": "Ihr Ziel: eine AfD-Regierung stoppen. Petra Grimm-Benne will Ministerpräsidentin in Sachsen-Anhalt werden.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-grimm-benne-100.html",
-        "publishedAt": "2026-12-04T13:55:14+00:00",
-        "subtopics": [
-          "Germany",
-          "Government"
-        ],
-        "sources": [
-          {
-            "name": "Tagesschau",
-            "url": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-grimm-benne-100.html",
-            "publishedAt": "2026-12-04T13:55:14+00:00",
-            "tier": 1
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 5.59,
-        "firstSeen": "2026-12-05T00:35:25.315067+00:00"
-      },
-      {
-        "id": "506d55eb423a",
-        "category": "news",
-        "lang": "de",
-        "title": "Tech-Konzerne warnen vor Risiken bei Verschlüsselung",
-        "summary": "Wegen der Gefahren durch KI haben US-Technologiekonzerne gemeinsam zu einer weltweiten Einführung strengerer Verschlüsselungsstandards aufgerufen. Der Bitcoin fällt angesichts der Sicherheitsbedenken auf ein Zwei-Jahres-Tief.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.tagesschau.de/wirtschaft/finanzen/tech-konzerne-verschluesselung-risiken-ki-marktbericht-100.html",
-        "publishedAt": "2026-12-03T13:37:36+00:00",
-        "subtopics": [
-          "US",
-          "Germany",
-          "Markets"
-        ],
-        "sources": [
-          {
-            "name": "Tagesschau",
-            "url": "https://www.tagesschau.de/wirtschaft/finanzen/tech-konzerne-verschluesselung-risiken-ki-marktbericht-100.html",
-            "publishedAt": "2026-12-03T13:37:36+00:00",
-            "tier": 1
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 5.411,
-        "firstSeen": "2026-12-04T09:27:40.533827+00:00"
       }
     ],
     "medical": [
@@ -1921,7 +1911,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 11.322,
+        "score": 11.113,
         "firstSeen": "2026-12-08T17:36:12.946601+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": true
@@ -1952,142 +1942,8 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 9.983,
+        "score": 9.881,
         "firstSeen": "2026-12-03T06:08:10.822357+00:00",
-        "evidence": "peer_reviewed",
-        "matridermRelevant": true
-      },
-      {
-        "id": "1d62f7375a49",
-        "category": "medical",
-        "lang": "en",
-        "title": "Retrospective Study of AlloMend Acellular Dermal Matrix (ADM) Allograft and Pre-Pectoral Breast Reconstruction",
-        "summary": "This is a single-center, retrospective study which will be used to describe and evaluate the effectiveness of AlloMend® Acellular Dermal Matrix allograft for patients that have undergone Pre-Pectoral Breast Reconstruction surgery following a single or double…",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://clinicaltrials.gov/study/NCT06853964",
-        "publishedAt": "2026-11-27T00:00:00+00:00",
-        "subtopics": [
-          "Reconstructive surgery",
-          "Plastic surgery",
-          "Clinical study"
-        ],
-        "sources": [
-          {
-            "name": "ClinicalTrials.gov",
-            "url": "https://clinicaltrials.gov/study/NCT06853964",
-            "publishedAt": "2026-11-27T00:00:00+00:00",
-            "tier": 2
-          },
-          {
-            "name": "ClinicalTrials.gov",
-            "url": "https://clinicaltrials.gov/study/NCT06512259",
-            "publishedAt": "2026-11-24T00:00:00+00:00",
-            "tier": 2
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 9.408,
-        "firstSeen": "2026-11-27T16:03:13.044839+00:00",
-        "evidence": "peer_reviewed",
-        "matridermRelevant": true
-      },
-      {
-        "id": "c4775ce403c7",
-        "category": "medical",
-        "lang": "en",
-        "title": "Comparative Efficacy of ADM Hydrogel vs. Alginate Dressings in Chronic Trauma Wounds",
-        "summary": "The goal of this clinical trial is to find out whether a wound treatment made from acellular dermal matrix (ADM) gel can help heal chronic traumatic wounds more effectively than standard alginate dressings in adults aged 18 and older with wounds that have…",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://clinicaltrials.gov/study/NCT06978569",
-        "publishedAt": "2026-11-27T00:00:00+00:00",
-        "subtopics": [
-          "Wound care",
-          "Dermal matrices",
-          "Clinical study"
-        ],
-        "sources": [
-          {
-            "name": "ClinicalTrials.gov",
-            "url": "https://clinicaltrials.gov/study/NCT06978569",
-            "publishedAt": "2026-11-27T00:00:00+00:00",
-            "tier": 2
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 9.408,
-        "firstSeen": "2026-11-27T16:03:13.044839+00:00",
-        "evidence": "peer_reviewed",
-        "matridermRelevant": true
-      },
-      {
-        "id": "3cb3c0e0750b",
-        "category": "medical",
-        "lang": "en",
-        "title": "Assessment of the Efficacy and Tolerance of Sub-cutaneous Re-injection of Autologous Adipose-derived REGEnerative Cells in the Local Treatment of Neuropathic Diabetic Foot ulcERs",
-        "summary": "Diabetic foot ulcer (DFU) is a major complication and the leading cause of hospitalization among people with diabetes mellitus. It occurs in 15% of all patients with diabetes and precedes 84% of all lower leg amputations.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://clinicaltrials.gov/study/NCT02866565",
-        "publishedAt": "2026-11-25T00:00:00+00:00",
-        "subtopics": [
-          "Wound care",
-          "Dermal matrices",
-          "Clinical study"
-        ],
-        "sources": [
-          {
-            "name": "ClinicalTrials.gov",
-            "url": "https://clinicaltrials.gov/study/NCT02866565",
-            "publishedAt": "2026-11-25T00:00:00+00:00",
-            "tier": 2
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 9.258,
-        "firstSeen": "2026-11-25T16:44:02.264845+00:00",
-        "evidence": "peer_reviewed",
-        "matridermRelevant": true
-      },
-      {
-        "id": "0c9965e498cc",
-        "category": "medical",
-        "lang": "en",
-        "title": "Histological Analysis of AlloMend® Acellular Dermal Matrix Used in Breast Implant Surgeries",
-        "summary": "This is a prospective, histologic analysis of biopsied tissue obtained from participants who have undergone a pre-pectoral breast reconstruction or augmentation surgery with expander placement and AlloMend® Acellular Dermal Matrix. AlloMend® Acellular Dermal…",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://clinicaltrials.gov/study/NCT05744414",
-        "publishedAt": "2026-11-24T00:00:00+00:00",
-        "subtopics": [
-          "Reconstructive surgery",
-          "Plastic surgery",
-          "Clinical study"
-        ],
-        "sources": [
-          {
-            "name": "ClinicalTrials.gov",
-            "url": "https://clinicaltrials.gov/study/NCT05744414",
-            "publishedAt": "2026-11-24T00:00:00+00:00",
-            "tier": 2
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 9.195,
-        "firstSeen": "2026-11-24T16:54:51.322543+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": true
       },
@@ -2118,7 +1974,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 8.322,
+        "score": 8.113,
         "firstSeen": "2026-11-16T14:38:43.770719+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": false
@@ -2149,39 +2005,70 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 8.028,
+        "score": 7.842,
         "firstSeen": "2026-12-07T18:20:51.430719+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": false
       },
       {
-        "id": "131cb3cfec53",
+        "id": "43e64350b476",
         "category": "medical",
         "lang": "en",
-        "title": "Relief Cardiovascular raises $62M for heart failure clinical trials",
-        "summary": "The Series B round follows first-in-human data linking Relief’s device to decongestion of the heart.",
+        "title": "A Modified Platform Trial of Multiple CAMPs for the Management of Diabetic Foot Ulcers and Venous Leg Ulcers",
+        "summary": "The purpose of this study is to determine how well multiple CAMPs (Cellular, Acellular and Matrix-Like Products) and Standard of Care work when compared to Standard of Care alone in achieving complete closure of hard-to-heal diabetic foot and venous leg…",
         "needsSummary": true,
         "readMore": null,
-        "url": "https://www.medtechdive.com/news/relief-cardiovascular-raises-62m-for-heart-failure-clinical-trials/876640/",
-        "publishedAt": "2026-12-08T08:04:31+00:00",
+        "url": "https://clinicaltrials.gov/study/NCT06453187",
+        "publishedAt": "2026-12-09T00:00:00+00:00",
         "subtopics": [
-          "Cardiovascular"
+          "Wound care"
         ],
         "sources": [
           {
-            "name": "MedTech Dive",
-            "url": "https://www.medtechdive.com/news/relief-cardiovascular-raises-62m-for-heart-failure-clinical-trials/876640/",
-            "publishedAt": "2026-12-08T08:04:31+00:00",
-            "tier": 5
+            "name": "ClinicalTrials.gov",
+            "url": "https://clinicaltrials.gov/study/NCT06453187",
+            "publishedAt": "2026-12-09T00:00:00+00:00",
+            "tier": 2
           }
         ],
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
-        "isNew": false,
-        "score": 7.229,
-        "firstSeen": "2026-12-08T17:36:12.946601+00:00",
-        "evidence": "trade_press",
+        "isNew": true,
+        "score": 7.418,
+        "firstSeen": "2026-12-09T19:54:29.833271+00:00",
+        "evidence": "peer_reviewed",
+        "matridermRelevant": false
+      },
+      {
+        "id": "f6cee5202ba7",
+        "category": "medical",
+        "lang": "en",
+        "title": "Standard of Care vs Suprathel® in Pediatric Burn Patients",
+        "summary": "The goal of this clinical trial was to learn if Suprathel works to treat second-degree burns on the face in children younger than 15 years old. A second-degree burn damages the top layer of skin and part of the layer below it.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://clinicaltrials.gov/study/NCT07983196",
+        "publishedAt": "2026-12-09T00:00:00+00:00",
+        "subtopics": [
+          "Burns",
+          "Clinical study"
+        ],
+        "sources": [
+          {
+            "name": "ClinicalTrials.gov",
+            "url": "https://clinicaltrials.gov/study/NCT07983196",
+            "publishedAt": "2026-12-09T00:00:00+00:00",
+            "tier": 2
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": true,
+        "score": 7.118,
+        "firstSeen": "2026-12-09T19:54:29.833271+00:00",
+        "evidence": "peer_reviewed",
         "matridermRelevant": false
       },
       {
@@ -2211,9 +2098,39 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 7.146,
+        "score": 7.031,
         "firstSeen": "2026-12-04T09:27:40.533827+00:00",
         "evidence": "peer_reviewed",
+        "matridermRelevant": false
+      },
+      {
+        "id": "131cb3cfec53",
+        "category": "medical",
+        "lang": "en",
+        "title": "Relief Cardiovascular raises $62M for heart failure clinical trials",
+        "summary": "The Series B round follows first-in-human data linking Relief’s device to decongestion of the heart.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.medtechdive.com/news/relief-cardiovascular-raises-62m-for-heart-failure-clinical-trials/876640/",
+        "publishedAt": "2026-12-08T08:04:31+00:00",
+        "subtopics": [
+          "Cardiovascular"
+        ],
+        "sources": [
+          {
+            "name": "MedTech Dive",
+            "url": "https://www.medtechdive.com/news/relief-cardiovascular-raises-62m-for-heart-failure-clinical-trials/876640/",
+            "publishedAt": "2026-12-08T08:04:31+00:00",
+            "tier": 5
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": false,
+        "score": 7.011,
+        "firstSeen": "2026-12-08T17:36:12.946601+00:00",
+        "evidence": "trade_press",
         "matridermRelevant": false
       },
       {
@@ -2242,7 +2159,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.983,
+        "score": 6.881,
         "firstSeen": "2026-12-03T06:08:10.822357+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": false
@@ -2273,39 +2190,8 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.839,
+        "score": 6.749,
         "firstSeen": "2026-12-02T01:05:02.818586+00:00",
-        "evidence": "peer_reviewed",
-        "matridermRelevant": false
-      },
-      {
-        "id": "7b9bdebbd415",
-        "category": "medical",
-        "lang": "en",
-        "title": "Transdermal Microneedle Lignocaine Delivery Versus EMLA Patch for Topical Analgesia Before Venepuncture Procedure To Adults in Clinical Setting",
-        "summary": "Microneedle (MN) is a mimic of a hypodermic needle, composed of hundreds of micron-sized, out-of-plane protrusions, typically arranged in arrays on a patch that can be applied onto the skin. MN can be fabricated from a variety of materials, preferably…",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://clinicaltrials.gov/study/NCT05694858",
-        "publishedAt": "2026-11-25T00:00:00+00:00",
-        "subtopics": [
-          "Biomaterials",
-          "Clinical study"
-        ],
-        "sources": [
-          {
-            "name": "ClinicalTrials.gov",
-            "url": "https://clinicaltrials.gov/study/NCT05694858",
-            "publishedAt": "2026-11-25T00:00:00+00:00",
-            "tier": 2
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 6.258,
-        "firstSeen": "2026-11-25T16:44:02.264845+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": false
       },
@@ -2335,9 +2221,99 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.65,
+        "score": 5.455,
         "firstSeen": "2026-12-07T18:20:51.430719+00:00",
         "evidence": "trade_press",
+        "matridermRelevant": false
+      },
+      {
+        "id": "9be0b68bdad8",
+        "category": "medical",
+        "lang": "en",
+        "title": "Long Term Outcomes After Vestibular Implantation",
+        "summary": "Although cochlear implants can restore hearing to individuals who have lost cochlear hair cell function, there is no widely available, adequately effective treatment for individuals suffering chronic imbalance, postural instability and unsteady vision due to…",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://clinicaltrials.gov/study/NCT06500975",
+        "publishedAt": "2026-12-09T00:00:00+00:00",
+        "subtopics": [
+          "Orthopaedics"
+        ],
+        "sources": [
+          {
+            "name": "ClinicalTrials.gov",
+            "url": "https://clinicaltrials.gov/study/NCT06500975",
+            "publishedAt": "2026-12-09T00:00:00+00:00",
+            "tier": 2
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": true,
+        "score": 5.218,
+        "firstSeen": "2026-12-09T19:54:29.833271+00:00",
+        "evidence": "peer_reviewed",
+        "matridermRelevant": false
+      },
+      {
+        "id": "f2628ad19da7",
+        "category": "medical",
+        "lang": "en",
+        "title": "Vestibular Implantation to Treat Adult-Onset Bilateral Vestibular Hypofunction",
+        "summary": "Although cochlear implants can restore hearing to individuals who have lost cochlear hair cell function, there is no widely available, adequately effective treatment for individuals suffering chronic imbalance, postural instability and unsteady vision due to…",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://clinicaltrials.gov/study/NCT05674786",
+        "publishedAt": "2026-12-09T00:00:00+00:00",
+        "subtopics": [
+          "Orthopaedics"
+        ],
+        "sources": [
+          {
+            "name": "ClinicalTrials.gov",
+            "url": "https://clinicaltrials.gov/study/NCT05674786",
+            "publishedAt": "2026-12-09T00:00:00+00:00",
+            "tier": 2
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": true,
+        "score": 5.218,
+        "firstSeen": "2026-12-09T19:54:29.833271+00:00",
+        "evidence": "peer_reviewed",
+        "matridermRelevant": false
+      },
+      {
+        "id": "a879b00ac985",
+        "category": "medical",
+        "lang": "en",
+        "title": "Vestibular Implantation in Older Adults",
+        "summary": "Although cochlear implants can restore hearing to individuals who have lost cochlear hair cell function, there is no widely available, adequately effective treatment for individuals suffering chronic imbalance, postural instability and unsteady vision due to…",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://clinicaltrials.gov/study/NCT05676944",
+        "publishedAt": "2026-12-09T00:00:00+00:00",
+        "subtopics": [
+          "Orthopaedics"
+        ],
+        "sources": [
+          {
+            "name": "ClinicalTrials.gov",
+            "url": "https://clinicaltrials.gov/study/NCT05676944",
+            "publishedAt": "2026-12-09T00:00:00+00:00",
+            "tier": 2
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": true,
+        "score": 5.218,
+        "firstSeen": "2026-12-09T19:54:29.833271+00:00",
+        "evidence": "peer_reviewed",
         "matridermRelevant": false
       },
       {
@@ -2366,39 +2342,8 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.331,
+        "score": 5.105,
         "firstSeen": "2026-12-08T17:36:12.946601+00:00",
-        "evidence": "trade_press",
-        "matridermRelevant": false
-      },
-      {
-        "id": "8587649c7611",
-        "category": "medical",
-        "lang": "en",
-        "title": "Boston Scientific wins FDA approval for IVL catheter to challenge J&J",
-        "summary": "Leerink analysts see Seismiq 4CE as “a potentially underappreciated source of upside” for Boston Scientific.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.medtechdive.com/news/boston-scientific-wins-fda-approval-for-ivl-catheter-to-challenge-jj/876387/",
-        "publishedAt": "2026-12-04T09:36:56+00:00",
-        "subtopics": [
-          "Cardiovascular",
-          "Regulatory"
-        ],
-        "sources": [
-          {
-            "name": "MedTech Dive",
-            "url": "https://www.medtechdive.com/news/boston-scientific-wins-fda-approval-for-ivl-catheter-to-challenge-jj/876387/",
-            "publishedAt": "2026-12-04T09:36:56+00:00",
-            "tier": 5
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 5.208,
-        "firstSeen": "2026-12-05T00:35:25.315067+00:00",
         "evidence": "trade_press",
         "matridermRelevant": false
       },
@@ -2428,73 +2373,71 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 4.983,
-        "firstSeen": "2026-12-07T18:20:51.430719+00:00",
-        "evidence": "trade_press",
-        "matridermRelevant": false
-      },
-      {
-        "id": "ba366ad013a7",
-        "category": "medical",
-        "lang": "en",
-        "title": "Intranasal Fresh Mother's Own Milk to Prevent Intraventricular Hemorrhage in Extremely Preterm Infants",
-        "summary": "Babies born very prematurely are at risk of intraventricular hemorrhage (IVH), which is bleeding in or around the fluid-filled spaces of the brain. Most IVH occurs during the first week after birth.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://clinicaltrials.gov/study/NCT07812922",
-        "publishedAt": "2026-11-27T00:00:00+00:00",
-        "subtopics": [
-          "Diagnostics & imaging"
-        ],
-        "sources": [
-          {
-            "name": "ClinicalTrials.gov",
-            "url": "https://clinicaltrials.gov/study/NCT07812922",
-            "publishedAt": "2026-11-27T00:00:00+00:00",
-            "tier": 2
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 4.108,
-        "firstSeen": "2026-11-27T16:03:13.044839+00:00",
-        "evidence": "peer_reviewed",
-        "matridermRelevant": false
-      },
-      {
-        "id": "be93fb214819",
-        "category": "medical",
-        "lang": "en",
-        "title": "The letter nobody wants: Why cybersecurity is stalling medical device submissions",
-        "summary": "Why cybersecurity must be designed into medical devices from the start.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.medtechdive.com/spons/the-letter-nobody-wants-why-cybersecurity-is-stalling-medical-device-submi/875814/",
-        "publishedAt": "2026-12-07T10:00:00+00:00",
-        "subtopics": [
-          "Industry"
-        ],
-        "sources": [
-          {
-            "name": "MedTech Dive",
-            "url": "https://www.medtechdive.com/spons/the-letter-nobody-wants-why-cybersecurity-is-stalling-medical-device-submi/875814/",
-            "publishedAt": "2026-12-07T10:00:00+00:00",
-            "tier": 5
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 2.746,
+        "score": 4.785,
         "firstSeen": "2026-12-07T18:20:51.430719+00:00",
         "evidence": "trade_press",
         "matridermRelevant": false
       }
     ],
     "growth": [
+      {
+        "id": "541f845477ae",
+        "category": "growth",
+        "lang": "en",
+        "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+        "summary": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years. Its lead author Daniel…",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+        "publishedAt": "2026-12-09T14:54:05+00:00",
+        "subtopics": [
+          "AI & smart tools"
+        ],
+        "sources": [
+          {
+            "name": "MIT Technology Review",
+            "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+            "publishedAt": "2026-12-09T14:54:05+00:00",
+            "tier": 2
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": true,
+        "score": 5.585,
+        "firstSeen": "2026-12-09T19:54:29.833271+00:00",
+        "kind": "article"
+      },
+      {
+        "id": "1bba624f0812",
+        "category": "growth",
+        "lang": "en",
+        "title": "The Download: AI maps the world, and reverse game theory",
+        "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The creator of Pokémon Go has built an AI model that mirrors the real world Niantic Spatial has unveiled Vega, an AI…",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.technologyreview.com/2026/12/09/1151930/the-download-pokemon-go-ai-map-reverse-game-theory/",
+        "publishedAt": "2026-12-09T13:10:00+00:00",
+        "subtopics": [
+          "AI & smart tools"
+        ],
+        "sources": [
+          {
+            "name": "MIT Technology Review",
+            "url": "https://www.technologyreview.com/2026/12/09/1151930/the-download-pokemon-go-ai-map-reverse-game-theory/",
+            "publishedAt": "2026-12-09T13:10:00+00:00",
+            "tier": 2
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": true,
+        "score": 5.514,
+        "firstSeen": "2026-12-09T19:54:29.833271+00:00",
+        "kind": "article"
+      },
       {
         "id": "5faae4650140",
         "category": "growth",
@@ -2521,8 +2464,8 @@
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
-        "isNew": true,
-        "score": 6.12,
+        "isNew": false,
+        "score": 5.498,
         "firstSeen": "2026-12-09T03:10:06.649096+00:00",
         "kind": "video",
         "video": {
@@ -2558,7 +2501,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.379,
+        "score": 4.81,
         "firstSeen": "2026-12-08T17:36:12.946601+00:00",
         "kind": "article"
       },
@@ -2657,37 +2600,8 @@
           }
         ],
         "isNew": false,
-        "score": 5.361,
+        "score": 4.73,
         "firstSeen": "2026-12-08T17:36:12.946601+00:00",
-        "kind": "article"
-      },
-      {
-        "id": "ea42761fd101",
-        "category": "growth",
-        "lang": "en",
-        "title": "Earshot: speech to text that stays on your device",
-        "summary": "Earshot: speech to text that stays on your device I wrote about Cohere Transcript 2 Nano yesterday, and how I was able to get it working for real time transcription on my Mac. That model is still 933MB though, so too big to comfortably run in WebAssembly in…",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://simonwillison.net/2026/Dec/8/earshot/",
-        "publishedAt": "2026-12-08T22:38:00+00:00",
-        "subtopics": [
-          "AI & smart tools"
-        ],
-        "sources": [
-          {
-            "name": "Simon Willison",
-            "url": "https://simonwillison.net/2026/Dec/8/earshot/",
-            "publishedAt": "2026-12-08T22:38:00+00:00",
-            "tier": 3
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": true,
-        "score": 5.304,
-        "firstSeen": "2026-12-09T03:10:06.649096+00:00",
         "kind": "article"
       },
       {
@@ -2716,36 +2630,36 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.236,
+        "score": 4.699,
         "firstSeen": "2026-12-08T17:36:12.946601+00:00",
         "kind": "article"
       },
       {
-        "id": "6c5bc784ddf9",
+        "id": "ea42761fd101",
         "category": "growth",
         "lang": "en",
-        "title": "Quoting Anthropic",
-        "summary": "Starting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on. — Anthropic , Updates to our Usage Policy and cyber safeguards…",
+        "title": "Earshot: speech to text that stays on your device",
+        "summary": "Earshot: speech to text that stays on your device I wrote about Cohere Transcript 2 Nano yesterday, and how I was able to get it working for real time transcription on my Mac. That model is still 933MB though, so too big to comfortably run in WebAssembly in…",
         "needsSummary": true,
         "readMore": null,
-        "url": "https://simonwillison.net/2026/Dec/8/anthropic/",
-        "publishedAt": "2026-12-08T19:17:25+00:00",
+        "url": "https://simonwillison.net/2026/Dec/8/earshot/",
+        "publishedAt": "2026-12-08T22:38:00+00:00",
         "subtopics": [
           "AI & smart tools"
         ],
         "sources": [
           {
             "name": "Simon Willison",
-            "url": "https://simonwillison.net/2026/Dec/8/anthropic/",
-            "publishedAt": "2026-12-08T19:17:25+00:00",
+            "url": "https://simonwillison.net/2026/Dec/8/earshot/",
+            "publishedAt": "2026-12-08T22:38:00+00:00",
             "tier": 3
           }
         ],
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
-        "isNew": true,
-        "score": 5.168,
+        "isNew": false,
+        "score": 4.686,
         "firstSeen": "2026-12-09T03:10:06.649096+00:00",
         "kind": "article"
       },
@@ -2774,7 +2688,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.052,
+        "score": 4.665,
         "firstSeen": "2026-12-07T18:20:51.430719+00:00",
         "kind": "video",
         "video": {
@@ -2784,6 +2698,35 @@
           "watchUrl": "https://www.youtube.com/watch?v=JPt21ArQ8Ec",
           "channel": "Y Combinator"
         }
+      },
+      {
+        "id": "6c5bc784ddf9",
+        "category": "growth",
+        "lang": "en",
+        "title": "Quoting Anthropic",
+        "summary": "Starting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on. — Anthropic , Updates to our Usage Policy and cyber safeguards…",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://simonwillison.net/2026/Dec/8/anthropic/",
+        "publishedAt": "2026-12-08T19:17:25+00:00",
+        "subtopics": [
+          "AI & smart tools"
+        ],
+        "sources": [
+          {
+            "name": "Simon Willison",
+            "url": "https://simonwillison.net/2026/Dec/8/anthropic/",
+            "publishedAt": "2026-12-08T19:17:25+00:00",
+            "tier": 3
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": false,
+        "score": 4.58,
+        "firstSeen": "2026-12-09T03:10:06.649096+00:00",
+        "kind": "article"
       },
       {
         "id": "9719505c3df3",
@@ -2811,7 +2754,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 4.644,
+        "score": 4.238,
         "firstSeen": "2026-12-07T20:26:44.687709+00:00",
         "kind": "article"
       },
@@ -2840,7 +2783,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 4.504,
+        "score": 4.128,
         "firstSeen": "2026-12-07T18:20:51.430719+00:00",
         "kind": "article"
       },
@@ -2869,7 +2812,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 4.459,
+        "score": 4.093,
         "firstSeen": "2026-12-07T18:20:51.430719+00:00",
         "kind": "article"
       },
@@ -2899,73 +2842,8 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 4.437,
+        "score": 4.01,
         "firstSeen": "2026-12-08T17:36:12.946601+00:00",
-        "kind": "article"
-      },
-      {
-        "id": "a388511cbc44",
-        "category": "growth",
-        "lang": "en",
-        "title": "datasette-llm 0.3a0",
-        "summary": "Release: datasette-llm 0.2a0 Installing Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM . datasette-llm now adds a datasette llm sub-command to Datasette which makes all of the standard LLM commands available.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://simonwillison.net/2026/Dec/7/datasette-llm-2/",
-        "publishedAt": "2026-12-07T07:03:41+00:00",
-        "subtopics": [
-          "AI & smart tools"
-        ],
-        "sources": [
-          {
-            "name": "Simon Willison",
-            "url": "https://simonwillison.net/2026/Dec/7/datasette-llm-2/",
-            "publishedAt": "2026-12-07T07:03:41+00:00",
-            "tier": 3
-          },
-          {
-            "name": "Simon Willison",
-            "url": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
-            "publishedAt": "2026-12-05T23:12:52+00:00",
-            "tier": 3
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 4.056,
-        "firstSeen": "2026-12-06T00:43:47.477409+00:00",
-        "kind": "article"
-      },
-      {
-        "id": "c8e49425675e",
-        "category": "growth",
-        "lang": "en",
-        "title": "LLM UI Smells & How to Avoid Them",
-        "summary": "LLM UI Smells & How to Avoid Them Everyone is familiar with the tells of LLM-generated text - \"worth naming\", \"No X, no Y\", \"that's why X mattered\", etc . The more you lean into tools like Claude to help with UI design the more you start to notice the tells…",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
-        "publishedAt": "2026-12-07T05:33:18+00:00",
-        "subtopics": [
-          "AI & smart tools",
-          "Entrepreneurship"
-        ],
-        "sources": [
-          {
-            "name": "Simon Willison",
-            "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
-            "publishedAt": "2026-12-07T05:33:18+00:00",
-            "tier": 3
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 4.022,
-        "firstSeen": "2026-12-07T18:20:51.430719+00:00",
         "kind": "article"
       },
       {
@@ -2993,7 +2871,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.872,
+        "score": 3.855,
         "firstSeen": "2026-12-08T17:36:12.946601+00:00",
         "kind": "video",
         "video": {
@@ -3029,7 +2907,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.84,
+        "score": 3.824,
         "firstSeen": "2026-12-06T23:52:21.745133+00:00",
         "kind": "video",
         "video": {
@@ -3066,7 +2944,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.817,
+        "score": 3.802,
         "firstSeen": "2026-12-05T23:47:26.865743+00:00",
         "kind": "video",
         "video": {
@@ -3102,7 +2980,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.773,
+        "score": 3.758,
         "firstSeen": "2026-12-04T09:27:40.533827+00:00",
         "kind": "video",
         "video": {
@@ -3112,6 +2990,71 @@
           "watchUrl": "https://www.youtube.com/watch?v=oHj_Bss8ipc",
           "channel": "TED"
         }
+      },
+      {
+        "id": "a388511cbc44",
+        "category": "growth",
+        "lang": "en",
+        "title": "datasette-llm 0.3a0",
+        "summary": "Release: datasette-llm 0.2a0 Installing Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM . datasette-llm now adds a datasette llm sub-command to Datasette which makes all of the standard LLM commands available.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://simonwillison.net/2026/Dec/7/datasette-llm-2/",
+        "publishedAt": "2026-12-07T07:03:41+00:00",
+        "subtopics": [
+          "AI & smart tools"
+        ],
+        "sources": [
+          {
+            "name": "Simon Willison",
+            "url": "https://simonwillison.net/2026/Dec/7/datasette-llm-2/",
+            "publishedAt": "2026-12-07T07:03:41+00:00",
+            "tier": 3
+          },
+          {
+            "name": "Simon Willison",
+            "url": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
+            "publishedAt": "2026-12-05T23:12:52+00:00",
+            "tier": 3
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": false,
+        "score": 3.713,
+        "firstSeen": "2026-12-06T00:43:47.477409+00:00",
+        "kind": "article"
+      },
+      {
+        "id": "c8e49425675e",
+        "category": "growth",
+        "lang": "en",
+        "title": "LLM UI Smells & How to Avoid Them",
+        "summary": "LLM UI Smells & How to Avoid Them Everyone is familiar with the tells of LLM-generated text - \"worth naming\", \"No X, no Y\", \"that's why X mattered\", etc . The more you lean into tools like Claude to help with UI design the more you start to notice the tells…",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+        "publishedAt": "2026-12-07T05:33:18+00:00",
+        "subtopics": [
+          "AI & smart tools",
+          "Entrepreneurship"
+        ],
+        "sources": [
+          {
+            "name": "Simon Willison",
+            "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+            "publishedAt": "2026-12-07T05:33:18+00:00",
+            "tier": 3
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": false,
+        "score": 3.686,
+        "firstSeen": "2026-12-07T18:20:51.430719+00:00",
+        "kind": "article"
       },
       {
         "id": "8d271f50ee67",
@@ -3138,7 +3081,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.692,
+        "score": 3.679,
         "firstSeen": "2026-11-29T23:39:36.226616+00:00",
         "kind": "video",
         "video": {
@@ -3150,41 +3093,33 @@
         }
       },
       {
-        "id": "57d8987c5bd9",
+        "id": "22f8a976e598",
         "category": "growth",
         "lang": "en",
-        "title": "He Helped Build Grok. Now He’s Betting Against the Labs.",
-        "summary": "When does it make sense for a startup to train its own AI model? Igor Babuschkin co-founded xAI with Elon Musk and helped build Grok.",
+        "title": "Datasette release notes to Markdown",
+        "summary": "Tool: Datasette release notes to Markdown Another deeply specific tool. Datasette's changelog is maintained as a changelog.rst file , but I like to publish those release notes in parallel as Markdown through GitHub's \"releases\" feature.",
         "needsSummary": true,
         "readMore": null,
-        "url": "https://www.youtube.com/watch?v=78uR65ljtUU",
-        "publishedAt": "2026-12-02T17:45:54+00:00",
+        "url": "https://simonwillison.net/2026/Dec/7/datasette-release-notes/",
+        "publishedAt": "2026-12-07T02:22:36+00:00",
         "subtopics": [
-          "AI & smart tools",
-          "Entrepreneurship"
+          "AI & smart tools"
         ],
         "sources": [
           {
-            "name": "Y Combinator",
-            "url": "https://www.youtube.com/watch?v=78uR65ljtUU",
-            "publishedAt": "2026-12-02T17:45:54+00:00",
+            "name": "Simon Willison",
+            "url": "https://simonwillison.net/2026/Dec/7/datasette-release-notes/",
+            "publishedAt": "2026-12-07T02:22:36+00:00",
             "tier": 3
           }
         ],
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
-        "isNew": false,
-        "score": 3.606,
-        "firstSeen": "2026-12-03T06:08:10.822357+00:00",
-        "kind": "video",
-        "video": {
-          "id": "78uR65ljtUU",
-          "thumbUrl": "https://i4.ytimg.com/vi/78uR65ljtUU/hqdefault.jpg",
-          "duration": null,
-          "watchUrl": "https://www.youtube.com/watch?v=78uR65ljtUU",
-          "channel": "Y Combinator"
-        }
+        "isNew": true,
+        "score": 3.631,
+        "firstSeen": "2026-12-09T19:54:29.833271+00:00",
+        "kind": "article"
       },
       {
         "id": "aff1aa6f3416",
@@ -3211,7 +3146,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.502,
+        "score": 3.487,
         "firstSeen": "2026-12-05T00:35:25.315067+00:00",
         "kind": "video",
         "video": {
@@ -3247,7 +3182,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.494,
+        "score": 3.479,
         "firstSeen": "2026-12-05T00:35:25.315067+00:00",
         "kind": "video",
         "video": {
@@ -3255,6 +3190,42 @@
           "thumbUrl": "https://i4.ytimg.com/vi/O2NZbIlHUB4/hqdefault.jpg",
           "duration": null,
           "watchUrl": "https://www.youtube.com/watch?v=O2NZbIlHUB4",
+          "channel": "Y Combinator"
+        }
+      },
+      {
+        "id": "770fdcb15a4d",
+        "category": "growth",
+        "lang": "en",
+        "title": "Startup School Europe 2027!",
+        "summary": "Startup School is coming to the UK! Hear from Paul Graham, Garry Tan, and founders like James Hawkins from PostHog, Philip Johnston from Starcloud, and Hiroki Takeuchi from GoCardless.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.youtube.com/shorts/8gOkTwEHTP8",
+        "publishedAt": "2026-11-25T17:19:05+00:00",
+        "subtopics": [
+          "Entrepreneurship"
+        ],
+        "sources": [
+          {
+            "name": "Y Combinator",
+            "url": "https://www.youtube.com/shorts/8gOkTwEHTP8",
+            "publishedAt": "2026-11-25T17:19:05+00:00",
+            "tier": 3
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": false,
+        "score": 3.308,
+        "firstSeen": "2026-11-25T17:44:48.092040+00:00",
+        "kind": "video",
+        "video": {
+          "id": "8gOkTwEHTP8",
+          "thumbUrl": "https://i1.ytimg.com/vi/8gOkTwEHTP8/hqdefault.jpg",
+          "duration": null,
+          "watchUrl": "https://www.youtube.com/watch?v=8gOkTwEHTP8",
           "channel": "Y Combinator"
         }
       },
@@ -3283,103 +3254,38 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.4,
+        "score": 3.201,
         "firstSeen": "2026-12-05T23:47:26.865743+00:00",
         "kind": "article"
       },
       {
-        "id": "8b9275e53cda",
+        "id": "e515b2b40b59",
         "category": "growth",
         "lang": "en",
-        "title": "The Download: Air-breathing satellites and AI’s drug industry takeover",
-        "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Air-breathing engines are in a race for the lowest Earth orbits An international race is on for dominion over very low…",
+        "title": "Fraud prevention as a catalyst for growth",
+        "summary": "At financing platform Fundwell, the organization wanted to go beyond lending to build a full suite of digital and financial tools that could help businesses manage money more efficiently. It was struggling to scale, however.",
         "needsSummary": true,
         "readMore": null,
-        "url": "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/",
-        "publishedAt": "2026-12-04T13:10:00+00:00",
+        "url": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/",
+        "publishedAt": "2026-12-09T14:22:13+00:00",
         "subtopics": [
-          "AI & smart tools"
+          "Productivity & systems"
         ],
         "sources": [
           {
             "name": "MIT Technology Review",
-            "url": "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/",
-            "publishedAt": "2026-12-04T13:10:00+00:00",
+            "url": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/",
+            "publishedAt": "2026-12-09T14:22:13+00:00",
             "tier": 2
           }
         ],
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
-        "isNew": false,
-        "score": 3.384,
-        "firstSeen": "2026-12-05T00:35:25.315067+00:00",
+        "isNew": true,
+        "score": 3.094,
+        "firstSeen": "2026-12-09T19:54:29.833271+00:00",
         "kind": "article"
-      },
-      {
-        "id": "003f07a49caa",
-        "category": "growth",
-        "lang": "en",
-        "title": "Here’s how AI is hijacking the drug industry from the inside",
-        "summary": "In the film Captain Phillips with Tom Hanks, a hungry-looking pirate boards a cargo ship and delivers the memorable, and menacing, line: “I am the captain now.” Lately, Anthropic, the frontier AI lab that went public in history’s largest stock offering,…",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
-        "publishedAt": "2026-12-04T10:00:00+00:00",
-        "subtopics": [
-          "AI & smart tools"
-        ],
-        "sources": [
-          {
-            "name": "MIT Technology Review",
-            "url": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
-            "publishedAt": "2026-12-04T10:00:00+00:00",
-            "tier": 2
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 3.357,
-        "firstSeen": "2026-12-05T00:35:25.315067+00:00",
-        "kind": "article"
-      },
-      {
-        "id": "770fdcb15a4d",
-        "category": "growth",
-        "lang": "en",
-        "title": "Startup School Europe 2027!",
-        "summary": "Startup School is coming to the UK! Hear from Paul Graham, Garry Tan, and founders like James Hawkins from PostHog, Philip Johnston from Starcloud, and Hiroki Takeuchi from GoCardless.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.youtube.com/shorts/8gOkTwEHTP8",
-        "publishedAt": "2026-11-25T17:19:05+00:00",
-        "subtopics": [
-          "Entrepreneurship"
-        ],
-        "sources": [
-          {
-            "name": "Y Combinator",
-            "url": "https://www.youtube.com/shorts/8gOkTwEHTP8",
-            "publishedAt": "2026-11-25T17:19:05+00:00",
-            "tier": 3
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 3.32,
-        "firstSeen": "2026-11-25T17:44:48.092040+00:00",
-        "kind": "video",
-        "video": {
-          "id": "8gOkTwEHTP8",
-          "thumbUrl": "https://i1.ytimg.com/vi/8gOkTwEHTP8/hqdefault.jpg",
-          "duration": null,
-          "watchUrl": "https://www.youtube.com/watch?v=8gOkTwEHTP8",
-          "channel": "Y Combinator"
-        }
       },
       {
         "id": "c7f27c3cd858",
@@ -3407,7 +3313,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.253,
+        "score": 3.087,
         "firstSeen": "2026-12-05T15:09:25.966246+00:00",
         "kind": "article"
       },
@@ -3436,7 +3342,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.185,
+        "score": 3.034,
         "firstSeen": "2026-12-05T00:35:25.315067+00:00",
         "kind": "article"
       },
@@ -3465,7 +3371,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.135,
+        "score": 2.995,
         "firstSeen": "2026-12-05T00:35:25.315067+00:00",
         "kind": "article"
       },
@@ -3494,7 +3400,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 2.862,
+        "score": 2.782,
         "firstSeen": "2026-12-03T06:08:10.822357+00:00",
         "kind": "article"
       },
@@ -3525,7 +3431,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 2.785,
+        "score": 2.768,
         "firstSeen": "2026-12-08T17:36:12.946601+00:00",
         "kind": "article"
       },
@@ -3554,7 +3460,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 2.656,
+        "score": 2.641,
         "firstSeen": "2026-12-03T06:08:10.822357+00:00",
         "kind": "article"
       },
@@ -3584,7 +3490,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 2.625,
+        "score": 2.611,
         "firstSeen": "2026-12-02T01:05:02.818586+00:00",
         "kind": "article"
       },
@@ -3613,7 +3519,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 2.618,
+        "score": 2.604,
         "firstSeen": "2026-12-02T01:05:02.818586+00:00",
         "kind": "article"
       },
@@ -3643,37 +3549,8 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 2.5,
+        "score": 2.488,
         "firstSeen": "2026-11-24T16:54:51.322543+00:00",
-        "kind": "article"
-      },
-      {
-        "id": "5e198fff68c7",
-        "category": "growth",
-        "lang": "en",
-        "title": "Bing Gordon: Learning From Bezos, Jobs, and Spielberg",
-        "summary": "Bing Gordon is the former Chief Creative Officer of Electronic Arts, Amazon board member, and a partner at Kleiner Perkins. He served on Amazon’s board for more than a decade, a seat he earned after giving Jeff Bezos five ideas.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://fs.blog/knowledge-project-podcast/bing-gordon/",
-        "publishedAt": "2026-11-19T10:55:00+00:00",
-        "subtopics": [
-          "Relationships"
-        ],
-        "sources": [
-          {
-            "name": "Farnam Street",
-            "url": "https://fs.blog/knowledge-project-podcast/bing-gordon/",
-            "publishedAt": "2026-11-19T10:55:00+00:00",
-            "tier": 3
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 2.421,
-        "firstSeen": "2026-11-19T15:10:34.976582+00:00",
         "kind": "article"
       }
     ]
@@ -3712,7 +3589,7 @@
     {
       "id": "tagesschau-wirtschaft",
       "ok": true,
-      "items": 24,
+      "items": 33,
       "error": null
     },
     {
@@ -3813,9 +3690,9 @@
     },
     {
       "id": "behavioral-scientist",
-      "ok": false,
-      "items": 0,
-      "error": "HTTPError: HTTP Error 403: Forbidden"
+      "ok": true,
+      "items": 10,
+      "error": null
     },
     {
       "id": "onefutureuseful",
@@ -3855,9 +3732,9 @@
     }
   ],
   "filteredOut": {
-    "football": 60,
-    "news": 55,
-    "medical": 10,
-    "growth": 42
+    "football": 59,
+    "news": 58,
+    "medical": 14,
+    "growth": 39
   }
 }
