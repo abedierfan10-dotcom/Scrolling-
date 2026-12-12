@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T00:04:41.406392+00:00",
+  "generatedAt": "2026-12-12T21:29:50.364521+00:00",
   "windowsDays": {
     "football": 3,
     "news": 7,
@@ -9,15 +9,15 @@
   "tabs": {
     "football": [
       {
-        "id": "d8c1239ae348",
+        "id": "c0d98a2d1cdb",
         "category": "football",
         "lang": "en",
-        "title": "Champions League review: Mbappé magic, Turkish theatrics and Bayern’s catastrophe",
-        "summary": "Raphinha was the difference for a shorthanded Barcelona against Manchester City, while Porto ended a 57-year wait with their win at Anfield A chastening week for the Premier League with no victories and three defeats. Reminders aplenty that La Liga’s giants…",
+        "title": "European football: López and Jesus star as Barcelona hit Malaga for six",
+        "summary": "Dortmund’s Veerman sets up four in win over Augsburg PSG win Paris derby 2-0 to extend Ligue 1 lead Fermín López and Gabriel Jesus struck twice each as Barcelona thrashed Málaga 6-0 to move 11 points clear at the top of La Liga. Raphinha and Karim Adeyemi…",
         "needsSummary": true,
         "readMore": null,
-        "url": "https://www.theguardian.com/football/2026/dec/10/champions-league-review-kylian-mbappe-real-madrid-bayern-munich-porto-liverpool",
-        "publishedAt": "2026-12-10T14:30:29+00:00",
+        "url": "https://www.theguardian.com/football/2026/dec/12/european-football-borussia-dortmund-barcelona-psg",
+        "publishedAt": "2026-12-12T20:11:47+00:00",
         "subtopics": [
           "Barcelona",
           "La Liga",
@@ -26,8 +26,44 @@
         "sources": [
           {
             "name": "The Guardian",
-            "url": "https://www.theguardian.com/football/2026/dec/10/champions-league-review-kylian-mbappe-real-madrid-bayern-munich-porto-liverpool",
-            "publishedAt": "2026-12-10T14:30:29+00:00",
+            "url": "https://www.theguardian.com/football/2026/dec/12/european-football-borussia-dortmund-barcelona-psg",
+            "publishedAt": "2026-12-12T20:11:47+00:00",
+            "tier": 2
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": true,
+        "score": 16.868,
+        "firstSeen": "2026-12-12T21:29:50.364521+00:00"
+      },
+      {
+        "id": "e1098a4af2c1",
+        "category": "football",
+        "lang": "en",
+        "title": "Jesus scores double as Barcelona put six past Malaga",
+        "summary": "Fermin Lopez and Gabriel Jesus both score twice as Barcelona demolish bottom club Malaga to go 11 points clear at the top of La Liga.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.bbc.co.uk/sport/football/videos/c38x0n7d09glo?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-12T20:42:26+00:00",
+        "subtopics": [
+          "Barcelona",
+          "La Liga",
+          "Results"
+        ],
+        "sources": [
+          {
+            "name": "BBC Sport",
+            "url": "https://www.bbc.co.uk/sport/football/videos/c38x0n7d09glo?at_medium=RSS&at_campaign=rss",
+            "publishedAt": "2026-12-12T20:42:26+00:00",
+            "tier": 2
+          },
+          {
+            "name": "Sky Sports",
+            "url": "https://www.skysports.com/football/live-blog/11095/13575723/european-football-news-and-transfers-barcelona-real-madrid-psg-bayern-munich-latest-and-more",
+            "publishedAt": "2026-12-12T20:00:00+00:00",
             "tier": 2
           }
         ],
@@ -35,39 +71,94 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 11.935,
-        "firstSeen": "2026-12-10T21:54:52.617841+00:00"
+        "score": 16.219,
+        "firstSeen": "2026-10-10T21:05:58.317689+00:00"
       },
       {
-        "id": "31d8619121c2",
+        "id": "201f6063f356",
         "category": "football",
         "lang": "en",
-        "title": "Unai Emery hands Aston Villa major boost by signing new contract to 2031",
-        "summary": "Villa move to renew deal after interest from other clubs Emery is second-longest serving in Premier League Unai Emery has given Aston Villa a major boost by signing a new contract until 2031. Villa have made Emery’s future a priority since the summer and the…",
+        "title": "Is teenage superstar Lamine Yamal at risk of burnout?",
+        "summary": "Barcelona and Spain have a generational talent in Lamine Yamal, but a growing list of fitness problems and a huge workload are raising questions about how carefully his career is being managed.",
         "needsSummary": true,
         "readMore": null,
-        "url": "https://www.theguardian.com/football/2026/dec/10/unai-emery-hands-aston-villa-major-boost-by-signing-new-contract-to-2031",
-        "publishedAt": "2026-12-10T10:32:00+00:00",
+        "url": "https://www.bbc.co.uk/sport/football/articles/cw33gygd82nyo?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-12T08:31:45+00:00",
         "subtopics": [
-          "Barcelona",
-          "Champions League",
-          "Transfers"
+          "Barcelona"
+        ],
+        "sources": [
+          {
+            "name": "BBC Sport",
+            "url": "https://www.bbc.co.uk/sport/football/articles/cw33gygd82nyo?at_medium=RSS&at_campaign=rss",
+            "publishedAt": "2026-12-12T08:31:45+00:00",
+            "tier": 2
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": true,
+        "score": 11.412,
+        "firstSeen": "2026-12-12T21:29:50.364521+00:00"
+      },
+      {
+        "id": "be209ddf3a5c",
+        "category": "football",
+        "lang": "en",
+        "title": "England to follow Tuchel template at Women’s World Cup base in Brazil",
+        "summary": "Lionessess squad will fly out to games from single venue Camp close to Rio de Janeiro identified as first preference England Women will follow the travel blueprint of Thomas Tuchel’s 2026 World Cup campaign by basing themselves at a single venue throughout…",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.theguardian.com/football/2026/dec/12/sarina-wiegman-england-follow-thomas-tuchel-template-womens-world-cup-base-brazil",
+        "publishedAt": "2026-12-12T16:23:43+00:00",
+        "subtopics": [
+          "World Cup",
+          "Results"
         ],
         "sources": [
           {
             "name": "The Guardian",
-            "url": "https://www.theguardian.com/football/2026/dec/10/unai-emery-hands-aston-villa-major-boost-by-signing-new-contract-to-2031",
-            "publishedAt": "2026-12-10T10:32:00+00:00",
+            "url": "https://www.theguardian.com/football/2026/dec/12/sarina-wiegman-england-follow-thomas-tuchel-template-womens-world-cup-base-brazil",
+            "publishedAt": "2026-12-12T16:23:43+00:00",
             "tier": 2
           }
         ],
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
-        "isNew": false,
-        "score": 11.815,
-        "firstSeen": "2026-12-10T21:54:52.617841+00:00",
-        "transfer": "RUMOUR"
+        "isNew": true,
+        "score": 9.013,
+        "firstSeen": "2026-12-12T21:29:50.364521+00:00"
+      },
+      {
+        "id": "655037db6e0d",
+        "category": "football",
+        "lang": "en",
+        "title": "Tottenham boost European hopes with narrow win over Charlton",
+        "summary": "Tottenham moved level on points with London City Lionesses in the Champions League qualification spots with a needlessly narrow home win over Women's Super League bottom side Charlton.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.bbc.co.uk/sport/football/videos/cmwy8j40x5ljo?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-12T06:21:26+00:00",
+        "subtopics": [
+          "Champions League",
+          "Results"
+        ],
+        "sources": [
+          {
+            "name": "BBC Sport",
+            "url": "https://www.bbc.co.uk/sport/football/videos/cmwy8j40x5ljo?at_medium=RSS&at_campaign=rss",
+            "publishedAt": "2026-12-12T06:21:26+00:00",
+            "tier": 2
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": true,
+        "score": 8.773,
+        "firstSeen": "2026-12-12T21:29:50.364521+00:00"
       },
       {
         "id": "805e8fa049b0",
@@ -94,9 +185,38 @@
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
-        "isNew": true,
-        "score": 9.361,
+        "isNew": false,
+        "score": 7.86,
         "firstSeen": "2026-12-12T00:04:41.406392+00:00"
+      },
+      {
+        "id": "686d448056fe",
+        "category": "football",
+        "lang": "en",
+        "title": "Ipswich drop into relegation zone as Newcastle ease to victory",
+        "summary": "Matias Fernandez-Pardo scores his first Premier League goals for Newcastle as the away side ease past Ipswich Town 3-0 at Portman Road - a defeat which sees Ipswich drop into the Premier League relegation zone.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.bbc.co.uk/sport/football/videos/cvx2x6drwgd4o?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-12T19:59:32+00:00",
+        "subtopics": [
+          "Premier League",
+          "Results"
+        ],
+        "sources": [
+          {
+            "name": "BBC Sport",
+            "url": "https://www.bbc.co.uk/sport/football/videos/cvx2x6drwgd4o?at_medium=RSS&at_campaign=rss",
+            "publishedAt": "2026-12-12T19:59:32+00:00",
+            "tier": 2
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": true,
+        "score": 7.847,
+        "firstSeen": "2026-12-12T21:29:50.364521+00:00"
       },
       {
         "id": "52111842f4c6",
@@ -123,97 +243,236 @@
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
-        "isNew": true,
-        "score": 8.908,
-        "firstSeen": "2026-12-12T00:04:41.406392+00:00"
-      },
-      {
-        "id": "e978635f9142",
-        "category": "football",
-        "lang": "en",
-        "title": "BBC Women's Football Weekly",
-        "summary": "Ellen White and Ben Haines react to the Brazil 2027 World Cup draw!",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.bbc.co.uk/sounds/play/p0pstq9r?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-11T22:08:00+00:00",
-        "subtopics": [
-          "World Cup",
-          "Results"
-        ],
-        "sources": [
-          {
-            "name": "BBC Sport",
-            "url": "https://www.bbc.co.uk/sounds/play/p0pstq9r?at_medium=RSS&at_campaign=rss",
-            "publishedAt": "2026-12-11T22:08:00+00:00",
-            "tier": 2
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": true,
-        "score": 7.804,
-        "firstSeen": "2026-12-12T00:04:41.406392+00:00"
-      },
-      {
-        "id": "890b06699bac",
-        "category": "football",
-        "lang": "en",
-        "title": "Fox loses World Cup rights amid Netflix deal reports",
-        "summary": "US broadcaster Fox loses the rights to show the next two men's World Cups amid reports Fifa agrees a deal with streaming service Netflix.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.bbc.co.uk/sport/football/articles/cw30g4lge94lo?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-11T21:20:47+00:00",
-        "subtopics": [
-          "World Cup",
-          "Results"
-        ],
-        "sources": [
-          {
-            "name": "BBC Sport",
-            "url": "https://www.bbc.co.uk/sport/football/articles/cw30g4lge94lo?at_medium=RSS&at_campaign=rss",
-            "publishedAt": "2026-12-11T21:20:47+00:00",
-            "tier": 2
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
         "isNew": false,
-        "score": 7.729,
-        "firstSeen": "2026-12-11T22:48:44.107954+00:00"
+        "score": 7.645,
+        "firstSeen": "2026-12-12T00:04:41.406392+00:00"
       },
       {
-        "id": "dc309d65b6c0",
+        "id": "4287670019d0",
         "category": "football",
         "lang": "en",
-        "title": "Enzo Maresca relishing Chelsea reunion after ‘divorce’ and happy despite City strife",
-        "summary": "Manager is content with Manchester City life and the hierarchy as he prepares to face club he left acrimoniously Enzo Maresca would like to talk about his Chelsea exit but, as he explains, he cannot. The Italian’s 18 months at Stamford Bridge earned him a…",
+        "title": "Newcastle hit three inside TEN minutes to claim victory over Ipswich",
+        "summary": "Abysmal defending inside the opening 10 minutes was all it took for Ipswich to fall to a 3-0 defeat to Newcastle as they dropped into the Premier League relegation zone.",
         "needsSummary": true,
         "readMore": null,
-        "url": "https://www.theguardian.com/football/2026/dec/11/enzo-maresca-chelsea-reunion-manchester-city-no-regrets",
-        "publishedAt": "2026-12-11T20:00:14+00:00",
+        "url": "https://www.skysports.com/watch/video/13623100/ipswich-0-3-newcastle-premier-league-highlights",
+        "publishedAt": "2026-12-12T17:12:00+00:00",
         "subtopics": [
-          "World Cup",
-          "Europa League",
-          "Upcoming"
+          "Premier League",
+          "Results"
+        ],
+        "sources": [
+          {
+            "name": "Sky Sports",
+            "url": "https://www.skysports.com/watch/video/13623100/ipswich-0-3-newcastle-premier-league-highlights",
+            "publishedAt": "2026-12-12T17:12:00+00:00",
+            "tier": 2
+          },
+          {
+            "name": "Sky Sports",
+            "url": "https://www.skysports.com/football/ipswich-town-vs-newcastle-united/report/559590",
+            "publishedAt": "2026-12-12T17:00:00+00:00",
+            "tier": 2
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": true,
+        "score": 7.584,
+        "firstSeen": "2026-12-12T21:29:50.364521+00:00"
+      },
+      {
+        "id": "8523878c452b",
+        "category": "football",
+        "lang": "en",
+        "title": "Anthony and Lewis-Potter catch Fulham cold to fire Brentford dreams",
+        "summary": "Brentford’s climb continues. Exponential growth via practical problem solving is proving highly effective while soap operas and dysfunction are played out elsewhere.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.theguardian.com/football/2026/dec/12/fulham-brentford-premier-league-match-report",
+        "publishedAt": "2026-12-12T17:10:08+00:00",
+        "subtopics": [
+          "Champions League",
+          "Results"
         ],
         "sources": [
           {
             "name": "The Guardian",
-            "url": "https://www.theguardian.com/football/2026/dec/11/enzo-maresca-chelsea-reunion-manchester-city-no-regrets",
-            "publishedAt": "2026-12-11T20:00:14+00:00",
+            "url": "https://www.theguardian.com/football/2026/dec/12/fulham-brentford-premier-league-match-report",
+            "publishedAt": "2026-12-12T17:10:08+00:00",
             "tier": 2
           }
         ],
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
-        "isNew": false,
-        "score": 7.104,
-        "firstSeen": "2026-12-11T22:48:44.107954+00:00"
+        "isNew": true,
+        "score": 7.581,
+        "firstSeen": "2026-12-12T21:29:50.364521+00:00"
+      },
+      {
+        "id": "d934dff40d04",
+        "category": "football",
+        "lang": "en",
+        "title": "Man City draw with Chelsea in six-goal thriller after late own goal",
+        "summary": "An own goal from Levi Colwill six minutes from time helps Manchester City secure a 3-3 draw against Chelsea in the Premier League, in an eventful and contentious match at Etihad Stadium.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.bbc.co.uk/sport/football/videos/ck1ewq93n71zo?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-12T21:01:48+00:00",
+        "subtopics": [
+          "Premier League",
+          "Results"
+        ],
+        "sources": [
+          {
+            "name": "BBC Sport",
+            "url": "https://www.bbc.co.uk/sport/football/videos/ck1ewq93n71zo?at_medium=RSS&at_campaign=rss",
+            "publishedAt": "2026-12-12T21:01:48+00:00",
+            "tier": 2
+          },
+          {
+            "name": "Sky Sports",
+            "url": "https://www.skysports.com/watch/video/13623201/manchester-city-3-3-chelsea-premier-league-highlights",
+            "publishedAt": "2026-12-12T20:02:00+00:00",
+            "tier": 2
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": true,
+        "score": 7.252,
+        "firstSeen": "2026-12-12T21:29:50.364521+00:00"
+      },
+      {
+        "id": "656c385ffc3e",
+        "category": "football",
+        "lang": "en",
+        "title": "Liverpool frustrated by Leeds in goalless draw at Anfield",
+        "summary": "There were boos from sections of the Anfield crowd as Liverpool drew 0-0 with Leeds and extended their winless streak in all competitions to three matches.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.bbc.co.uk/sport/football/videos/c9gkl02n066zo?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-12T19:59:25+00:00",
+        "subtopics": [
+          "Premier League",
+          "Results"
+        ],
+        "sources": [
+          {
+            "name": "BBC Sport",
+            "url": "https://www.bbc.co.uk/sport/football/videos/c9gkl02n066zo?at_medium=RSS&at_campaign=rss",
+            "publishedAt": "2026-12-12T19:59:25+00:00",
+            "tier": 2
+          },
+          {
+            "name": "Sky Sports",
+            "url": "https://www.skysports.com/football/liverpool-vs-leeds-united/report/559591",
+            "publishedAt": "2026-12-12T17:25:00+00:00",
+            "tier": 2
+          },
+          {
+            "name": "Sky Sports",
+            "url": "https://www.skysports.com/watch/video/13623103/liverpool-0-0-leeds-united-premier-league-highlights",
+            "publishedAt": "2026-12-12T17:14:00+00:00",
+            "tier": 2
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": true,
+        "score": 7.147,
+        "firstSeen": "2026-12-12T21:29:50.364521+00:00"
+      },
+      {
+        "id": "f82cfdbb6348",
+        "category": "football",
+        "lang": "en",
+        "title": "Brentford move into top four after comfortable win against Fulham",
+        "summary": "Jaidon Anthony and Keane Lewis-Potter score early to guide Brentford to a comfortable 2-0 win at local rivals Fulham - a victory which moves the away side into the top four of the Premier League.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.bbc.co.uk/sport/football/videos/c3n0lwzrze90o?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-12T19:59:28+00:00",
+        "subtopics": [
+          "Premier League",
+          "Results"
+        ],
+        "sources": [
+          {
+            "name": "BBC Sport",
+            "url": "https://www.bbc.co.uk/sport/football/videos/c3n0lwzrze90o?at_medium=RSS&at_campaign=rss",
+            "publishedAt": "2026-12-12T19:59:28+00:00",
+            "tier": 2
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": true,
+        "score": 6.347,
+        "firstSeen": "2026-12-12T21:29:50.364521+00:00"
+      },
+      {
+        "id": "99d107c72dc1",
+        "category": "football",
+        "lang": "en",
+        "title": "Liverpool's goalscoring problems prove costly for Iraola",
+        "summary": "Liverpool failed to score at Anfield for the fourth time in the Premier League this season in the draw with Leeds. Do they have a goal problem?",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.bbc.co.uk/sport/football/articles/cx5y102nv08ro?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-12T19:03:24+00:00",
+        "subtopics": [
+          "Premier League",
+          "Results"
+        ],
+        "sources": [
+          {
+            "name": "BBC Sport",
+            "url": "https://www.bbc.co.uk/sport/football/articles/cx5y102nv08ro?at_medium=RSS&at_campaign=rss",
+            "publishedAt": "2026-12-12T19:03:24+00:00",
+            "tier": 2
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": true,
+        "score": 6.256,
+        "firstSeen": "2026-12-12T21:29:50.364521+00:00"
+      },
+      {
+        "id": "8e7f877ac262",
+        "category": "football",
+        "lang": "en",
+        "title": "Early goals see Brentford beat persistent Fulham",
+        "summary": "Highlights from the Premier League match between Fulham and Brentford.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.skysports.com/watch/video/13623090/fulham-0-2-brentford-premier-league-highlights",
+        "publishedAt": "2026-12-12T17:15:00+00:00",
+        "subtopics": [
+          "Premier League",
+          "Results"
+        ],
+        "sources": [
+          {
+            "name": "Sky Sports",
+            "url": "https://www.skysports.com/watch/video/13623090/fulham-0-2-brentford-premier-league-highlights",
+            "publishedAt": "2026-12-12T17:15:00+00:00",
+            "tier": 2
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": true,
+        "score": 6.089,
+        "firstSeen": "2026-12-12T21:29:50.364521+00:00"
       },
       {
         "id": "c6131c3d849d",
@@ -241,7 +500,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.943,
+        "score": 5.924,
         "firstSeen": "2026-12-11T22:48:44.107954+00:00"
       },
       {
@@ -271,7 +530,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.912,
+        "score": 5.434,
         "firstSeen": "2026-12-10T21:54:52.617841+00:00"
       },
       {
@@ -300,57 +559,29 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.566,
+        "score": 5.269,
         "firstSeen": "2026-12-10T21:54:52.617841+00:00"
       },
       {
-        "id": "0574c9e9f6aa",
+        "id": "ecee211e1d1e",
         "category": "football",
         "lang": "en",
-        "title": "Coventry to file report over Man Utd delay",
-        "summary": "Coventry intend to submit a report to the Premier League over the delayed kick-off in last Saturday's match against Manchester United.",
+        "title": "‘I’ll never stop trying’: Eric Dier on playing for England, Harry Kane and his future as a manager",
+        "summary": "The defender on life in France, at Bayern, his hopes of winning a 50th cap and coaching Monaco’s youth team By Get French Football News Eric Dier has fond memories of the only time he has played in England since leaving Tottenham in 2024 . It was for Bayern…",
         "needsSummary": true,
         "readMore": null,
-        "url": "https://www.bbc.co.uk/sport/football/articles/cmn80q0dw93lo?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-11T15:59:58+00:00",
+        "url": "https://www.theguardian.com/football/2026/dec/10/eric-dier-england-management-harry-kane-france-bayern-munich-coaching-monaco",
+        "publishedAt": "2026-12-10T08:00:23+00:00",
         "subtopics": [
-          "Premier League",
+          "Champions League",
+          "Bundesliga",
           "Upcoming"
         ],
         "sources": [
           {
-            "name": "BBC Sport",
-            "url": "https://www.bbc.co.uk/sport/football/articles/cmn80q0dw93lo?at_medium=RSS&at_campaign=rss",
-            "publishedAt": "2026-12-11T15:59:58+00:00",
-            "tier": 2
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 5.266,
-        "firstSeen": "2026-12-11T22:48:44.107954+00:00"
-      },
-      {
-        "id": "e128faa80be7",
-        "category": "football",
-        "lang": "en",
-        "title": "Premier League: 10 things to look out for this weekend",
-        "summary": "Andoni Iraola is searching for Liverpool’s spark, Newcastle are at a crossroads and Sunderland want revenge on Forest In previous years Fulham could rely on Harry Wilson to take down Brentford. But Wilson left last summer and Álvaro Arbeloa is counting on…",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.theguardian.com/football/2026/dec/11/premier-league-10-things-to-look-out-for-this-weekend",
-        "publishedAt": "2026-12-11T00:01:41+00:00",
-        "subtopics": [
-          "Premier League",
-          "Results"
-        ],
-        "sources": [
-          {
             "name": "The Guardian",
-            "url": "https://www.theguardian.com/football/2026/dec/11/premier-league-10-things-to-look-out-for-this-weekend",
-            "publishedAt": "2026-12-11T00:01:41+00:00",
+            "url": "https://www.theguardian.com/football/2026/dec/10/eric-dier-england-management-harry-kane-france-bayern-munich-coaching-monaco",
+            "publishedAt": "2026-12-10T08:00:23+00:00",
             "tier": 2
           }
         ],
@@ -358,38 +589,8 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 4.802,
-        "firstSeen": "2026-12-11T22:48:44.107954+00:00"
-      },
-      {
-        "id": "3b223be8e9a4",
-        "category": "football",
-        "lang": "en",
-        "title": "Hürzeler admits Brighton ‘threw the win away’ after Diop double rescues Monaco",
-        "summary": "“Our time is now,” was the message that greeted the Brighton supporters on giant screens as they arrived for a top-of-the table encounter. The pre-match video featured a fired-up Fatboy Slim speaking over a stirring montage that climaxed with the artist also…",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.theguardian.com/football/2026/dec/10/brighton-monaco-conference-league-match-report",
-        "publishedAt": "2026-12-10T22:13:24+00:00",
-        "subtopics": [
-          "Premier League",
-          "Europa League",
-          "Results"
-        ],
-        "sources": [
-          {
-            "name": "The Guardian",
-            "url": "https://www.theguardian.com/football/2026/dec/10/brighton-monaco-conference-league-match-report",
-            "publishedAt": "2026-12-10T22:13:24+00:00",
-            "tier": 2
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 4.722,
-        "firstSeen": "2026-12-10T23:42:14.474744+00:00"
+        "score": 4.855,
+        "firstSeen": "2026-12-10T21:54:52.617841+00:00"
       },
       {
         "id": "8b311de051a1",
@@ -417,7 +618,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 4.357,
+        "score": 3.908,
         "firstSeen": "2026-12-10T21:54:52.617841+00:00",
         "transfer": "RUMOUR"
       },
@@ -447,11 +648,262 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 4.041,
+        "score": 3.495,
         "firstSeen": "2026-12-10T21:54:52.617841+00:00"
       }
     ],
     "news": [
+      {
+        "id": "515bb671078e",
+        "category": "news",
+        "lang": "de",
+        "title": "Der Stuhl des Kanzlers wackelt nach der Abstimmung in Sachsen-Anhalt",
+        "summary": "Es verändert sich gerade etwas in der Stimmung bei der CDU. Nach der Ministerpräsidentenwahl in Sachsen-Anhalt meinen viele, dass die Union mit Merz als Kanzler nicht mehr gut beraten ist.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.tagesschau.de/inland/innenpolitik/kanzler-merz-rueckhalt-cdu-csu-spd-100.html",
+        "publishedAt": "2026-12-12T12:10:28+00:00",
+        "subtopics": [
+          "Germany",
+          "Government"
+        ],
+        "sources": [
+          {
+            "name": "Tagesschau",
+            "url": "https://www.tagesschau.de/inland/innenpolitik/kanzler-merz-rueckhalt-cdu-csu-spd-100.html",
+            "publishedAt": "2026-12-12T12:10:28+00:00",
+            "tier": 1
+          },
+          {
+            "name": "Tagesschau",
+            "url": "https://www.tagesschau.de/inland/innenpolitik/kanzler-merz-rueckhalt-cdu-csu-spd-100.html",
+            "publishedAt": "2026-12-12T12:10:28+00:00",
+            "tier": 1
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": true,
+        "score": 7.611,
+        "firstSeen": "2026-12-12T21:29:50.364521+00:00"
+      },
+      {
+        "id": "6d94a60a3bb0",
+        "category": "news",
+        "lang": "de",
+        "title": "Rund 25.000 Menschen bei Demo gegen AfD in Hamburger Innenstadt",
+        "summary": "In Hamburg sind am Samstag Tausende Menschen gegen Rechtsextremismus auf die Straße gegangen. Aufgerufen hatte die Initiative \"Zeit zum Handeln\".",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.ndr.de/nachrichten/hamburg/mehr-als-20000-menschen-bei-demo-gegen-afd-in-hamburger-innenstadt,anti-afd-demo-126.html",
+        "publishedAt": "2026-12-12T19:24:36+00:00",
+        "subtopics": [
+          "Hamburg",
+          "Elections"
+        ],
+        "sources": [
+          {
+            "name": "NDR",
+            "url": "https://www.ndr.de/nachrichten/hamburg/mehr-als-20000-menschen-bei-demo-gegen-afd-in-hamburger-innenstadt,anti-afd-demo-126.html",
+            "publishedAt": "2026-12-12T19:24:36+00:00",
+            "tier": 1
+          },
+          {
+            "name": "NDR",
+            "url": "https://www.ndr.de/fernsehen/sendungen/hamburg_journal/ueber-20000-menschen-bei-demo-gegen-afd,hamj-17390.html",
+            "publishedAt": "2026-12-12T19:07:35+00:00",
+            "tier": 1
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": true,
+        "score": 7.508,
+        "firstSeen": "2026-12-12T21:29:50.364521+00:00"
+      },
+      {
+        "id": "ba3260615e2b",
+        "category": "news",
+        "lang": "de",
+        "title": "Hamburgs Scientology-Kritikerin Ursula Caberta ist tot",
+        "summary": "Fast 20 Jahre war sie Hamburgs Sektenbeauftragte. Die Ex-Bürgerschaftsabgeordnete setzte sich für Aufklärung und kritisches Denken ein.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.ndr.de/fernsehen/sendungen/hamburg_journal/hamburgs-scientology-kritikerin-ursula-caberta-ist-tot,hamj-17396.html",
+        "publishedAt": "2026-12-12T19:15:09+00:00",
+        "subtopics": [
+          "Hamburg",
+          "Conflict"
+        ],
+        "sources": [
+          {
+            "name": "NDR",
+            "url": "https://www.ndr.de/fernsehen/sendungen/hamburg_journal/hamburgs-scientology-kritikerin-ursula-caberta-ist-tot,hamj-17396.html",
+            "publishedAt": "2026-12-12T19:15:09+00:00",
+            "tier": 1
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": true,
+        "score": 7.501,
+        "firstSeen": "2026-12-12T21:29:50.364521+00:00"
+      },
+      {
+        "id": "40d86b1e3689",
+        "category": "news",
+        "lang": "de",
+        "title": "Wandsbek ist erster Bezirk mit Kinder- und Jugendbeirat",
+        "summary": "Das Gremium soll jungen Menschen eine Stimme in der Bezirkspolitik geben und hat ein eigenes Budget von 30.000 Euro.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.ndr.de/fernsehen/sendungen/hamburg_journal/wandsbek-ist-erster-bezirk-mit-kinder-und-jugendbeirat,hamj-17392.html",
+        "publishedAt": "2026-12-12T19:12:30+00:00",
+        "subtopics": [
+          "Hamburg",
+          "Economy"
+        ],
+        "sources": [
+          {
+            "name": "NDR",
+            "url": "https://www.ndr.de/fernsehen/sendungen/hamburg_journal/wandsbek-ist-erster-bezirk-mit-kinder-und-jugendbeirat,hamj-17392.html",
+            "publishedAt": "2026-12-12T19:12:30+00:00",
+            "tier": 1
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": true,
+        "score": 7.5,
+        "firstSeen": "2026-12-12T21:29:50.364521+00:00"
+      },
+      {
+        "id": "ba34220bd76c",
+        "category": "news",
+        "lang": "de",
+        "title": "Ehemalige Hamburger Sektenbeauftragte Ursula Caberta ist tot",
+        "summary": "Wie die Familie bekannt gab, starb Caberta bereits am 1. Dezember im Alter von 76 Jahren.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.ndr.de/nachrichten/hamburg/ehemalige-hamburger-sektenbeauftragte-ursula-caberta-ist-tot,caberta-100.html",
+        "publishedAt": "2026-12-12T19:09:37+00:00",
+        "subtopics": [
+          "Hamburg",
+          "Conflict"
+        ],
+        "sources": [
+          {
+            "name": "NDR",
+            "url": "https://www.ndr.de/nachrichten/hamburg/ehemalige-hamburger-sektenbeauftragte-ursula-caberta-ist-tot,caberta-100.html",
+            "publishedAt": "2026-12-12T19:09:37+00:00",
+            "tier": 1
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": false,
+        "score": 7.497,
+        "firstSeen": "2026-12-11T22:48:44.107954+00:00"
+      },
+      {
+        "id": "16c09aeb2755",
+        "category": "news",
+        "lang": "de",
+        "title": "Mehr als 2,5 Millionen Euro: Vielen Dank für Ihre Spenden!",
+        "summary": "Beim großen Spendentag für \"Hand in Hand für Norddeutschland\" haben zahlreiche Prominente und NDR Mitarbeitende Spenden entgegengenommen.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.ndr.de/nachrichten/hamburg/mehr-als-25-millionen-euro-vielen-dank-fuer-ihre-spenden,ndr-hand-in-hand-fuer-norddeutschland-spendentag-in-hamburg-108.html",
+        "publishedAt": "2026-12-12T18:50:10+00:00",
+        "subtopics": [
+          "Hamburg",
+          "Markets"
+        ],
+        "sources": [
+          {
+            "name": "NDR",
+            "url": "https://www.ndr.de/nachrichten/hamburg/mehr-als-25-millionen-euro-vielen-dank-fuer-ihre-spenden,ndr-hand-in-hand-fuer-norddeutschland-spendentag-in-hamburg-108.html",
+            "publishedAt": "2026-12-12T18:50:10+00:00",
+            "tier": 1
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": false,
+        "score": 7.484,
+        "firstSeen": "2026-12-12T00:04:41.406392+00:00"
+      },
+      {
+        "id": "305f1e9a0b55",
+        "category": "news",
+        "lang": "de",
+        "title": "Was der digitale Euro bringen soll",
+        "summary": "Die EU hat beschlossen, den digitalen Euro im Jahr 2029 einzuführen. Für die Umsetzung ist die EZB zuständig, die schon in den Startlöchern sitzt.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.tagesschau.de/wirtschaft/finanzen/digitaler-euro-ezb-bezahlen-100.html",
+        "publishedAt": "2026-12-12T06:48:12+00:00",
+        "subtopics": [
+          "EU",
+          "Germany",
+          "Markets"
+        ],
+        "sources": [
+          {
+            "name": "Tagesschau",
+            "url": "https://www.tagesschau.de/wirtschaft/finanzen/digitaler-euro-ezb-bezahlen-100.html",
+            "publishedAt": "2026-12-12T06:48:12+00:00",
+            "tier": 1
+          },
+          {
+            "name": "Tagesschau",
+            "url": "https://www.tagesschau.de/wirtschaft/finanzen/digitaler-euro-ezb-bezahlen-100.html",
+            "publishedAt": "2026-12-12T06:48:12+00:00",
+            "tier": 1
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": true,
+        "score": 7.411,
+        "firstSeen": "2026-12-12T21:29:50.364521+00:00"
+      },
+      {
+        "id": "b53c28f21f50",
+        "category": "news",
+        "lang": "de",
+        "title": "Kaum Photovoltaik-Anlagen auf öffentlichen Gebäuden in Hamburg",
+        "summary": "Hamburg nutzt nur wenig Sonnenenergie von Dächern. Die CDU-Fraktion beklagt, dass der Stadt dadurch jährlich Millionen Euro entgehen.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.ndr.de/nachrichten/hamburg/kaum-photovoltaik-anlagen-auf-oeffentlichen-gebaeuden-in-hamburg,photovoltaik-196.html",
+        "publishedAt": "2026-12-12T11:11:04+00:00",
+        "subtopics": [
+          "Hamburg",
+          "Markets"
+        ],
+        "sources": [
+          {
+            "name": "NDR",
+            "url": "https://www.ndr.de/nachrichten/hamburg/kaum-photovoltaik-anlagen-auf-oeffentlichen-gebaeuden-in-hamburg,photovoltaik-196.html",
+            "publishedAt": "2026-12-12T11:11:04+00:00",
+            "tier": 1
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": true,
+        "score": 7.173,
+        "firstSeen": "2026-12-12T21:29:50.364521+00:00"
+      },
       {
         "id": "2c5d57c9db4c",
         "category": "news",
@@ -478,7 +930,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 7.781,
+        "score": 7.022,
         "firstSeen": "2026-12-11T22:48:44.107954+00:00"
       },
       {
@@ -514,37 +966,8 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 7.709,
+        "score": 6.969,
         "firstSeen": "2026-12-11T22:48:44.107954+00:00"
-      },
-      {
-        "id": "16c09aeb2755",
-        "category": "news",
-        "lang": "de",
-        "title": "Mehr als 2,5 Millionen Euro: Vielen Dank für Ihre Spenden!",
-        "summary": "Beim großen Spendentag für \"Hand in Hand für Norddeutschland\" haben zahlreiche Prominente und NDR Mitarbeitende Spenden entgegengenommen.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.ndr.de/nachrichten/hamburg/mehr-als-25-millionen-euro-vielen-dank-fuer-ihre-spenden,ndr-hand-in-hand-fuer-norddeutschland-spendentag-in-hamburg-108.html",
-        "publishedAt": "2026-12-11T23:50:59+00:00",
-        "subtopics": [
-          "Hamburg",
-          "Markets"
-        ],
-        "sources": [
-          {
-            "name": "NDR",
-            "url": "https://www.ndr.de/nachrichten/hamburg/mehr-als-25-millionen-euro-vielen-dank-fuer-ihre-spenden,ndr-hand-in-hand-fuer-norddeutschland-spendentag-in-hamburg-108.html",
-            "publishedAt": "2026-12-11T23:50:59+00:00",
-            "tier": 1
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": true,
-        "score": 7.59,
-        "firstSeen": "2026-12-12T00:04:41.406392+00:00"
       },
       {
         "id": "73e75f9b7a7d",
@@ -572,7 +995,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 7.574,
+        "score": 6.871,
         "firstSeen": "2026-12-11T22:48:44.107954+00:00"
       },
       {
@@ -607,7 +1030,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 7.557,
+        "score": 6.859,
         "firstSeen": "2026-12-11T22:48:44.107954+00:00"
       },
       {
@@ -636,19 +1059,13 @@
             "url": "https://www.tagesschau.de/inland/innenpolitik/bundestag-pflegereform-100.html",
             "publishedAt": "2026-12-11T11:27:09+00:00",
             "tier": 1
-          },
-          {
-            "name": "Tagesschau",
-            "url": "https://www.tagesschau.de/inland/innenpolitik/bundestag-pflegereform-100.html",
-            "publishedAt": "2026-12-11T11:27:09+00:00",
-            "tier": 1
           }
         ],
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 7.486,
+        "score": 6.808,
         "firstSeen": "2026-12-11T22:48:44.107954+00:00"
       },
       {
@@ -677,36 +1094,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 7.451,
-        "firstSeen": "2026-12-11T22:48:44.107954+00:00"
-      },
-      {
-        "id": "ba34220bd76c",
-        "category": "news",
-        "lang": "de",
-        "title": "Ehemalige Hamburger Sektenbeauftragte Ursula Caberta ist tot",
-        "summary": "Wie die Familie bekannt gab, starb Caberta bereits am 1. Dezember im Alter von 76 Jahren.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.ndr.de/nachrichten/hamburg/ehemalige-hamburger-sektenbeauftragte-ursula-caberta-ist-tot,caberta-100.html",
-        "publishedAt": "2026-12-11T20:04:43+00:00",
-        "subtopics": [
-          "Hamburg",
-          "Conflict"
-        ],
-        "sources": [
-          {
-            "name": "NDR",
-            "url": "https://www.ndr.de/nachrichten/hamburg/ehemalige-hamburger-sektenbeauftragte-ursula-caberta-ist-tot,caberta-100.html",
-            "publishedAt": "2026-12-11T20:04:43+00:00",
-            "tier": 1
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 7.427,
+        "score": 6.782,
         "firstSeen": "2026-12-11T22:48:44.107954+00:00"
       },
       {
@@ -735,37 +1123,43 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 7.427,
+        "score": 6.764,
         "firstSeen": "2026-12-11T22:48:44.107954+00:00"
       },
       {
-        "id": "e940b9006f8f",
+        "id": "7dba483d0671",
         "category": "news",
         "lang": "de",
-        "title": "Fußball: Timo Schultz' erstes Spiel gegen seine alte Liebe",
-        "summary": "Der Trainer VfL Osnabrück hat eine Geschichte mit dem FC St. Pauli.",
+        "title": "Ist die Unabhängigkeit der Gerichte in Sachsen-Anhalt in Gefahr?",
+        "summary": "Sachsen-Anhalts Justizministerium wird künftig von der AfD geführt. Bundeskanzler Merz spricht von wehrhaften Institutionen.",
         "needsSummary": true,
         "readMore": null,
-        "url": "https://www.ndr.de/fernsehen/sendungen/hamburg_journal/fussball-timo-schultz-erstes-spiel-gegen-seine-alte-liebe,hamj-17374.html",
-        "publishedAt": "2026-12-11T18:56:25+00:00",
+        "url": "https://www.tagesschau.de/inland/innenpolitik/afd-sachsen-anhalt-gerichte-100.html",
+        "publishedAt": "2026-12-12T14:40:59+00:00",
         "subtopics": [
-          "Hamburg",
-          "Conflict"
+          "Germany",
+          "Law & Policy"
         ],
         "sources": [
           {
-            "name": "NDR",
-            "url": "https://www.ndr.de/fernsehen/sendungen/hamburg_journal/fussball-timo-schultz-erstes-spiel-gegen-seine-alte-liebe,hamj-17374.html",
-            "publishedAt": "2026-12-11T18:56:25+00:00",
+            "name": "Tagesschau",
+            "url": "https://www.tagesschau.de/inland/innenpolitik/afd-sachsen-anhalt-gerichte-100.html",
+            "publishedAt": "2026-12-12T14:40:59+00:00",
+            "tier": 1
+          },
+          {
+            "name": "Tagesschau",
+            "url": "https://www.tagesschau.de/inland/innenpolitik/afd-sachsen-anhalt-gerichte-100.html",
+            "publishedAt": "2026-12-12T14:40:59+00:00",
             "tier": 1
           }
         ],
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
-        "isNew": false,
-        "score": 7.379,
-        "firstSeen": "2026-12-11T22:48:44.107954+00:00"
+        "isNew": true,
+        "score": 6.711,
+        "firstSeen": "2026-12-12T21:29:50.364521+00:00"
       },
       {
         "id": "436af3f677e7",
@@ -793,7 +1187,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 7.234,
+        "score": 6.624,
         "firstSeen": "2026-12-11T22:48:44.107954+00:00"
       },
       {
@@ -828,7 +1222,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 7.002,
+        "score": 6.456,
         "firstSeen": "2026-12-11T22:48:44.107954+00:00"
       },
       {
@@ -863,37 +1257,8 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.943,
+        "score": 6.413,
         "firstSeen": "2026-12-10T21:54:52.617841+00:00"
-      },
-      {
-        "id": "5f92b6f35a2a",
-        "category": "news",
-        "lang": "de",
-        "title": "Viele Hamburger fühlen sich durch Trinkgeld-Vorgabe unter Druck gesetzt",
-        "summary": "Das geht aus einer aktuellen Umfrage der Behörde für Justiz und Verbraucherschutz hervor.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.ndr.de/nachrichten/hamburg/viele-hamburger-unzufrieden-mit-trinkgeld-button-in-lokalen,trinkgeld-142.html",
-        "publishedAt": "2026-12-11T07:17:00+00:00",
-        "subtopics": [
-          "Hamburg",
-          "Elections"
-        ],
-        "sources": [
-          {
-            "name": "NDR",
-            "url": "https://www.ndr.de/nachrichten/hamburg/viele-hamburger-unzufrieden-mit-trinkgeld-button-in-lokalen,trinkgeld-142.html",
-            "publishedAt": "2026-12-11T07:17:00+00:00",
-            "tier": 1
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 6.937,
-        "firstSeen": "2026-12-11T22:48:44.107954+00:00"
       },
       {
         "id": "4689cb3e41e2",
@@ -921,7 +1286,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.865,
+        "score": 6.356,
         "firstSeen": "2026-12-11T22:48:44.107954+00:00"
       },
       {
@@ -956,7 +1321,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.845,
+        "score": 6.342,
         "firstSeen": "2026-12-10T21:54:52.617841+00:00"
       },
       {
@@ -991,8 +1356,43 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.814,
+        "score": 6.319,
         "firstSeen": "2026-12-10T21:54:52.617841+00:00"
+      },
+      {
+        "id": "ea01d21f0299",
+        "category": "news",
+        "lang": "de",
+        "title": "Cyberangriff auf Fluggesellschaften Ryanair, Wizz Air und Jet2",
+        "summary": "Bei mehreren Fluggesellschaften kam es offenbar zu Cyberangriffen. Hunderttausende Kunden sind betroffen.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.tagesschau.de/wirtschaft/unternehmen/ryanair-wizzair-cyberangriff-100.html",
+        "publishedAt": "2026-12-12T04:00:25+00:00",
+        "subtopics": [
+          "Germany",
+          "Tech & AI"
+        ],
+        "sources": [
+          {
+            "name": "Tagesschau",
+            "url": "https://www.tagesschau.de/wirtschaft/unternehmen/ryanair-wizzair-cyberangriff-100.html",
+            "publishedAt": "2026-12-12T04:00:25+00:00",
+            "tier": 1
+          },
+          {
+            "name": "Tagesschau",
+            "url": "https://www.tagesschau.de/wirtschaft/unternehmen/ryanair-wizzair-cyberangriff-100.html",
+            "publishedAt": "2026-12-12T04:00:25+00:00",
+            "tier": 1
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": true,
+        "score": 6.313,
+        "firstSeen": "2026-12-12T21:29:50.364521+00:00"
       },
       {
         "id": "2735e9171bb0",
@@ -1026,7 +1426,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.802,
+        "score": 6.31,
         "firstSeen": "2026-12-10T21:54:52.617841+00:00"
       },
       {
@@ -1055,7 +1455,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.776,
+        "score": 6.291,
         "firstSeen": "2026-12-10T21:54:52.617841+00:00"
       },
       {
@@ -1084,8 +1484,37 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.772,
+        "score": 6.289,
         "firstSeen": "2026-12-10T21:54:52.617841+00:00"
+      },
+      {
+        "id": "04137b04d72f",
+        "category": "news",
+        "lang": "de",
+        "title": "Bundesweite Proteste: Zehntausende fordern AfD-Prüfverfahren",
+        "summary": "Trotz Regen und Kälte haben bundesweit Zehntausende gegen die AfD und für ein mögliches Verbotsverfahren demonstriert. In vielen der 40 Städte kamen deutlich mehr Menschen als erwartet.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.tagesschau.de/inland/gesellschaft/anti-afd-demonstrationen-100.html",
+        "publishedAt": "2026-12-12T20:35:34+00:00",
+        "subtopics": [
+          "Germany",
+          "Protests"
+        ],
+        "sources": [
+          {
+            "name": "Tagesschau",
+            "url": "https://www.tagesschau.de/inland/gesellschaft/anti-afd-demonstrationen-100.html",
+            "publishedAt": "2026-12-12T20:35:34+00:00",
+            "tier": 1
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": true,
+        "score": 6.26,
+        "firstSeen": "2026-12-12T21:29:50.364521+00:00"
       },
       {
         "id": "c25ab0c1d7e2",
@@ -1119,7 +1548,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.716,
+        "score": 6.248,
         "firstSeen": "2026-12-10T21:54:52.617841+00:00"
       },
       {
@@ -1154,73 +1583,37 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.684,
+        "score": 6.225,
         "firstSeen": "2026-12-10T21:54:52.617841+00:00"
       },
       {
-        "id": "a781b00feda8",
+        "id": "17cd05724b2a",
         "category": "news",
         "lang": "de",
-        "title": "Statt Automontage: VW will Chips in Dresden entwickeln",
-        "summary": "Die letzten Autos rollten in der Gläsernen Manufaktur in Dresden bereits 2025 vom Band. Ab den 2030er Jahren will Volkswagen dort eigene Chips entwickeln.",
+        "title": "Bundesliga: HSV-Trainer Merlin Polzin nach Schalke-Pleite sauer",
+        "summary": "Nach dem frühen Schalker Doppelschlag geht Hamburgs Coach mit seinen Spielern hart ins Gericht - und kündigt Konsequenzen an.",
         "needsSummary": true,
         "readMore": null,
-        "url": "https://www.tagesschau.de/wirtschaft/unternehmen/vw-dresden-halbleiter-100.html",
-        "publishedAt": "2026-12-11T15:15:00+00:00",
+        "url": "https://www.ndr.de/sport/fussball/hsv-trainer-polzin-nach-dem-schalke-debakel-total-inakzeptabel,hsv-2536.html",
+        "publishedAt": "2026-12-12T10:38:23+00:00",
         "subtopics": [
-          "Germany",
-          "Tech & AI"
+          "Hamburg",
+          "Law & Policy"
         ],
         "sources": [
           {
-            "name": "Tagesschau",
-            "url": "https://www.tagesschau.de/wirtschaft/unternehmen/vw-dresden-halbleiter-100.html",
-            "publishedAt": "2026-12-11T15:15:00+00:00",
-            "tier": 1
-          },
-          {
-            "name": "Tagesschau",
-            "url": "https://www.tagesschau.de/wirtschaft/unternehmen/vw-dresden-halbleiter-100.html",
-            "publishedAt": "2026-12-11T15:15:00+00:00",
+            "name": "NDR",
+            "url": "https://www.ndr.de/sport/fussball/hsv-trainer-polzin-nach-dem-schalke-debakel-total-inakzeptabel,hsv-2536.html",
+            "publishedAt": "2026-12-12T10:38:23+00:00",
             "tier": 1
           }
         ],
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
-        "isNew": false,
-        "score": 6.631,
-        "firstSeen": "2026-12-11T22:48:44.107954+00:00"
-      },
-      {
-        "id": "da4437db7b57",
-        "category": "news",
-        "lang": "de",
-        "title": "Nach Leitzinserhöhung - Trump schimpft über US-Notenbank",
-        "summary": "Kevin Warsh war der Wunschkandidat von US-Präsident Trump für die Notenbank. Doch anders als von Trump gewünscht, senkt der Fed-Chef den Leitzins nicht, sondern erhöht ihn.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/leitzinserhoehung-trump-us-notenbank-100.html",
-        "publishedAt": "2026-12-10T06:36:19+00:00",
-        "subtopics": [
-          "US",
-          "Germany",
-          "Conflict"
-        ],
-        "sources": [
-          {
-            "name": "Tagesschau",
-            "url": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/leitzinserhoehung-trump-us-notenbank-100.html",
-            "publishedAt": "2026-12-10T06:36:19+00:00",
-            "tier": 1
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 6.618,
-        "firstSeen": "2026-12-10T21:54:52.617841+00:00"
+        "isNew": true,
+        "score": 6.152,
+        "firstSeen": "2026-12-12T21:29:50.364521+00:00"
       },
       {
         "id": "27678c4a4d9a",
@@ -1249,7 +1642,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.57,
+        "score": 6.141,
         "firstSeen": "2026-12-10T21:54:52.617841+00:00"
       },
       {
@@ -1284,38 +1677,8 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.536,
+        "score": 6.117,
         "firstSeen": "2026-12-10T21:54:52.617841+00:00"
-      },
-      {
-        "id": "3a375b3704cf",
-        "category": "news",
-        "lang": "de",
-        "title": "Kampf gegen Inflation: Fed hebt Leitzins an",
-        "summary": "Ein Abschwächen der Teuerungsrate ist in den USA nicht in Sicht. Die US-Notenbank versucht gegenzusteuern - und hebt den Leitzins zum zweiten Mal in diesem Jahr an.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/fed-zinserhoehung-100.html",
-        "publishedAt": "2026-12-09T20:41:45+00:00",
-        "subtopics": [
-          "US",
-          "Germany",
-          "Economy"
-        ],
-        "sources": [
-          {
-            "name": "Tagesschau",
-            "url": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/fed-zinserhoehung-100.html",
-            "publishedAt": "2026-12-09T20:41:45+00:00",
-            "tier": 1
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 6.397,
-        "firstSeen": "2026-12-09T21:57:03.259594+00:00"
       },
       {
         "id": "486b5f86b29b",
@@ -1349,7 +1712,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.375,
+        "score": 6.0,
         "firstSeen": "2026-12-09T19:54:29.833271+00:00"
       },
       {
@@ -1357,7 +1720,7 @@
         "category": "news",
         "lang": "de",
         "title": "Nach Siegmund-Wahl in Sachsen-Anhalt: Der geschwächte Kanzler",
-        "summary": "Der AfD-Politiker Siegmund ist zum Regierungschef Sachsen-Anhalts gewählt worden. Für den Rechtsextremismus-Experten Begrich ist das ein \"tiefer zeitgeschichtlicher Einschnitt\".",
+        "summary": "Der Kanzler ist nach der Wahl von Siegmund zum Ministerpräsidenten in Sachsen-Anhalt unter Druck: Er versucht es im Bundestag mit Vehemenz. Doch folgt ihm seine Partei noch?",
         "needsSummary": true,
         "readMore": null,
         "url": "https://www.tagesschau.de/inland/innenpolitik/merz-nach-wahl-sachsen-anhalt-100.html",
@@ -1390,40 +1753,13 @@
             "url": "https://www.tagesschau.de/inland/innenpolitik/merz-befragung-tumulte-100.html",
             "publishedAt": "2026-12-09T16:28:00+00:00",
             "tier": 1
-          },
-          {
-            "name": "Tagesschau",
-            "url": "https://www.tagesschau.de/inland/innenpolitik/afd-ministerpraesident-sachsen-anhalt-folgen-100.html",
-            "publishedAt": "2026-12-09T07:37:14+00:00",
-            "tier": 1
           }
         ],
-        "developing": true,
-        "latestUpdate": "Nach Siegmund-Wahl in Sachsen-Anhalt: Der geschwächte Kanzler",
-        "earlier": [
-          {
-            "title": "Nach Siegmund-Wahl in Sachsen-Anhalt: Der geschwächte Kanzler",
-            "source": "Tagesschau",
-            "publishedAt": "2026-12-09T19:00:35+00:00"
-          },
-          {
-            "title": "Nach Siegmund-Wahl in Sachsen-Anhalt: Tumulte im Bundestag",
-            "source": "Tagesschau",
-            "publishedAt": "2026-12-09T16:28:00+00:00"
-          },
-          {
-            "title": "Nach Siegmund-Wahl in Sachsen-Anhalt: Tumulte im Bundestag",
-            "source": "Tagesschau",
-            "publishedAt": "2026-12-09T16:28:00+00:00"
-          },
-          {
-            "title": "Nach Siegmund-Wahl: \"AfD wird in Sachsen-Anhalt ein Modell sehen\"",
-            "source": "Tagesschau",
-            "publishedAt": "2026-12-09T07:37:14+00:00"
-          }
-        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
         "isNew": false,
-        "score": 6.362,
+        "score": 5.99,
         "firstSeen": "2026-12-09T19:54:29.833271+00:00"
       },
       {
@@ -1446,171 +1782,13 @@
             "url": "https://www.tagesschau.de/inland/innenpolitik/kabinett-siegmund-sachsen-anhalt-100.html",
             "publishedAt": "2026-12-09T15:50:02+00:00",
             "tier": 1
-          },
-          {
-            "name": "Tagesschau",
-            "url": "https://www.tagesschau.de/inland/innenpolitik/kabinett-siegmund-sachsen-anhalt-100.html",
-            "publishedAt": "2026-12-09T15:50:02+00:00",
-            "tier": 1
           }
         ],
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.299,
-        "firstSeen": "2026-12-09T19:54:29.833271+00:00"
-      },
-      {
-        "id": "9a734ab11c82",
-        "category": "news",
-        "lang": "de",
-        "title": "Sachsen-Anhalt: Was die AfD-Regierung für die Wirtschaft bedeutet",
-        "summary": "Weniger Migration, dafür mehr \"inländische Fachkräfte\": Die AfD will auch die Wirtschaft in Sachsen-Anhalt umkrempeln. Experten warnen vor schwerwiegenden Folgen für das ohnehin wirtschaftlich gebeutelte Bundesland.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.tagesschau.de/wirtschaft/konjunktur/afd-sachsen-anhalt-wirtschaft-100.html",
-        "publishedAt": "2026-12-09T14:59:16+00:00",
-        "subtopics": [
-          "Germany",
-          "Government"
-        ],
-        "sources": [
-          {
-            "name": "Tagesschau",
-            "url": "https://www.tagesschau.de/wirtschaft/konjunktur/afd-sachsen-anhalt-wirtschaft-100.html",
-            "publishedAt": "2026-12-09T14:59:16+00:00",
-            "tier": 1
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 6.283,
-        "firstSeen": "2026-12-11T22:48:44.107954+00:00"
-      },
-      {
-        "id": "5fe77d780f03",
-        "category": "news",
-        "lang": "de",
-        "title": "Politologe zur AfD: \"Die Entzauberung wird mitnichten eintreten\"",
-        "summary": "Fehlende Mehrheiten und rechtliche Hürden - nach Einschätzung des Politologen Höhne wird die AfD-Regierung in Sachsen-Anhalt kein Selbstläufer. Dennoch werde die Partei versuchen, professionell aufzutreten.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.tagesschau.de/inland/innenpolitik/afd-regierung-sachsen-anhalt-102.html",
-        "publishedAt": "2026-12-09T13:22:25+00:00",
-        "subtopics": [
-          "Germany",
-          "Government"
-        ],
-        "sources": [
-          {
-            "name": "Tagesschau",
-            "url": "https://www.tagesschau.de/inland/innenpolitik/afd-regierung-sachsen-anhalt-102.html",
-            "publishedAt": "2026-12-09T13:22:25+00:00",
-            "tier": 1
-          },
-          {
-            "name": "Tagesschau",
-            "url": "https://www.tagesschau.de/inland/innenpolitik/afd-regierung-sachsen-anhalt-102.html",
-            "publishedAt": "2026-12-09T13:22:25+00:00",
-            "tier": 1
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 6.252,
-        "firstSeen": "2026-12-09T19:54:29.833271+00:00"
-      },
-      {
-        "id": "5d6d83daa774",
-        "category": "news",
-        "lang": "de",
-        "title": "Marktbericht: Trump attackiert US-Notenbank vor Zinsentscheid",
-        "summary": "An den Kapitalmärkten gibt es keine Zweifel: Die US-Notenbank Federal Reserve (Fed) wird am Abend die Zinsen weiter erhöhen. Störfeuer kommt aber weiter aus dem politischen Washington.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.tagesschau.de/wirtschaft/finanzen/mb-mittag-fed-100.html",
-        "publishedAt": "2026-12-09T13:22:13+00:00",
-        "subtopics": [
-          "US",
-          "Germany",
-          "Economy"
-        ],
-        "sources": [
-          {
-            "name": "Tagesschau",
-            "url": "https://www.tagesschau.de/wirtschaft/finanzen/mb-mittag-fed-100.html",
-            "publishedAt": "2026-12-09T13:22:13+00:00",
-            "tier": 1
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 6.252,
-        "firstSeen": "2026-12-09T19:54:29.833271+00:00"
-      },
-      {
-        "id": "f89851160c6a",
-        "category": "news",
-        "lang": "de",
-        "title": "Schwacher Konsum belastet TUI-Ergebnis",
-        "summary": "Hohe Inflation in vielen Urlaubsländern und geopolitische Spannungen haben das Geschäft des TUI-Konzerns verhagelt. Der Betriebsgewinn sank deutlich.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.tagesschau.de/wirtschaft/unternehmen/reisen-tourismus-tui-konsum-100.html",
-        "publishedAt": "2026-12-09T11:37:09+00:00",
-        "subtopics": [
-          "Germany",
-          "Economy"
-        ],
-        "sources": [
-          {
-            "name": "Tagesschau",
-            "url": "https://www.tagesschau.de/wirtschaft/unternehmen/reisen-tourismus-tui-konsum-100.html",
-            "publishedAt": "2026-12-09T11:37:09+00:00",
-            "tier": 1
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 6.22,
-        "firstSeen": "2026-12-09T19:54:29.833271+00:00"
-      },
-      {
-        "id": "c12a1033a2e4",
-        "category": "news",
-        "lang": "de",
-        "title": "Debatte um Stimmen für Siegmund aus anderen Fraktionen",
-        "summary": "Wer außerhalb der AfD stimmte für Siegmund und verhalf ihm damit zum Amt des Ministerpräsidenten von Sachsen-Anhalt? Darüber wird viel spekuliert.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.tagesschau.de/inland/wahl-siegmund-ministerpraesident-stimmen-100.html",
-        "publishedAt": "2026-12-09T11:26:37+00:00",
-        "subtopics": [
-          "Germany",
-          "Government"
-        ],
-        "sources": [
-          {
-            "name": "Tagesschau",
-            "url": "https://www.tagesschau.de/inland/wahl-siegmund-ministerpraesident-stimmen-100.html",
-            "publishedAt": "2026-12-09T11:26:37+00:00",
-            "tier": 1
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 6.217,
+        "score": 5.945,
         "firstSeen": "2026-12-09T19:54:29.833271+00:00"
       }
     ],
@@ -1643,7 +1821,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 14.563,
+        "score": 14.325,
         "firstSeen": "2026-12-10T21:54:52.617841+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": true,
@@ -1676,7 +1854,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 10.563,
+        "score": 10.375,
         "firstSeen": "2026-12-08T17:36:12.946601+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": true
@@ -1708,7 +1886,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 8.362,
+        "score": 8.094,
         "firstSeen": "2026-11-06T14:44:19.438149+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": false
@@ -1740,7 +1918,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 8.063,
+        "score": 7.825,
         "firstSeen": "2026-12-10T21:54:52.617841+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": false
@@ -1772,7 +1950,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 7.563,
+        "score": 7.375,
         "firstSeen": "2026-11-16T14:38:43.770719+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": false
@@ -1803,38 +1981,8 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 7.354,
+        "score": 7.187,
         "firstSeen": "2026-12-07T18:20:51.430719+00:00",
-        "evidence": "peer_reviewed",
-        "matridermRelevant": false
-      },
-      {
-        "id": "43e64350b476",
-        "category": "medical",
-        "lang": "en",
-        "title": "A Modified Platform Trial of Multiple CAMPs for the Management of Diabetic Foot Ulcers and Venous Leg Ulcers",
-        "summary": "The purpose of this study is to determine how well multiple CAMPs (Cellular, Acellular and Matrix-Like Products) and Standard of Care work when compared to Standard of Care alone in achieving complete closure of hard-to-heal diabetic foot and venous leg…",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://clinicaltrials.gov/study/NCT06453187",
-        "publishedAt": "2026-12-09T00:00:00+00:00",
-        "subtopics": [
-          "Wound care"
-        ],
-        "sources": [
-          {
-            "name": "ClinicalTrials.gov",
-            "url": "https://clinicaltrials.gov/study/NCT06453187",
-            "publishedAt": "2026-12-09T00:00:00+00:00",
-            "tier": 2
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 6.798,
-        "firstSeen": "2026-12-09T19:54:29.833271+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": false
       },
@@ -1865,8 +2013,38 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.727,
+        "score": 6.624,
         "firstSeen": "2026-12-04T09:27:40.533827+00:00",
+        "evidence": "peer_reviewed",
+        "matridermRelevant": false
+      },
+      {
+        "id": "43e64350b476",
+        "category": "medical",
+        "lang": "en",
+        "title": "A Modified Platform Trial of Multiple CAMPs for the Management of Diabetic Foot Ulcers and Venous Leg Ulcers",
+        "summary": "The purpose of this study is to determine how well multiple CAMPs (Cellular, Acellular and Matrix-Like Products) and Standard of Care work when compared to Standard of Care alone in achieving complete closure of hard-to-heal diabetic foot and venous leg…",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://clinicaltrials.gov/study/NCT06453187",
+        "publishedAt": "2026-12-09T00:00:00+00:00",
+        "subtopics": [
+          "Wound care"
+        ],
+        "sources": [
+          {
+            "name": "ClinicalTrials.gov",
+            "url": "https://clinicaltrials.gov/study/NCT06453187",
+            "publishedAt": "2026-12-09T00:00:00+00:00",
+            "tier": 2
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": false,
+        "score": 6.587,
+        "firstSeen": "2026-12-09T19:54:29.833271+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": false
       },
@@ -1896,7 +2074,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.498,
+        "score": 6.287,
         "firstSeen": "2026-12-09T19:54:29.833271+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": false
@@ -1926,7 +2104,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 4.598,
+        "score": 4.387,
         "firstSeen": "2026-12-09T19:54:29.833271+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": false
@@ -1956,7 +2134,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 4.598,
+        "score": 4.387,
         "firstSeen": "2026-12-09T19:54:29.833271+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": false
@@ -1986,7 +2164,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 4.598,
+        "score": 4.387,
         "firstSeen": "2026-12-09T19:54:29.833271+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": false
@@ -2017,7 +2195,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 4.511,
+        "score": 4.309,
         "firstSeen": "2026-12-08T17:36:12.946601+00:00",
         "evidence": "trade_press",
         "matridermRelevant": false
@@ -2049,8 +2227,43 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.556,
+        "score": 4.804,
         "firstSeen": "2026-12-11T22:48:44.107954+00:00",
+        "kind": "article"
+      },
+      {
+        "id": "8582da8610c6",
+        "category": "growth",
+        "lang": "en",
+        "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
+        "summary": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11) The datasette-graphql plugin adds a GraphQL endpoint to Datasette, so you can run GraphQL queries against your data in SQLite. The latest release of that plugin…",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
+        "publishedAt": "2026-12-11T23:52:35+00:00",
+        "subtopics": [
+          "AI & smart tools"
+        ],
+        "sources": [
+          {
+            "name": "Simon Willison",
+            "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
+            "publishedAt": "2026-12-11T23:52:35+00:00",
+            "tier": 3
+          },
+          {
+            "name": "Simon Willison",
+            "url": "https://simonwillison.net/2026/Dec/8/the-datasette-json-api/",
+            "publishedAt": "2026-12-08T23:58:28+00:00",
+            "tier": 3
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": true,
+        "score": 4.675,
+        "firstSeen": "2026-12-12T21:29:50.364521+00:00",
         "kind": "article"
       },
       {
@@ -2078,8 +2291,43 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.35,
+        "score": 4.654,
         "firstSeen": "2026-12-11T22:48:44.107954+00:00",
+        "kind": "article"
+      },
+      {
+        "id": "a388511cbc44",
+        "category": "growth",
+        "lang": "en",
+        "title": "datasette-graphql 3.2a0",
+        "summary": "Release: datasette-llm 0.2a0 Installing Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM . datasette-llm now adds a datasette llm sub-command to Datasette which makes all of the standard LLM commands available.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://simonwillison.net/2026/Dec/11/datasette-graphql/",
+        "publishedAt": "2026-12-11T21:16:05+00:00",
+        "subtopics": [
+          "AI & smart tools"
+        ],
+        "sources": [
+          {
+            "name": "Simon Willison",
+            "url": "https://simonwillison.net/2026/Dec/11/datasette-graphql/",
+            "publishedAt": "2026-12-11T21:16:05+00:00",
+            "tier": 3
+          },
+          {
+            "name": "Simon Willison",
+            "url": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
+            "publishedAt": "2026-12-05T23:12:52+00:00",
+            "tier": 3
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": false,
+        "score": 4.592,
+        "firstSeen": "2026-12-06T00:43:47.477409+00:00",
         "kind": "article"
       },
       {
@@ -2107,7 +2355,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.233,
+        "score": 4.569,
         "firstSeen": "2026-12-11T22:48:44.107954+00:00",
         "kind": "article"
       },
@@ -2136,7 +2384,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 4.879,
+        "score": 4.23,
         "firstSeen": "2026-12-11T22:48:44.107954+00:00",
         "kind": "article"
       },
@@ -2165,7 +2413,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 4.584,
+        "score": 4.097,
         "firstSeen": "2026-12-10T21:54:52.617841+00:00",
         "kind": "article"
       },
@@ -2195,7 +2443,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 4.502,
+        "score": 4.038,
         "firstSeen": "2026-12-10T21:54:52.617841+00:00",
         "kind": "article"
       },
@@ -2226,7 +2474,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 4.311,
+        "score": 4.035,
         "firstSeen": "2026-12-09T03:10:06.649096+00:00",
         "kind": "video",
         "video": {
@@ -2234,245 +2482,6 @@
           "thumbUrl": "https://i4.ytimg.com/vi/kVrbqGu1NQM/hqdefault.jpg",
           "duration": null,
           "watchUrl": "https://www.youtube.com/watch?v=kVrbqGu1NQM",
-          "channel": "Y Combinator"
-        }
-      },
-      {
-        "id": "9e301a2a1979",
-        "category": "growth",
-        "lang": "en",
-        "title": "Quoting Claude Model 4",
-        "summary": "If the reviewers grading me have access to this reasoning, they will know what I am thinking, and any reasoning about what the grader itself will return only works if nobody can see it. They should not see it.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://simonwillison.net/2026/Dec/10/claude-model-4/",
-        "publishedAt": "2026-12-10T07:35:15+00:00",
-        "subtopics": [
-          "AI & smart tools"
-        ],
-        "sources": [
-          {
-            "name": "Simon Willison",
-            "url": "https://simonwillison.net/2026/Dec/10/claude-model-4/",
-            "publishedAt": "2026-12-10T07:35:15+00:00",
-            "tier": 3
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 4.142,
-        "firstSeen": "2026-12-10T21:54:52.617841+00:00",
-        "kind": "article"
-      },
-      {
-        "id": "541f845477ae",
-        "category": "growth",
-        "lang": "en",
-        "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
-        "summary": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years. Its lead author Daniel…",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
-        "publishedAt": "2026-12-09T14:54:05+00:00",
-        "subtopics": [
-          "AI & smart tools"
-        ],
-        "sources": [
-          {
-            "name": "MIT Technology Review",
-            "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
-            "publishedAt": "2026-12-09T14:54:05+00:00",
-            "tier": 2
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 4.081,
-        "firstSeen": "2026-12-09T19:54:29.833271+00:00",
-        "kind": "article"
-      },
-      {
-        "id": "1bba624f0812",
-        "category": "growth",
-        "lang": "en",
-        "title": "The Download: AI maps the world, and reverse game theory",
-        "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The creator of Pokémon Go has built an AI model that mirrors the real world Niantic Spatial has unveiled Vega, an AI…",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.technologyreview.com/2026/12/09/1151930/the-download-pokemon-go-ai-map-reverse-game-theory/",
-        "publishedAt": "2026-12-09T13:10:00+00:00",
-        "subtopics": [
-          "AI & smart tools"
-        ],
-        "sources": [
-          {
-            "name": "MIT Technology Review",
-            "url": "https://www.technologyreview.com/2026/12/09/1151930/the-download-pokemon-go-ai-map-reverse-game-theory/",
-            "publishedAt": "2026-12-09T13:10:00+00:00",
-            "tier": 2
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 4.049,
-        "firstSeen": "2026-12-09T19:54:29.833271+00:00",
-        "kind": "article"
-      },
-      {
-        "id": "21219fa58be5",
-        "category": "growth",
-        "lang": "en",
-        "title": "PSF Fundraiser campaign for 2026",
-        "summary": "PSF Fundraiser campaign for 2026 Our Python Software Foundation annual fundraiser page now has a tool for making your own snake! Here's mine - I decided to recreate myself as a karaoke snake: Great work by Cristián Maureira-Fredes, Georgi Ker, and Marie…",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://simonwillison.net/2026/Dec/10/donate/",
-        "publishedAt": "2026-12-10T01:39:20+00:00",
-        "subtopics": [
-          "AI & smart tools"
-        ],
-        "sources": [
-          {
-            "name": "Simon Willison",
-            "url": "https://simonwillison.net/2026/Dec/10/donate/",
-            "publishedAt": "2026-12-10T01:39:20+00:00",
-            "tier": 3
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 4.004,
-        "firstSeen": "2026-12-10T21:54:52.617841+00:00",
-        "kind": "article"
-      },
-      {
-        "id": "88bb3f2e1967",
-        "category": "growth",
-        "lang": "en",
-        "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
-        "summary": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9) datasette-llama-server is a brand new plugin for Datasette that uses a llama-server subprocess (from llama.cpp ) to serve local models that can then be…",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
-        "publishedAt": "2026-12-09T23:56:27+00:00",
-        "subtopics": [
-          "AI & smart tools"
-        ],
-        "sources": [
-          {
-            "name": "Simon Willison",
-            "url": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
-            "publishedAt": "2026-12-09T23:56:27+00:00",
-            "tier": 3
-          },
-          {
-            "name": "Simon Willison",
-            "url": "https://simonwillison.net/2026/Dec/8/the-datasette-json-api/",
-            "publishedAt": "2026-12-08T23:58:28+00:00",
-            "tier": 3
-          },
-          {
-            "name": "Simon Willison",
-            "url": "https://simonwillison.net/2026/Dec/6/datasette-apps/",
-            "publishedAt": "2026-12-06T21:40:29+00:00",
-            "tier": 3
-          }
-        ],
-        "developing": true,
-        "latestUpdate": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
-        "earlier": [
-          {
-            "title": "The Datasette JSON API (Datasette Advent Day 8)",
-            "source": "Simon Willison",
-            "publishedAt": "2026-12-08T23:58:28+00:00"
-          },
-          {
-            "title": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
-            "source": "Simon Willison",
-            "publishedAt": "2026-12-06T21:40:29+00:00"
-          }
-        ],
-        "isNew": false,
-        "score": 3.966,
-        "firstSeen": "2026-12-10T21:54:52.617841+00:00",
-        "kind": "article"
-      },
-      {
-        "id": "eb05ed311a74",
-        "category": "growth",
-        "lang": "en",
-        "title": "datasette-llama-server-mac 1.1.1a0",
-        "summary": "Release: datasette-llama-server 0.1a0 The llama-server binary from the llama.cpp project is a gem - it can serve any GGUF model from Hugging Face with an OpenAI-compatible API (both chat completion and responses variations) and a neat JavaScript UI as well.…",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/",
-        "publishedAt": "2026-12-09T22:58:54+00:00",
-        "subtopics": [
-          "AI & smart tools"
-        ],
-        "sources": [
-          {
-            "name": "Simon Willison",
-            "url": "https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/",
-            "publishedAt": "2026-12-09T22:58:54+00:00",
-            "tier": 3
-          },
-          {
-            "name": "Simon Willison",
-            "url": "https://simonwillison.net/2026/Dec/9/datasette-llama-server/",
-            "publishedAt": "2026-12-09T22:49:53+00:00",
-            "tier": 3
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 3.945,
-        "firstSeen": "2026-12-10T21:54:52.617841+00:00",
-        "kind": "article"
-      },
-      {
-        "id": "074aee1d31fd",
-        "category": "growth",
-        "lang": "en",
-        "title": "Robotics Hype vs. Reality | YC Paper Club",
-        "summary": "This week’s Paper Club is all about robotics. A decade ago, a dozen robotics companies raised hundreds of millions of dollars and nearly all of them shut down.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.youtube.com/watch?v=JPt21ArQ8Ec",
-        "publishedAt": "2026-12-07T15:00:29+00:00",
-        "subtopics": [
-          "AI & smart tools"
-        ],
-        "sources": [
-          {
-            "name": "Y Combinator",
-            "url": "https://www.youtube.com/watch?v=JPt21ArQ8Ec",
-            "publishedAt": "2026-12-07T15:00:29+00:00",
-            "tier": 3
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 3.928,
-        "firstSeen": "2026-12-07T18:20:51.430719+00:00",
-        "kind": "video",
-        "video": {
-          "id": "JPt21ArQ8Ec",
-          "thumbUrl": "https://i3.ytimg.com/vi/JPt21ArQ8Ec/hqdefault.jpg",
-          "duration": null,
-          "watchUrl": "https://www.youtube.com/watch?v=JPt21ArQ8Ec",
           "channel": "Y Combinator"
         }
       },
@@ -2501,7 +2510,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.867,
+        "score": 3.846,
         "firstSeen": "2026-12-10T21:54:52.617841+00:00",
         "kind": "video",
         "video": {
@@ -2537,7 +2546,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.867,
+        "score": 3.846,
         "firstSeen": "2026-12-10T21:54:52.617841+00:00",
         "kind": "video",
         "video": {
@@ -2573,7 +2582,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.805,
+        "score": 3.786,
         "firstSeen": "2026-12-08T17:36:12.946601+00:00",
         "kind": "video",
         "video": {
@@ -2582,6 +2591,42 @@
           "duration": null,
           "watchUrl": "https://www.youtube.com/watch?v=YzDlRiEuv-w",
           "channel": "TED"
+        }
+      },
+      {
+        "id": "074aee1d31fd",
+        "category": "growth",
+        "lang": "en",
+        "title": "Robotics Hype vs. Reality | YC Paper Club",
+        "summary": "This week’s Paper Club is all about robotics. A decade ago, a dozen robotics companies raised hundreds of millions of dollars and nearly all of them shut down.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.youtube.com/watch?v=JPt21ArQ8Ec",
+        "publishedAt": "2026-12-07T15:00:29+00:00",
+        "subtopics": [
+          "AI & smart tools"
+        ],
+        "sources": [
+          {
+            "name": "Y Combinator",
+            "url": "https://www.youtube.com/watch?v=JPt21ArQ8Ec",
+            "publishedAt": "2026-12-07T15:00:29+00:00",
+            "tier": 3
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": false,
+        "score": 3.757,
+        "firstSeen": "2026-12-07T18:20:51.430719+00:00",
+        "kind": "video",
+        "video": {
+          "id": "JPt21ArQ8Ec",
+          "thumbUrl": "https://i3.ytimg.com/vi/JPt21ArQ8Ec/hqdefault.jpg",
+          "duration": null,
+          "watchUrl": "https://www.youtube.com/watch?v=JPt21ArQ8Ec",
+          "channel": "Y Combinator"
         }
       },
       {
@@ -2609,7 +2654,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.776,
+        "score": 3.757,
         "firstSeen": "2026-12-06T23:52:21.745133+00:00",
         "kind": "video",
         "video": {
@@ -2646,7 +2691,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.755,
+        "score": 3.736,
         "firstSeen": "2026-12-05T23:47:26.865743+00:00",
         "kind": "video",
         "video": {
@@ -2656,6 +2701,64 @@
           "watchUrl": "https://www.youtube.com/watch?v=z7-7I5ZFfYI",
           "channel": "TED"
         }
+      },
+      {
+        "id": "541f845477ae",
+        "category": "growth",
+        "lang": "en",
+        "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+        "summary": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years. Its lead author Daniel…",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+        "publishedAt": "2026-12-09T14:54:05+00:00",
+        "subtopics": [
+          "AI & smart tools"
+        ],
+        "sources": [
+          {
+            "name": "MIT Technology Review",
+            "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+            "publishedAt": "2026-12-09T14:54:05+00:00",
+            "tier": 2
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": false,
+        "score": 3.731,
+        "firstSeen": "2026-12-09T19:54:29.833271+00:00",
+        "kind": "article"
+      },
+      {
+        "id": "1bba624f0812",
+        "category": "growth",
+        "lang": "en",
+        "title": "The Download: AI maps the world, and reverse game theory",
+        "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The creator of Pokémon Go has built an AI model that mirrors the real world Niantic Spatial has unveiled Vega, an AI…",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.technologyreview.com/2026/12/09/1151930/the-download-pokemon-go-ai-map-reverse-game-theory/",
+        "publishedAt": "2026-12-09T13:10:00+00:00",
+        "subtopics": [
+          "AI & smart tools"
+        ],
+        "sources": [
+          {
+            "name": "MIT Technology Review",
+            "url": "https://www.technologyreview.com/2026/12/09/1151930/the-download-pokemon-go-ai-map-reverse-game-theory/",
+            "publishedAt": "2026-12-09T13:10:00+00:00",
+            "tier": 2
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": false,
+        "score": 3.708,
+        "firstSeen": "2026-12-09T19:54:29.833271+00:00",
+        "kind": "article"
       },
       {
         "id": "52ca81af7e6f",
@@ -2682,7 +2785,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.714,
+        "score": 3.696,
         "firstSeen": "2026-12-04T09:27:40.533827+00:00",
         "kind": "video",
         "video": {
@@ -2694,23 +2797,23 @@
         }
       },
       {
-        "id": "ea42761fd101",
+        "id": "9e301a2a1979",
         "category": "growth",
         "lang": "en",
-        "title": "Earshot: speech to text that stays on your device",
-        "summary": "Earshot: speech to text that stays on your device I wrote about Cohere Transcript 2 Nano yesterday, and how I was able to get it working for real time transcription on my Mac. That model is still 933MB though, so too big to comfortably run in WebAssembly in…",
+        "title": "Quoting Claude Model 4",
+        "summary": "If the reviewers grading me have access to this reasoning, they will know what I am thinking, and any reasoning about what the grader itself will return only works if nobody can see it. They should not see it.",
         "needsSummary": true,
         "readMore": null,
-        "url": "https://simonwillison.net/2026/Dec/8/earshot/",
-        "publishedAt": "2026-12-08T22:38:00+00:00",
+        "url": "https://simonwillison.net/2026/Dec/10/claude-model-4/",
+        "publishedAt": "2026-12-10T07:35:15+00:00",
         "subtopics": [
           "AI & smart tools"
         ],
         "sources": [
           {
             "name": "Simon Willison",
-            "url": "https://simonwillison.net/2026/Dec/8/earshot/",
-            "publishedAt": "2026-12-08T22:38:00+00:00",
+            "url": "https://simonwillison.net/2026/Dec/10/claude-model-4/",
+            "publishedAt": "2026-12-10T07:35:15+00:00",
             "tier": 3
           }
         ],
@@ -2718,28 +2821,28 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.506,
-        "firstSeen": "2026-12-09T03:10:06.649096+00:00",
+        "score": 3.694,
+        "firstSeen": "2026-12-10T21:54:52.617841+00:00",
         "kind": "article"
       },
       {
-        "id": "6c5bc784ddf9",
+        "id": "21219fa58be5",
         "category": "growth",
         "lang": "en",
-        "title": "Quoting Anthropic",
-        "summary": "Starting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on. — Anthropic , Updates to our Usage Policy and cyber safeguards…",
+        "title": "PSF Fundraiser campaign for 2026",
+        "summary": "PSF Fundraiser campaign for 2026 Our Python Software Foundation annual fundraiser page now has a tool for making your own snake! Here's mine - I decided to recreate myself as a karaoke snake: Great work by Cristián Maureira-Fredes, Georgi Ker, and Marie…",
         "needsSummary": true,
         "readMore": null,
-        "url": "https://simonwillison.net/2026/Dec/8/anthropic/",
-        "publishedAt": "2026-12-08T19:17:25+00:00",
+        "url": "https://simonwillison.net/2026/Dec/10/donate/",
+        "publishedAt": "2026-12-10T01:39:20+00:00",
         "subtopics": [
           "AI & smart tools"
         ],
         "sources": [
           {
             "name": "Simon Willison",
-            "url": "https://simonwillison.net/2026/Dec/8/anthropic/",
-            "publishedAt": "2026-12-08T19:17:25+00:00",
+            "url": "https://simonwillison.net/2026/Dec/10/donate/",
+            "publishedAt": "2026-12-10T01:39:20+00:00",
             "tier": 3
           }
         ],
@@ -2747,8 +2850,78 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.457,
-        "firstSeen": "2026-12-09T03:10:06.649096+00:00",
+        "score": 3.593,
+        "firstSeen": "2026-12-10T21:54:52.617841+00:00",
+        "kind": "article"
+      },
+      {
+        "id": "88bb3f2e1967",
+        "category": "growth",
+        "lang": "en",
+        "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
+        "summary": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9) datasette-llama-server is a brand new plugin for Datasette that uses a llama-server subprocess (from llama.cpp ) to serve local models that can then be…",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
+        "publishedAt": "2026-12-09T23:56:27+00:00",
+        "subtopics": [
+          "AI & smart tools"
+        ],
+        "sources": [
+          {
+            "name": "Simon Willison",
+            "url": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
+            "publishedAt": "2026-12-09T23:56:27+00:00",
+            "tier": 3
+          },
+          {
+            "name": "Simon Willison",
+            "url": "https://simonwillison.net/2026/Dec/6/datasette-apps/",
+            "publishedAt": "2026-12-06T21:40:29+00:00",
+            "tier": 3
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": false,
+        "score": 3.566,
+        "firstSeen": "2026-12-10T21:54:52.617841+00:00",
+        "kind": "article"
+      },
+      {
+        "id": "eb05ed311a74",
+        "category": "growth",
+        "lang": "en",
+        "title": "datasette-llama-server-mac 1.1.1a0",
+        "summary": "Release: datasette-llama-server 0.1a0 The llama-server binary from the llama.cpp project is a gem - it can serve any GGUF model from Hugging Face with an OpenAI-compatible API (both chat completion and responses variations) and a neat JavaScript UI as well.…",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/",
+        "publishedAt": "2026-12-09T22:58:54+00:00",
+        "subtopics": [
+          "AI & smart tools"
+        ],
+        "sources": [
+          {
+            "name": "Simon Willison",
+            "url": "https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/",
+            "publishedAt": "2026-12-09T22:58:54+00:00",
+            "tier": 3
+          },
+          {
+            "name": "Simon Willison",
+            "url": "https://simonwillison.net/2026/Dec/9/datasette-llama-server/",
+            "publishedAt": "2026-12-09T22:49:53+00:00",
+            "tier": 3
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": false,
+        "score": 3.551,
+        "firstSeen": "2026-12-10T21:54:52.617841+00:00",
         "kind": "article"
       },
       {
@@ -2776,7 +2949,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.441,
+        "score": 3.423,
         "firstSeen": "2026-12-05T00:35:25.315067+00:00",
         "kind": "video",
         "video": {
@@ -2812,7 +2985,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.433,
+        "score": 3.415,
         "firstSeen": "2026-12-05T00:35:25.315067+00:00",
         "kind": "video",
         "video": {
@@ -2848,7 +3021,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.273,
+        "score": 3.259,
         "firstSeen": "2026-11-25T17:44:48.092040+00:00",
         "kind": "video",
         "video": {
@@ -2858,6 +3031,64 @@
           "watchUrl": "https://www.youtube.com/watch?v=8gOkTwEHTP8",
           "channel": "Y Combinator"
         }
+      },
+      {
+        "id": "ea42761fd101",
+        "category": "growth",
+        "lang": "en",
+        "title": "Earshot: speech to text that stays on your device",
+        "summary": "Earshot: speech to text that stays on your device I wrote about Cohere Transcript 2 Nano yesterday, and how I was able to get it working for real time transcription on my Mac. That model is still 933MB though, so too big to comfortably run in WebAssembly in…",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://simonwillison.net/2026/Dec/8/earshot/",
+        "publishedAt": "2026-12-08T22:38:00+00:00",
+        "subtopics": [
+          "AI & smart tools"
+        ],
+        "sources": [
+          {
+            "name": "Simon Willison",
+            "url": "https://simonwillison.net/2026/Dec/8/earshot/",
+            "publishedAt": "2026-12-08T22:38:00+00:00",
+            "tier": 3
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": false,
+        "score": 3.231,
+        "firstSeen": "2026-12-09T03:10:06.649096+00:00",
+        "kind": "article"
+      },
+      {
+        "id": "6c5bc784ddf9",
+        "category": "growth",
+        "lang": "en",
+        "title": "Quoting Anthropic",
+        "summary": "Starting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on. — Anthropic , Updates to our Usage Policy and cyber safeguards…",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://simonwillison.net/2026/Dec/8/anthropic/",
+        "publishedAt": "2026-12-08T19:17:25+00:00",
+        "subtopics": [
+          "AI & smart tools"
+        ],
+        "sources": [
+          {
+            "name": "Simon Willison",
+            "url": "https://simonwillison.net/2026/Dec/8/anthropic/",
+            "publishedAt": "2026-12-08T19:17:25+00:00",
+            "tier": 3
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": false,
+        "score": 3.196,
+        "firstSeen": "2026-12-09T03:10:06.649096+00:00",
+        "kind": "article"
       },
       {
         "id": "1087f03a13c9",
@@ -2884,8 +3115,37 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.218,
+        "score": 3.022,
         "firstSeen": "2026-12-08T17:36:12.946601+00:00",
+        "kind": "article"
+      },
+      {
+        "id": "e515b2b40b59",
+        "category": "growth",
+        "lang": "en",
+        "title": "Fraud prevention as a catalyst for growth",
+        "summary": "At financing platform Fundwell, the organization wanted to go beyond lending to build a full suite of digital and financial tools that could help businesses manage money more efficiently. It was struggling to scale, however.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/",
+        "publishedAt": "2026-12-09T14:22:13+00:00",
+        "subtopics": [
+          "Productivity & systems"
+        ],
+        "sources": [
+          {
+            "name": "MIT Technology Review",
+            "url": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/",
+            "publishedAt": "2026-12-09T14:22:13+00:00",
+            "tier": 2
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": false,
+        "score": 3.021,
+        "firstSeen": "2026-12-09T19:54:29.833271+00:00",
         "kind": "article"
       },
       {
@@ -2914,16 +3174,16 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.195,
+        "score": 3.005,
         "firstSeen": "2026-12-08T17:36:12.946601+00:00",
         "kind": "article"
       },
       {
-        "id": "a388511cbc44",
+        "id": "3ca74cf96ba6",
         "category": "growth",
         "lang": "en",
         "title": "datasette-llm 0.3a0",
-        "summary": "Release: datasette-llm 0.2a0 Installing Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM . datasette-llm now adds a datasette llm sub-command to Datasette which makes all of the standard LLM commands available.",
+        "summary": "Release: datasette-llm 0.3a0 Users with the new manage-llm-models permission can choose the default model for each purpose, and which models are allowed or blocked, at /-/llm . Settings in datasette.yaml take priority.",
         "needsSummary": true,
         "readMore": null,
         "url": "https://simonwillison.net/2026/Dec/7/datasette-llm-2/",
@@ -2937,20 +3197,14 @@
             "url": "https://simonwillison.net/2026/Dec/7/datasette-llm-2/",
             "publishedAt": "2026-12-07T07:03:41+00:00",
             "tier": 3
-          },
-          {
-            "name": "Simon Willison",
-            "url": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
-            "publishedAt": "2026-12-05T23:12:52+00:00",
-            "tier": 3
           }
         ],
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
-        "isNew": false,
-        "score": 3.058,
-        "firstSeen": "2026-12-06T00:43:47.477409+00:00",
+        "isNew": true,
+        "score": 2.906,
+        "firstSeen": "2026-12-12T21:29:50.364521+00:00",
         "kind": "article"
       },
       {
@@ -2979,37 +3233,8 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.046,
+        "score": 2.897,
         "firstSeen": "2026-12-07T18:20:51.430719+00:00",
-        "kind": "article"
-      },
-      {
-        "id": "e515b2b40b59",
-        "category": "growth",
-        "lang": "en",
-        "title": "Fraud prevention as a catalyst for growth",
-        "summary": "At financing platform Fundwell, the organization wanted to go beyond lending to build a full suite of digital and financial tools that could help businesses manage money more efficiently. It was struggling to scale, however.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/",
-        "publishedAt": "2026-12-09T14:22:13+00:00",
-        "subtopics": [
-          "Productivity & systems"
-        ],
-        "sources": [
-          {
-            "name": "MIT Technology Review",
-            "url": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/",
-            "publishedAt": "2026-12-09T14:22:13+00:00",
-            "tier": 2
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 3.042,
-        "firstSeen": "2026-12-09T19:54:29.833271+00:00",
         "kind": "article"
       },
       {
@@ -3037,7 +3262,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.021,
+        "score": 2.878,
         "firstSeen": "2026-12-09T19:54:29.833271+00:00",
         "kind": "article"
       },
@@ -3067,67 +3292,8 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 2.851,
+        "score": 2.755,
         "firstSeen": "2026-12-06T00:43:47.477409+00:00",
-        "kind": "article"
-      },
-      {
-        "id": "9ed20d42d186",
-        "category": "growth",
-        "lang": "en",
-        "title": "Quoting Joint statement from OpenAI and Anthropic",
-        "summary": "In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
-        "publishedAt": "2026-12-05T18:13:53+00:00",
-        "subtopics": [
-          "AI & smart tools"
-        ],
-        "sources": [
-          {
-            "name": "Simon Willison",
-            "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
-            "publishedAt": "2026-12-05T18:13:53+00:00",
-            "tier": 3
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 2.823,
-        "firstSeen": "2026-12-05T23:47:26.865743+00:00",
-        "kind": "article"
-      },
-      {
-        "id": "c7f27c3cd858",
-        "category": "growth",
-        "lang": "en",
-        "title": "Quoting Lawrence Lessig",
-        "summary": "The point is that we live in a society where all sorts of important people constantly use others to do their writing and speaking and preparation for speaking. All of us have adapted to that reality by ignoring the fact that the writing is not done…",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://simonwillison.net/2026/Dec/5/lawrence-lessig/",
-        "publishedAt": "2026-12-05T06:14:18+00:00",
-        "subtopics": [
-          "AI & smart tools",
-          "Presentation & speaking"
-        ],
-        "sources": [
-          {
-            "name": "Simon Willison",
-            "url": "https://simonwillison.net/2026/Dec/5/lawrence-lessig/",
-            "publishedAt": "2026-12-05T06:14:18+00:00",
-            "tier": 3
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 2.77,
-        "firstSeen": "2026-12-05T15:09:25.966246+00:00",
         "kind": "article"
       },
       {
@@ -3157,7 +3323,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 2.717,
+        "score": 2.697,
         "firstSeen": "2026-12-08T17:36:12.946601+00:00",
         "kind": "article"
       }
@@ -3197,7 +3363,7 @@
     {
       "id": "tagesschau-wirtschaft",
       "ok": true,
-      "items": 18,
+      "items": 16,
       "error": null
     },
     {
@@ -3340,9 +3506,9 @@
     }
   ],
   "filteredOut": {
-    "football": 55,
-    "news": 63,
+    "football": 44,
+    "news": 56,
     "medical": 17,
-    "growth": 40
+    "growth": 41
   }
 }
