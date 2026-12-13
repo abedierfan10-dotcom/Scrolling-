@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T20:51:40.651447+00:00",
+  "generatedAt": "2026-12-13T22:29:50.456446+00:00",
   "windowsDays": {
     "football": 3,
     "news": 7,
@@ -8,36 +8,6 @@
   },
   "tabs": {
     "football": [
-      {
-        "id": "90c97a5bb3d2",
-        "category": "football",
-        "lang": "en",
-        "title": "Brighton rediscover goalscoring touch to sink Everton and soar back up to third",
-        "summary": "Brighton moved up to third in the Premier League table after returning to winning ways with a 2-1 victory against Everton. The visitors finished strongly after they had found a way back through Tyler Dibling’s first goal for the club, but the Seagulls held on.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.theguardian.com/football/2026/dec/13/brighton-everton-premier-league-match-report",
-        "publishedAt": "2026-12-13T16:45:11+00:00",
-        "subtopics": [
-          "Premier League",
-          "Europa League",
-          "Results"
-        ],
-        "sources": [
-          {
-            "name": "The Guardian",
-            "url": "https://www.theguardian.com/football/2026/dec/13/brighton-everton-premier-league-match-report",
-            "publishedAt": "2026-12-13T16:45:11+00:00",
-            "tier": 2
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": true,
-        "score": 9.101,
-        "firstSeen": "2026-12-13T20:51:40.651447+00:00"
-      },
       {
         "id": "1734d466484a",
         "category": "football",
@@ -75,9 +45,115 @@
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
-        "isNew": true,
-        "score": 8.731,
+        "isNew": false,
+        "score": 8.569,
         "firstSeen": "2026-12-13T20:51:40.651447+00:00"
+      },
+      {
+        "id": "44f8da1679f6",
+        "category": "football",
+        "lang": "en",
+        "title": "Jackson hits hat-trick as Aston Villa demolish Coventry",
+        "summary": "If Aston Villa supporters were seeking concrete evidence that this iteration is moving in the right direction, then surely this demolition of Coventry was it. Nicolas Jackson, signed in a club-record deal in the summer, got a hat-trick and Alysson helped…",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.bbc.co.uk/sport/football/videos/cq808mmg0k5no?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-13T21:28:12+00:00",
+        "subtopics": [
+          "Premier League",
+          "Transfers"
+        ],
+        "sources": [
+          {
+            "name": "BBC Sport",
+            "url": "https://www.bbc.co.uk/sport/football/videos/cq808mmg0k5no?at_medium=RSS&at_campaign=rss",
+            "publishedAt": "2026-12-13T21:28:12+00:00",
+            "tier": 2
+          },
+          {
+            "name": "Sky Sports",
+            "url": "https://www.skysports.com/watch/video/13623478/coventry-0-6-aston-villa-premier-league-highlights",
+            "publishedAt": "2026-12-13T18:48:00+00:00",
+            "tier": 2
+          },
+          {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/football/2026/dec/13/coventry-aston-villa-premier-league-match-report",
+            "publishedAt": "2026-12-13T18:47:04+00:00",
+            "tier": 2
+          },
+          {
+            "name": "Sky Sports",
+            "url": "https://www.skysports.com/football/coventry-city-vs-aston-villa/report/559586",
+            "publishedAt": "2026-12-13T18:30:00+00:00",
+            "tier": 2
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": true,
+        "score": 7.995,
+        "firstSeen": "2026-12-13T22:29:50.456446+00:00",
+        "transfer": "OFFICIAL"
+      },
+      {
+        "id": "29127af43ea2",
+        "category": "football",
+        "lang": "en",
+        "title": "Man Utd stay in relegation zone after defeat by bottom side Palace",
+        "summary": "Manchester United remain in the Premier League relegation zone after Jean-Philippe Mateta's double secures a priceless victory for bottom club Crystal Palace.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.bbc.co.uk/sport/football/videos/cr5y199ld370o?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-13T21:37:00+00:00",
+        "subtopics": [
+          "Premier League",
+          "Results"
+        ],
+        "sources": [
+          {
+            "name": "BBC Sport",
+            "url": "https://www.bbc.co.uk/sport/football/videos/cr5y199ld370o?at_medium=RSS&at_campaign=rss",
+            "publishedAt": "2026-12-13T21:37:00+00:00",
+            "tier": 2
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": true,
+        "score": 7.91,
+        "firstSeen": "2026-12-13T22:29:50.456446+00:00"
+      },
+      {
+        "id": "ba296b7f6f4c",
+        "category": "football",
+        "lang": "en",
+        "title": "Man Utd sink deeper into trouble after defeat at bottom club Palace",
+        "summary": "Manchester United hit yet another new low as bottom club Crystal Palace beat them 2-1 to leave both sides level on points at the foot of the Premier League table.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.skysports.com/football/crystal-palace-vs-manchester-united/report/559587",
+        "publishedAt": "2026-12-13T21:00:00+00:00",
+        "subtopics": [
+          "Premier League",
+          "Results"
+        ],
+        "sources": [
+          {
+            "name": "Sky Sports",
+            "url": "https://www.skysports.com/football/crystal-palace-vs-manchester-united/report/559587",
+            "publishedAt": "2026-12-13T21:00:00+00:00",
+            "tier": 2
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": true,
+        "score": 7.848,
+        "firstSeen": "2026-12-13T22:29:50.456446+00:00"
       },
       {
         "id": "3dff0f8226dd",
@@ -105,38 +181,9 @@
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
-        "isNew": true,
-        "score": 7.816,
-        "firstSeen": "2026-12-13T20:51:40.651447+00:00"
-      },
-      {
-        "id": "be209ddf3a5c",
-        "category": "football",
-        "lang": "en",
-        "title": "England to follow Tuchel template at Women’s World Cup base in Brazil",
-        "summary": "Lionessess squad will fly out to games from single venue Camp close to Rio de Janeiro identified as first preference England Women will follow the travel blueprint of Thomas Tuchel’s 2026 World Cup campaign by basing themselves at a single venue throughout…",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.theguardian.com/football/2026/dec/12/sarina-wiegman-england-follow-thomas-tuchel-template-womens-world-cup-base-brazil",
-        "publishedAt": "2026-12-12T16:23:43+00:00",
-        "subtopics": [
-          "World Cup",
-          "Results"
-        ],
-        "sources": [
-          {
-            "name": "The Guardian",
-            "url": "https://www.theguardian.com/football/2026/dec/12/sarina-wiegman-england-follow-thomas-tuchel-template-womens-world-cup-base-brazil",
-            "publishedAt": "2026-12-12T16:23:43+00:00",
-            "tier": 2
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
         "isNew": false,
-        "score": 7.617,
-        "firstSeen": "2026-12-12T21:29:50.364521+00:00"
+        "score": 7.661,
+        "firstSeen": "2026-12-13T20:51:40.651447+00:00"
       },
       {
         "id": "76bd5aa36dce",
@@ -163,8 +210,8 @@
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
-        "isNew": true,
-        "score": 7.556,
+        "isNew": false,
+        "score": 7.415,
         "firstSeen": "2026-12-13T20:51:40.651447+00:00"
       },
       {
@@ -192,8 +239,8 @@
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
-        "isNew": true,
-        "score": 7.534,
+        "isNew": false,
+        "score": 7.394,
         "firstSeen": "2026-12-13T20:51:40.651447+00:00"
       },
       {
@@ -221,9 +268,44 @@
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
-        "isNew": true,
-        "score": 7.534,
+        "isNew": false,
+        "score": 7.394,
         "firstSeen": "2026-12-13T20:51:40.651447+00:00"
+      },
+      {
+        "id": "8b3f8da2b145",
+        "category": "football",
+        "lang": "en",
+        "title": "O'Nien gets first Premier League goal as Sunderland draw with Forest",
+        "summary": "Sunderland shared a lively 2-2 draw with Nottingham Forest at the Stadium of Light in a game where both sides led but neither could hold onto their advantage.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.bbc.co.uk/sport/football/videos/ck053dd930rpo?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-13T21:27:54+00:00",
+        "subtopics": [
+          "Premier League",
+          "Results"
+        ],
+        "sources": [
+          {
+            "name": "BBC Sport",
+            "url": "https://www.bbc.co.uk/sport/football/videos/ck053dd930rpo?at_medium=RSS&at_campaign=rss",
+            "publishedAt": "2026-12-13T21:27:54+00:00",
+            "tier": 2
+          },
+          {
+            "name": "Sky Sports",
+            "url": "https://www.skysports.com/football/sunderland-vs-nottingham-forest/report/559593",
+            "publishedAt": "2026-12-13T16:00:00+00:00",
+            "tier": 2
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": true,
+        "score": 7.194,
+        "firstSeen": "2026-12-13T22:29:50.456446+00:00"
       },
       {
         "id": "805e8fa049b0",
@@ -251,7 +333,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 7.104,
+        "score": 7.071,
         "firstSeen": "2026-12-12T00:04:41.406392+00:00"
       },
       {
@@ -280,8 +362,124 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 7.009,
+        "score": 6.98,
         "firstSeen": "2026-12-12T00:04:41.406392+00:00"
+      },
+      {
+        "id": "f634e52c9b3c",
+        "category": "football",
+        "lang": "en",
+        "title": "Pochettino 'not surprised' by Man Utd issues after defeat at Palace",
+        "summary": "Head coach Mauricio Pochettino says he is not surprised by what he has seen at Manchester United and insists they will keep working to improve after a 2-1 defeat at Crystal Palace in the Premier League.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.bbc.co.uk/sport/football/videos/cj62p4xgkwnvo?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-13T22:16:16+00:00",
+        "subtopics": [
+          "Premier League",
+          "Results"
+        ],
+        "sources": [
+          {
+            "name": "BBC Sport",
+            "url": "https://www.bbc.co.uk/sport/football/videos/cj62p4xgkwnvo?at_medium=RSS&at_campaign=rss",
+            "publishedAt": "2026-12-13T22:16:16+00:00",
+            "tier": 2
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": true,
+        "score": 6.477,
+        "firstSeen": "2026-12-13T22:29:50.456446+00:00"
+      },
+      {
+        "id": "a4f16a799703",
+        "category": "football",
+        "lang": "en",
+        "title": "Arsenal thrash Bournemouth to extend lead at top of table",
+        "summary": "Martin Odegaard scores twice as Arsenal get their Premier League title defence back on track with an emphatic win against Bournemouth at Emirates Stadium.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.bbc.co.uk/sport/football/videos/c8e39dd2w1x4o?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-13T21:29:13+00:00",
+        "subtopics": [
+          "Premier League",
+          "Results"
+        ],
+        "sources": [
+          {
+            "name": "BBC Sport",
+            "url": "https://www.bbc.co.uk/sport/football/videos/c8e39dd2w1x4o?at_medium=RSS&at_campaign=rss",
+            "publishedAt": "2026-12-13T21:29:13+00:00",
+            "tier": 2
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": true,
+        "score": 6.397,
+        "firstSeen": "2026-12-13T22:29:50.456446+00:00"
+      },
+      {
+        "id": "437956cdc2a2",
+        "category": "football",
+        "lang": "en",
+        "title": "Brighton end winless run with victory against Everton",
+        "summary": "Pascal Gross and Charalampos Kostoulas were on target as Brighton ende a four-match winless run in the Premier League with a deserved victory over a tepid Everton.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.bbc.co.uk/sport/football/videos/cmr4g11qy16go?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-13T21:28:04+00:00",
+        "subtopics": [
+          "Premier League",
+          "Results"
+        ],
+        "sources": [
+          {
+            "name": "BBC Sport",
+            "url": "https://www.bbc.co.uk/sport/football/videos/cmr4g11qy16go?at_medium=RSS&at_campaign=rss",
+            "publishedAt": "2026-12-13T21:28:04+00:00",
+            "tier": 2
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": true,
+        "score": 6.395,
+        "firstSeen": "2026-12-13T22:29:50.456446+00:00"
+      },
+      {
+        "id": "7b1496f15f66",
+        "category": "football",
+        "lang": "en",
+        "title": "Man Utd woes worsen as Mateta double sees bottom side Palace win",
+        "summary": "Highlights from the Premier League match between Crystal Palace and Manchester United.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.skysports.com/watch/video/13623526/crystal-palace-2-1-manchester-united-premier-league-highlights",
+        "publishedAt": "2026-12-13T21:12:00+00:00",
+        "subtopics": [
+          "Premier League",
+          "Results"
+        ],
+        "sources": [
+          {
+            "name": "Sky Sports",
+            "url": "https://www.skysports.com/watch/video/13623526/crystal-palace-2-1-manchester-united-premier-league-highlights",
+            "publishedAt": "2026-12-13T21:12:00+00:00",
+            "tier": 2
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": true,
+        "score": 6.368,
+        "firstSeen": "2026-12-13T22:29:50.456446+00:00"
       },
       {
         "id": "598063691bf6",
@@ -308,8 +506,8 @@
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
-        "isNew": true,
-        "score": 6.448,
+        "isNew": false,
+        "score": 6.285,
         "firstSeen": "2026-12-13T20:51:40.651447+00:00"
       },
       {
@@ -337,38 +535,9 @@
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
-        "isNew": true,
-        "score": 6.382,
-        "firstSeen": "2026-12-13T20:51:40.651447+00:00"
-      },
-      {
-        "id": "686d448056fe",
-        "category": "football",
-        "lang": "en",
-        "title": "Ipswich drop into relegation zone as Newcastle cruise to victory",
-        "summary": "Matias Fernandez-Pardo scores his first Premier League goals for Newcastle as the away side cruise past Ipswich Town 3-0 at Portman Road - a defeat which sees Ipswich drop into the Premier League relegation zone.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.bbc.co.uk/sport/football/videos/cvx2x6drwgd4o?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-12T19:59:32+00:00",
-        "subtopics": [
-          "Premier League",
-          "Results"
-        ],
-        "sources": [
-          {
-            "name": "BBC Sport",
-            "url": "https://www.bbc.co.uk/sport/football/videos/cvx2x6drwgd4o?at_medium=RSS&at_campaign=rss",
-            "publishedAt": "2026-12-12T19:59:32+00:00",
-            "tier": 2
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
         "isNew": false,
-        "score": 6.265,
-        "firstSeen": "2026-12-12T21:29:50.364521+00:00"
+        "score": 6.223,
+        "firstSeen": "2026-12-13T20:51:40.651447+00:00"
       },
       {
         "id": "f78659fb4a12",
@@ -395,8 +564,8 @@
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
-        "isNew": true,
-        "score": 6.062,
+        "isNew": false,
+        "score": 5.92,
         "firstSeen": "2026-12-13T20:51:40.651447+00:00"
       },
       {
@@ -424,8 +593,8 @@
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
-        "isNew": true,
-        "score": 6.053,
+        "isNew": false,
+        "score": 5.912,
         "firstSeen": "2026-12-13T20:51:40.651447+00:00"
       },
       {
@@ -453,8 +622,8 @@
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
-        "isNew": true,
-        "score": 6.043,
+        "isNew": false,
+        "score": 5.902,
         "firstSeen": "2026-12-13T20:51:40.651447+00:00"
       },
       {
@@ -483,95 +652,8 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.41,
+        "score": 5.388,
         "firstSeen": "2026-12-11T22:48:44.107954+00:00"
-      },
-      {
-        "id": "d934dff40d04",
-        "category": "football",
-        "lang": "en",
-        "title": "Man City draw with Chelsea in six-goal thriller after late own goal",
-        "summary": "An own goal from Levi Colwill six minutes from time helps Manchester City secure a 3-3 draw against Chelsea in the Premier League, in an eventful and contentious match at Etihad Stadium.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.bbc.co.uk/sport/football/videos/ck1ewq93n71zo?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-12T21:01:48+00:00",
-        "subtopics": [
-          "Premier League",
-          "Results"
-        ],
-        "sources": [
-          {
-            "name": "BBC Sport",
-            "url": "https://www.bbc.co.uk/sport/football/videos/ck1ewq93n71zo?at_medium=RSS&at_campaign=rss",
-            "publishedAt": "2026-12-12T21:01:48+00:00",
-            "tier": 2
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 4.811,
-        "firstSeen": "2026-12-12T21:29:50.364521+00:00"
-      },
-      {
-        "id": "f82cfdbb6348",
-        "category": "football",
-        "lang": "en",
-        "title": "Brentford move into top four with comfortable win at Fulham",
-        "summary": "Jaidon Anthony and Keane Lewis-Potter score early to guide Brentford to a comfortable 2-0 win at local rivals Fulham - a victory which moves the away side into the top four of the Premier League.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.bbc.co.uk/sport/football/videos/c3n0lwzrze90o?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-12T19:59:28+00:00",
-        "subtopics": [
-          "Premier League",
-          "Results"
-        ],
-        "sources": [
-          {
-            "name": "BBC Sport",
-            "url": "https://www.bbc.co.uk/sport/football/videos/c3n0lwzrze90o?at_medium=RSS&at_campaign=rss",
-            "publishedAt": "2026-12-12T19:59:28+00:00",
-            "tier": 2
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 4.765,
-        "firstSeen": "2026-12-12T21:29:50.364521+00:00"
-      },
-      {
-        "id": "656c385ffc3e",
-        "category": "football",
-        "lang": "en",
-        "title": "Liverpool frustrated by Leeds in goalless draw at Anfield",
-        "summary": "Liverpool's indifferent form continues as they're held to a goalless draw by Leeds United at Anfield in the Premier League.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.bbc.co.uk/sport/football/videos/c9gkl02n066zo?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-12T19:59:25+00:00",
-        "subtopics": [
-          "Premier League",
-          "Results"
-        ],
-        "sources": [
-          {
-            "name": "BBC Sport",
-            "url": "https://www.bbc.co.uk/sport/football/videos/c9gkl02n066zo?at_medium=RSS&at_campaign=rss",
-            "publishedAt": "2026-12-12T19:59:25+00:00",
-            "tier": 2
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 4.765,
-        "firstSeen": "2026-12-12T21:29:50.364521+00:00"
       },
       {
         "id": "99d107c72dc1",
@@ -599,7 +681,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 4.725,
+        "score": 4.657,
         "firstSeen": "2026-12-12T21:29:50.364521+00:00"
       }
     ],
@@ -629,8 +711,8 @@
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
-        "isNew": true,
-        "score": 8.546,
+        "isNew": false,
+        "score": 8.475,
         "firstSeen": "2026-12-13T20:51:40.651447+00:00"
       },
       {
@@ -664,8 +746,8 @@
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
-        "isNew": true,
-        "score": 7.691,
+        "isNew": false,
+        "score": 7.627,
         "firstSeen": "2026-12-13T20:51:40.651447+00:00"
       },
       {
@@ -693,8 +775,8 @@
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
-        "isNew": true,
-        "score": 7.522,
+        "isNew": false,
+        "score": 7.452,
         "firstSeen": "2026-12-13T20:51:40.651447+00:00"
       },
       {
@@ -729,7 +811,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 7.515,
+        "score": 7.445,
         "firstSeen": "2026-12-12T21:29:50.364521+00:00"
       },
       {
@@ -763,8 +845,8 @@
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
-        "isNew": true,
-        "score": 7.371,
+        "isNew": false,
+        "score": 7.314,
         "firstSeen": "2026-12-13T20:51:40.651447+00:00"
       },
       {
@@ -799,7 +881,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.844,
+        "score": 6.8,
         "firstSeen": "2026-12-12T21:29:50.364521+00:00"
       },
       {
@@ -835,7 +917,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.703,
+        "score": 6.662,
         "firstSeen": "2026-12-12T21:29:50.364521+00:00"
       },
       {
@@ -864,7 +946,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.647,
+        "score": 6.597,
         "firstSeen": "2026-12-11T22:48:44.107954+00:00"
       },
       {
@@ -893,7 +975,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.637,
+        "score": 6.588,
         "firstSeen": "2026-12-12T00:04:41.406392+00:00"
       },
       {
@@ -922,7 +1004,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.428,
+        "score": 6.394,
         "firstSeen": "2026-12-11T22:48:44.107954+00:00"
       },
       {
@@ -958,7 +1040,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.391,
+        "score": 6.358,
         "firstSeen": "2026-12-11T22:48:44.107954+00:00"
       },
       {
@@ -987,7 +1069,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.322,
+        "score": 6.29,
         "firstSeen": "2026-12-11T22:48:44.107954+00:00"
       },
       {
@@ -1022,7 +1104,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.313,
+        "score": 6.282,
         "firstSeen": "2026-12-11T22:48:44.107954+00:00"
       },
       {
@@ -1050,8 +1132,8 @@
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
-        "isNew": true,
-        "score": 6.308,
+        "isNew": false,
+        "score": 6.267,
         "firstSeen": "2026-12-13T20:51:40.651447+00:00"
       },
       {
@@ -1086,7 +1168,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.277,
+        "score": 6.246,
         "firstSeen": "2026-12-11T22:48:44.107954+00:00"
       },
       {
@@ -1115,7 +1197,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.259,
+        "score": 6.228,
         "firstSeen": "2026-12-11T22:48:44.107954+00:00"
       },
       {
@@ -1144,7 +1226,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.246,
+        "score": 6.216,
         "firstSeen": "2026-12-11T22:48:44.107954+00:00"
       },
       {
@@ -1173,7 +1255,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.147,
+        "score": 6.12,
         "firstSeen": "2026-12-11T22:48:44.107954+00:00"
       },
       {
@@ -1208,7 +1290,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.028,
+        "score": 6.003,
         "firstSeen": "2026-12-11T22:48:44.107954+00:00"
       },
       {
@@ -1243,7 +1325,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.998,
+        "score": 5.974,
         "firstSeen": "2026-12-10T21:54:52.617841+00:00"
       },
       {
@@ -1272,7 +1354,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.958,
+        "score": 5.935,
         "firstSeen": "2026-12-11T22:48:44.107954+00:00"
       },
       {
@@ -1307,7 +1389,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.948,
+        "score": 5.925,
         "firstSeen": "2026-12-10T21:54:52.617841+00:00"
       },
       {
@@ -1342,7 +1424,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.932,
+        "score": 5.909,
         "firstSeen": "2026-12-10T21:54:52.617841+00:00"
       },
       {
@@ -1377,7 +1459,65 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.925,
+        "score": 5.903,
+        "firstSeen": "2026-12-10T21:54:52.617841+00:00"
+      },
+      {
+        "id": "ccde6073bf30",
+        "category": "news",
+        "lang": "de",
+        "title": "Marktbericht: Münchener Rück wird für 2027 etwas vorsichtiger",
+        "summary": "In seiner Gewinnprognose für 2027 bleibt Münchener Rück zwar leicht unter dem laufenden Rekordjahr, aber weiter auf hohem Niveau. Der Rückversicherer zahlt so viel Dividende wie sonst kein DAX-Konzern.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.tagesschau.de/wirtschaft/finanzen/mb-mittag-munichre-100.html",
+        "publishedAt": "2026-12-10T12:49:57+00:00",
+        "subtopics": [
+          "Germany",
+          "Business"
+        ],
+        "sources": [
+          {
+            "name": "Tagesschau",
+            "url": "https://www.tagesschau.de/wirtschaft/finanzen/mb-mittag-munichre-100.html",
+            "publishedAt": "2026-12-10T12:49:57+00:00",
+            "tier": 1
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": false,
+        "score": 5.89,
+        "firstSeen": "2026-12-10T21:54:52.617841+00:00"
+      },
+      {
+        "id": "070f86b614b4",
+        "category": "news",
+        "lang": "de",
+        "title": "Schneller Wohnungen planen: Bundestag beschließt neues Baurecht",
+        "summary": "Der Wohnungsbau in Deutschland soll vereinfacht werden und schneller gehen. Die schwarz-rote Koalition hat eine entsprechende Änderung des Baurechts beschlossen.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.tagesschau.de/inland/bauen-soll-schneller-gehen-100.html",
+        "publishedAt": "2026-12-10T12:42:53+00:00",
+        "subtopics": [
+          "Germany",
+          "Government"
+        ],
+        "sources": [
+          {
+            "name": "Tagesschau",
+            "url": "https://www.tagesschau.de/inland/bauen-soll-schneller-gehen-100.html",
+            "publishedAt": "2026-12-10T12:42:53+00:00",
+            "tier": 1
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": false,
+        "score": 5.888,
         "firstSeen": "2026-12-10T21:54:52.617841+00:00"
       },
       {
@@ -1412,66 +1552,8 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.915,
+        "score": 5.869,
         "firstSeen": "2026-12-12T21:29:50.364521+00:00"
-      },
-      {
-        "id": "ccde6073bf30",
-        "category": "news",
-        "lang": "de",
-        "title": "Marktbericht: Münchener Rück wird für 2027 etwas vorsichtiger",
-        "summary": "In seiner Gewinnprognose für 2027 bleibt Münchener Rück zwar leicht unter dem laufenden Rekordjahr, aber weiter auf hohem Niveau. Der Rückversicherer zahlt so viel Dividende wie sonst kein DAX-Konzern.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.tagesschau.de/wirtschaft/finanzen/mb-mittag-munichre-100.html",
-        "publishedAt": "2026-12-10T12:49:57+00:00",
-        "subtopics": [
-          "Germany",
-          "Business"
-        ],
-        "sources": [
-          {
-            "name": "Tagesschau",
-            "url": "https://www.tagesschau.de/wirtschaft/finanzen/mb-mittag-munichre-100.html",
-            "publishedAt": "2026-12-10T12:49:57+00:00",
-            "tier": 1
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 5.912,
-        "firstSeen": "2026-12-10T21:54:52.617841+00:00"
-      },
-      {
-        "id": "070f86b614b4",
-        "category": "news",
-        "lang": "de",
-        "title": "Schneller Wohnungen planen: Bundestag beschließt neues Baurecht",
-        "summary": "Der Wohnungsbau in Deutschland soll vereinfacht werden und schneller gehen. Die schwarz-rote Koalition hat eine entsprechende Änderung des Baurechts beschlossen.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.tagesschau.de/inland/bauen-soll-schneller-gehen-100.html",
-        "publishedAt": "2026-12-10T12:42:53+00:00",
-        "subtopics": [
-          "Germany",
-          "Government"
-        ],
-        "sources": [
-          {
-            "name": "Tagesschau",
-            "url": "https://www.tagesschau.de/inland/bauen-soll-schneller-gehen-100.html",
-            "publishedAt": "2026-12-10T12:42:53+00:00",
-            "tier": 1
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 5.91,
-        "firstSeen": "2026-12-10T21:54:52.617841+00:00"
       },
       {
         "id": "c25ab0c1d7e2",
@@ -1505,7 +1587,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.881,
+        "score": 5.86,
         "firstSeen": "2026-12-10T21:54:52.617841+00:00"
       },
       {
@@ -1540,7 +1622,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.865,
+        "score": 5.844,
         "firstSeen": "2026-12-10T21:54:52.617841+00:00"
       },
       {
@@ -1570,7 +1652,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.806,
+        "score": 5.787,
         "firstSeen": "2026-12-10T21:54:52.617841+00:00"
       },
       {
@@ -1605,7 +1687,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.789,
+        "score": 5.77,
         "firstSeen": "2026-12-10T21:54:52.617841+00:00"
       },
       {
@@ -1634,7 +1716,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.706,
+        "score": 5.689,
         "firstSeen": "2026-12-09T19:54:29.833271+00:00"
       },
       {
@@ -1669,7 +1751,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.699,
+        "score": 5.683,
         "firstSeen": "2026-12-09T19:54:29.833271+00:00"
       },
       {
@@ -1698,7 +1780,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.667,
+        "score": 5.651,
         "firstSeen": "2026-12-09T19:54:29.833271+00:00"
       },
       {
@@ -1728,7 +1810,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.643,
+        "score": 5.628,
         "firstSeen": "2026-12-09T19:54:29.833271+00:00"
       }
     ],
@@ -1761,7 +1843,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 14.093,
+        "score": 14.077,
         "firstSeen": "2026-12-10T21:54:52.617841+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": true,
@@ -1794,7 +1876,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 10.192,
+        "score": 10.18,
         "firstSeen": "2026-12-08T17:36:12.946601+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": true
@@ -1826,7 +1908,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 7.832,
+        "score": 7.815,
         "firstSeen": "2026-11-06T14:44:19.438149+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": false
@@ -1858,7 +1940,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 7.593,
+        "score": 7.577,
         "firstSeen": "2026-12-10T21:54:52.617841+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": false
@@ -1890,7 +1972,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 7.192,
+        "score": 7.18,
         "firstSeen": "2026-11-16T14:38:43.770719+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": false
@@ -1921,7 +2003,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 7.024,
+        "score": 7.014,
         "firstSeen": "2026-12-07T18:20:51.430719+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": false
@@ -1953,7 +2035,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.523,
+        "score": 6.516,
         "firstSeen": "2026-12-04T09:27:40.533827+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": false
@@ -1983,7 +2065,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.38,
+        "score": 6.367,
         "firstSeen": "2026-12-09T19:54:29.833271+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": false
@@ -2014,7 +2096,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.08,
+        "score": 6.067,
         "firstSeen": "2026-12-09T19:54:29.833271+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": false
@@ -2044,7 +2126,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 4.18,
+        "score": 4.167,
         "firstSeen": "2026-12-09T19:54:29.833271+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": false
@@ -2074,7 +2156,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 4.18,
+        "score": 4.167,
         "firstSeen": "2026-12-09T19:54:29.833271+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": false
@@ -2104,7 +2186,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 4.18,
+        "score": 4.167,
         "firstSeen": "2026-12-09T19:54:29.833271+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": false
@@ -2135,13 +2217,80 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 4.111,
+        "score": 4.098,
         "firstSeen": "2026-12-08T17:36:12.946601+00:00",
         "evidence": "trade_press",
         "matridermRelevant": false
       }
     ],
     "growth": [
+      {
+        "id": "f91870115aad",
+        "category": "growth",
+        "lang": "en",
+        "title": "AI Broke Cybersecurity — Can It Fix It? | Mikko Hypponen | TED",
+        "summary": "Cybersecurity researcher Mikko Hypponen saw AI's hacking skills coming years before his peers believed him. In a year when rogue AI agents have broken out of their sandboxes and even hacked crypto exchanges, he explains where security vulnerabilities come…",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.youtube.com/watch?v=AwqbYqltMbI",
+        "publishedAt": "2026-12-13T22:00:31+00:00",
+        "subtopics": [
+          "AI & smart tools",
+          "Communication"
+        ],
+        "sources": [
+          {
+            "name": "TED",
+            "url": "https://www.youtube.com/watch?v=AwqbYqltMbI",
+            "publishedAt": "2026-12-13T22:00:31+00:00",
+            "tier": 2
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": true,
+        "score": 6.578,
+        "firstSeen": "2026-12-13T22:29:50.456446+00:00",
+        "kind": "video",
+        "video": {
+          "id": "AwqbYqltMbI",
+          "thumbUrl": "https://i2.ytimg.com/vi/AwqbYqltMbI/hqdefault.jpg",
+          "duration": null,
+          "watchUrl": "https://www.youtube.com/watch?v=AwqbYqltMbI",
+          "channel": "TED"
+        }
+      },
+      {
+        "id": "ee9a46c1cdca",
+        "category": "growth",
+        "lang": "en",
+        "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+        "summary": "It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's new GPT-6.3 Astra is its talent for 2D and 3D animation and modeling. I'll share some of my own experiments and…",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+        "publishedAt": "2026-12-13T22:16:51+00:00",
+        "subtopics": [
+          "AI & smart tools",
+          "Communication"
+        ],
+        "sources": [
+          {
+            "name": "Simon Willison",
+            "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+            "publishedAt": "2026-12-13T22:16:51+00:00",
+            "tier": 3
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": true,
+        "score": 5.49,
+        "firstSeen": "2026-12-13T22:29:50.456446+00:00",
+        "kind": "article"
+      },
       {
         "id": "1b10d6a7f715",
         "category": "growth",
@@ -2167,7 +2316,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 4.215,
+        "score": 4.181,
         "firstSeen": "2026-12-11T22:48:44.107954+00:00",
         "kind": "article"
       },
@@ -2196,7 +2345,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 4.11,
+        "score": 4.078,
         "firstSeen": "2026-12-11T22:48:44.107954+00:00",
         "kind": "article"
       },
@@ -2225,7 +2374,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 4.049,
+        "score": 4.019,
         "firstSeen": "2026-12-11T22:48:44.107954+00:00",
         "kind": "article"
       },
@@ -2254,7 +2403,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 4.036,
+        "score": 3.999,
         "firstSeen": "2026-12-12T21:29:50.364521+00:00",
         "kind": "article"
       },
@@ -2289,7 +2438,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.978,
+        "score": 3.942,
         "firstSeen": "2026-12-06T00:43:47.477409+00:00",
         "kind": "article"
       },
@@ -2318,7 +2467,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.823,
+        "score": 3.822,
         "firstSeen": "2026-12-10T21:54:52.617841+00:00",
         "kind": "video",
         "video": {
@@ -2354,7 +2503,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.823,
+        "score": 3.822,
         "firstSeen": "2026-12-10T21:54:52.617841+00:00",
         "kind": "video",
         "video": {
@@ -2392,7 +2541,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.819,
+        "score": 3.807,
         "firstSeen": "2026-12-09T03:10:06.649096+00:00",
         "kind": "video",
         "video": {
@@ -2428,7 +2577,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.765,
+        "score": 3.763,
         "firstSeen": "2026-12-08T17:36:12.946601+00:00",
         "kind": "video",
         "video": {
@@ -2464,7 +2613,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.737,
+        "score": 3.735,
         "firstSeen": "2026-12-06T23:52:21.745133+00:00",
         "kind": "video",
         "video": {
@@ -2474,35 +2623,6 @@
           "watchUrl": "https://www.youtube.com/watch?v=gsHOvTvSJ_0",
           "channel": "TED"
         }
-      },
-      {
-        "id": "4ca305deafd7",
-        "category": "growth",
-        "lang": "en",
-        "title": "Unpatched critical vulnerabilities in orjson",
-        "summary": "Unpatched critical vulnerabilities in orjson Trail of Bits found critical vulnerabilities in the orjson Python/C JSON parsing library, and were unable to get the maintainer to release a patched version. If you use it to handle JSON from untrusted sources (a…",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
-        "publishedAt": "2026-12-11T08:30:19+00:00",
-        "subtopics": [
-          "AI & smart tools"
-        ],
-        "sources": [
-          {
-            "name": "Simon Willison",
-            "url": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
-            "publishedAt": "2026-12-11T08:30:19+00:00",
-            "tier": 3
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 3.722,
-        "firstSeen": "2026-12-11T22:48:44.107954+00:00",
-        "kind": "article"
       },
       {
         "id": "25248f0bc16c",
@@ -2530,7 +2650,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.717,
+        "score": 3.715,
         "firstSeen": "2026-12-05T23:47:26.865743+00:00",
         "kind": "video",
         "video": {
@@ -2566,45 +2686,38 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.716,
+        "score": 3.694,
         "firstSeen": "2026-12-10T21:54:52.617841+00:00",
         "kind": "article"
       },
       {
-        "id": "52ca81af7e6f",
+        "id": "4ca305deafd7",
         "category": "growth",
         "lang": "en",
-        "title": "5 Ideas for Better Government in the US | Jeff Maurer | TED",
-        "summary": "Should the US Constitution protect your DNA? Your voice?",
+        "title": "Unpatched critical vulnerabilities in orjson",
+        "summary": "Unpatched critical vulnerabilities in orjson Trail of Bits found critical vulnerabilities in the orjson Python/C JSON parsing library, and were unable to get the maintainer to release a patched version. If you use it to handle JSON from untrusted sources (a…",
         "needsSummary": true,
         "readMore": null,
-        "url": "https://www.youtube.com/watch?v=oHj_Bss8ipc",
-        "publishedAt": "2026-12-03T16:00:21+00:00",
+        "url": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
+        "publishedAt": "2026-12-11T08:30:19+00:00",
         "subtopics": [
-          "Entrepreneurship"
+          "AI & smart tools"
         ],
         "sources": [
           {
-            "name": "TED",
-            "url": "https://www.youtube.com/watch?v=oHj_Bss8ipc",
-            "publishedAt": "2026-12-03T16:00:21+00:00",
-            "tier": 2
+            "name": "Simon Willison",
+            "url": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
+            "publishedAt": "2026-12-11T08:30:19+00:00",
+            "tier": 3
           }
         ],
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.678,
-        "firstSeen": "2026-12-04T09:27:40.533827+00:00",
-        "kind": "video",
-        "video": {
-          "id": "oHj_Bss8ipc",
-          "thumbUrl": "https://i4.ytimg.com/vi/oHj_Bss8ipc/hqdefault.jpg",
-          "duration": null,
-          "watchUrl": "https://www.youtube.com/watch?v=oHj_Bss8ipc",
-          "channel": "TED"
-        }
+        "score": 3.693,
+        "firstSeen": "2026-12-11T22:48:44.107954+00:00",
+        "kind": "article"
       },
       {
         "id": "ea0fb78824d2",
@@ -2632,7 +2745,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.674,
+        "score": 3.653,
         "firstSeen": "2026-12-10T21:54:52.617841+00:00",
         "kind": "article"
       },
@@ -2661,7 +2774,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.623,
+        "score": 3.615,
         "firstSeen": "2026-12-07T18:20:51.430719+00:00",
         "kind": "video",
         "video": {
@@ -2697,7 +2810,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.458,
+        "score": 3.442,
         "firstSeen": "2026-12-09T19:54:29.833271+00:00",
         "kind": "article"
       },
@@ -2726,7 +2839,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.441,
+        "score": 3.426,
         "firstSeen": "2026-12-09T19:54:29.833271+00:00",
         "kind": "article"
       },
@@ -2755,7 +2868,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.403,
+        "score": 3.402,
         "firstSeen": "2026-12-05T00:35:25.315067+00:00",
         "kind": "video",
         "video": {
@@ -2791,7 +2904,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.396,
+        "score": 3.395,
         "firstSeen": "2026-12-05T00:35:25.315067+00:00",
         "kind": "video",
         "video": {
@@ -2827,7 +2940,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.343,
+        "score": 3.323,
         "firstSeen": "2026-12-10T21:54:52.617841+00:00",
         "kind": "article"
       },
@@ -2856,9 +2969,45 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.272,
+        "score": 3.254,
         "firstSeen": "2026-12-10T21:54:52.617841+00:00",
         "kind": "article"
+      },
+      {
+        "id": "770fdcb15a4d",
+        "category": "growth",
+        "lang": "en",
+        "title": "Startup School Europe 2027!",
+        "summary": "Startup School is coming to the UK! Hear from Paul Graham, Garry Tan, and founders like James Hawkins from PostHog, Philip Johnston from Starcloud, and Hiroki Takeuchi from GoCardless.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.youtube.com/shorts/8gOkTwEHTP8",
+        "publishedAt": "2026-11-25T17:19:05+00:00",
+        "subtopics": [
+          "Entrepreneurship"
+        ],
+        "sources": [
+          {
+            "name": "Y Combinator",
+            "url": "https://www.youtube.com/shorts/8gOkTwEHTP8",
+            "publishedAt": "2026-11-25T17:19:05+00:00",
+            "tier": 3
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": false,
+        "score": 3.243,
+        "firstSeen": "2026-11-25T17:44:48.092040+00:00",
+        "kind": "video",
+        "video": {
+          "id": "8gOkTwEHTP8",
+          "thumbUrl": "https://i1.ytimg.com/vi/8gOkTwEHTP8/hqdefault.jpg",
+          "duration": null,
+          "watchUrl": "https://www.youtube.com/watch?v=8gOkTwEHTP8",
+          "channel": "Y Combinator"
+        }
       },
       {
         "id": "88bb3f2e1967",
@@ -2891,45 +3040,9 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.253,
+        "score": 3.235,
         "firstSeen": "2026-12-10T21:54:52.617841+00:00",
         "kind": "article"
-      },
-      {
-        "id": "770fdcb15a4d",
-        "category": "growth",
-        "lang": "en",
-        "title": "Startup School Europe 2027!",
-        "summary": "Startup School is coming to the UK! Hear from Paul Graham, Garry Tan, and founders like James Hawkins from PostHog, Philip Johnston from Starcloud, and Hiroki Takeuchi from GoCardless.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.youtube.com/shorts/8gOkTwEHTP8",
-        "publishedAt": "2026-11-25T17:19:05+00:00",
-        "subtopics": [
-          "Entrepreneurship"
-        ],
-        "sources": [
-          {
-            "name": "Y Combinator",
-            "url": "https://www.youtube.com/shorts/8gOkTwEHTP8",
-            "publishedAt": "2026-11-25T17:19:05+00:00",
-            "tier": 3
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 3.244,
-        "firstSeen": "2026-11-25T17:44:48.092040+00:00",
-        "kind": "video",
-        "video": {
-          "id": "8gOkTwEHTP8",
-          "thumbUrl": "https://i1.ytimg.com/vi/8gOkTwEHTP8/hqdefault.jpg",
-          "duration": null,
-          "watchUrl": "https://www.youtube.com/watch?v=8gOkTwEHTP8",
-          "channel": "Y Combinator"
-        }
       },
       {
         "id": "eb05ed311a74",
@@ -2962,7 +3075,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.242,
+        "score": 3.224,
         "firstSeen": "2026-12-10T21:54:52.617841+00:00",
         "kind": "article"
       },
@@ -2991,7 +3104,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.016,
+        "score": 3.004,
         "firstSeen": "2026-12-09T03:10:06.649096+00:00",
         "kind": "article"
       },
@@ -3020,7 +3133,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 2.999,
+        "score": 2.998,
         "firstSeen": "2026-12-09T19:54:29.833271+00:00",
         "kind": "article"
       },
@@ -3049,7 +3162,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 2.991,
+        "score": 2.98,
         "firstSeen": "2026-12-09T03:10:06.649096+00:00",
         "kind": "article"
       },
@@ -3078,7 +3191,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 2.869,
+        "score": 2.86,
         "firstSeen": "2026-12-08T17:36:12.946601+00:00",
         "kind": "article"
       },
@@ -3108,7 +3221,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 2.857,
+        "score": 2.848,
         "firstSeen": "2026-12-08T17:36:12.946601+00:00",
         "kind": "article"
       },
@@ -3137,7 +3250,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 2.787,
+        "score": 2.78,
         "firstSeen": "2026-12-12T21:29:50.364521+00:00",
         "kind": "article"
       },
@@ -3167,7 +3280,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 2.78,
+        "score": 2.774,
         "firstSeen": "2026-12-07T18:20:51.430719+00:00",
         "kind": "article"
       },
@@ -3196,7 +3309,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 2.767,
+        "score": 2.761,
         "firstSeen": "2026-12-09T19:54:29.833271+00:00",
         "kind": "article"
       },
@@ -3227,38 +3340,8 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 2.676,
+        "score": 2.675,
         "firstSeen": "2026-12-08T17:36:12.946601+00:00",
-        "kind": "article"
-      },
-      {
-        "id": "b88301ac2e25",
-        "category": "growth",
-        "lang": "en",
-        "title": "What Income Makes You Rich? [2025 Latest Data]",
-        "summary": "Have you ever wondered what it really means to be rich? Is it a certain salary?",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://ofdollarsanddata.com/what-is-considered-rich/",
-        "publishedAt": "2026-12-01T08:15:33+00:00",
-        "subtopics": [
-          "Communication",
-          "Relationships"
-        ],
-        "sources": [
-          {
-            "name": "Of Dollars And Data",
-            "url": "https://ofdollarsanddata.com/what-is-considered-rich/",
-            "publishedAt": "2026-12-01T08:15:33+00:00",
-            "tier": 3
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 2.536,
-        "firstSeen": "2026-12-02T01:05:02.818586+00:00",
         "kind": "article"
       }
     ]
@@ -3440,9 +3523,9 @@
     }
   ],
   "filteredOut": {
-    "football": 47,
+    "football": 49,
     "news": 62,
     "medical": 17,
-    "growth": 42
+    "growth": 41
   }
 }
