@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T12:54:22.987895+00:00",
+  "generatedAt": "2026-12-19T20:50:33.146224+00:00",
   "windowsDays": {
     "football": 3,
     "news": 7,
@@ -8,6 +8,47 @@
   },
   "tabs": {
     "football": [
+      {
+        "id": "cd755372eecb",
+        "category": "football",
+        "lang": "en",
+        "title": "Calvert-Lewin at the double as Leeds see off 10-man Fulham",
+        "summary": "As Christmas specials go, Leeds eventually played all the right notes, but not necessarily in the right order, as they secured victory despite a disjointed display. It was a confused performance as they struggled to break down 10-man Fulham, Dominic…",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.bbc.co.uk/sport/football/videos/cmq5v990lle9o?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-19T20:00:31+00:00",
+        "subtopics": [
+          "Premier League",
+          "Results"
+        ],
+        "sources": [
+          {
+            "name": "BBC Sport",
+            "url": "https://www.bbc.co.uk/sport/football/videos/cmq5v990lle9o?at_medium=RSS&at_campaign=rss",
+            "publishedAt": "2026-12-19T20:00:31+00:00",
+            "tier": 2
+          },
+          {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/football/2026/dec/19/leeds-fulham-premier-league-match-report",
+            "publishedAt": "2026-12-19T17:34:56+00:00",
+            "tier": 2
+          },
+          {
+            "name": "Sky Sports",
+            "url": "https://www.skysports.com/watch/video/13625827/leeds-3-0-fulham-premier-league-highlights",
+            "publishedAt": "2026-12-19T17:24:00+00:00",
+            "tier": 2
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": true,
+        "score": 9.514,
+        "firstSeen": "2026-12-19T20:50:33.146224+00:00"
+      },
       {
         "id": "1e4e276a90f6",
         "category": "football",
@@ -34,37 +75,95 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 9.013,
+        "score": 8.889,
         "firstSeen": "2026-12-17T12:17:29.022106+00:00"
       },
       {
-        "id": "44f902043614",
+        "id": "d6a15fca9fa2",
         "category": "football",
         "lang": "en",
-        "title": "Arsenal to face PSG in Champions League play-off",
-        "summary": "Arsenal will face Paris St-Germain in the knockout stage play-offs of the Women's Champions League.",
+        "title": "Gakpo nets twice as Liverpool beat Spurs to keep pressure on top two",
+        "summary": "Cody Gakpo's double gives Liverpool a 2-1 win over Tottenham in a tightly contested fixture, to move third in the Premier League.",
         "needsSummary": true,
         "readMore": null,
-        "url": "https://www.bbc.co.uk/sport/football/articles/ck1wrrvxx89eo?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-18T12:57:18+00:00",
+        "url": "https://www.bbc.co.uk/sport/football/videos/cx8dvllr906vo?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-19T20:17:15+00:00",
         "subtopics": [
-          "Champions League",
-          "Upcoming"
+          "Premier League",
+          "Results"
         ],
         "sources": [
           {
             "name": "BBC Sport",
-            "url": "https://www.bbc.co.uk/sport/football/articles/ck1wrrvxx89eo?at_medium=RSS&at_campaign=rss",
-            "publishedAt": "2026-12-18T12:57:18+00:00",
+            "url": "https://www.bbc.co.uk/sport/football/videos/cx8dvllr906vo?at_medium=RSS&at_campaign=rss",
+            "publishedAt": "2026-12-19T20:17:15+00:00",
             "tier": 2
           }
         ],
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
-        "isNew": false,
-        "score": 7.806,
-        "firstSeen": "2026-12-18T13:33:37.933484+00:00"
+        "isNew": true,
+        "score": 7.943,
+        "firstSeen": "2026-12-19T20:50:33.146224+00:00"
+      },
+      {
+        "id": "16fa7ac456dd",
+        "category": "football",
+        "lang": "en",
+        "title": "Pizza-throwing rivalry has gone cold but Arteta’s revival offers Pochettino hope | Jonathan Wilson",
+        "summary": "There’ll be no buffet chicanery, just barbs, when leaders Arsenal and fast-fading Manchester United collide on Sunday On Valentine’s Day 1891, Newton Heath LYR (Lancashire & Yorkshire Railway) made the 30-mile trip south to take on Crewe Alexandra in the…",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.theguardian.com/football/2026/dec/19/pizza-throwing-rivalry-arsenal-manchester-united-mikel-arteta-mauricio-pochettino",
+        "publishedAt": "2026-12-19T20:00:45+00:00",
+        "subtopics": [
+          "Premier League",
+          "Results"
+        ],
+        "sources": [
+          {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/football/2026/dec/19/pizza-throwing-rivalry-arsenal-manchester-united-mikel-arteta-mauricio-pochettino",
+            "publishedAt": "2026-12-19T20:00:45+00:00",
+            "tier": 2
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": true,
+        "score": 7.915,
+        "firstSeen": "2026-12-19T20:50:33.146224+00:00"
+      },
+      {
+        "id": "5e4482a8a0d9",
+        "category": "football",
+        "lang": "en",
+        "title": "Haaland scores twice as Man City beat Hull to keep pressure on Arsenal",
+        "summary": "Erling Haaland scores either side of half-time to give Manchester City just their second win in the Premier League in two months, with a 2-1 victory over Hull City at the Etihad to move to within three points of champions Arsenal at the top of the table.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.bbc.co.uk/sport/football/videos/ck868ee7wx5no?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-19T20:00:18+00:00",
+        "subtopics": [
+          "Premier League",
+          "Results"
+        ],
+        "sources": [
+          {
+            "name": "BBC Sport",
+            "url": "https://www.bbc.co.uk/sport/football/videos/ck868ee7wx5no?at_medium=RSS&at_campaign=rss",
+            "publishedAt": "2026-12-19T20:00:18+00:00",
+            "tier": 2
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": true,
+        "score": 7.914,
+        "firstSeen": "2026-12-19T20:50:33.146224+00:00"
       },
       {
         "id": "bfd7e0d18447",
@@ -92,28 +191,28 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 7.547,
+        "score": 7.415,
         "firstSeen": "2026-12-17T12:17:29.022106+00:00"
       },
       {
-        "id": "13409d178d32",
+        "id": "0ff540e3ec8b",
         "category": "football",
         "lang": "en",
-        "title": "Brentford v Newcastle United: Premier League – live",
-        "summary": "⚽ Latest updates from the 12.30pm GMT kick-off ⚽ Live scores | Tables | Message Niall Newcastle kick off and spring upfield quickly … Na, na na, na na na naaaaa … “Hey Jude” rings out over the Gtech PA, and we’re just about ready to go. Continue reading...",
+        "title": "Spurs denied 'clear penalty' in Liverpool defeat - De Zerbi",
+        "summary": "Tottenham manager Roberto De Zerbi questions VAR's decision not to award his side a penalty for Bradley Barcola's challenge on Destiny Udogie following their 2-1 Premier League defeat at Liverpool.",
         "needsSummary": true,
         "readMore": null,
-        "url": "https://www.theguardian.com/football/live/2026/dec/19/brentford-v-newcastle-united-premier-league-live",
-        "publishedAt": "2026-12-19T12:39:44+00:00",
+        "url": "https://www.bbc.co.uk/sport/football/videos/cvn0d07gz05jo?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-19T20:41:48+00:00",
         "subtopics": [
           "Premier League",
-          "Upcoming"
+          "Results"
         ],
         "sources": [
           {
-            "name": "The Guardian",
-            "url": "https://www.theguardian.com/football/live/2026/dec/19/brentford-v-newcastle-united-premier-league-live",
-            "publishedAt": "2026-12-19T12:39:44+00:00",
+            "name": "BBC Sport",
+            "url": "https://www.bbc.co.uk/sport/football/videos/cvn0d07gz05jo?at_medium=RSS&at_campaign=rss",
+            "publishedAt": "2026-12-19T20:41:48+00:00",
             "tier": 2
           }
         ],
@@ -121,8 +220,240 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": true,
-        "score": 5.975,
-        "firstSeen": "2026-12-19T12:54:22.987895+00:00"
+        "score": 6.485,
+        "firstSeen": "2026-12-19T20:50:33.146224+00:00"
+      },
+      {
+        "id": "729b8630cbf9",
+        "category": "football",
+        "lang": "en",
+        "title": "'It's a clear foul!' Maddison and Redknapp agree on Spurs' penalty appeal",
+        "summary": "James Maddison claimed that Tottenham Hotspur were denied a clear penalty for a foul on Destiny Udogie by Liverpool's Bradley Barcola. in Spurs' 2-1 defeat at Anfield in the Premier League.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.skysports.com/watch/video/13625936/james-maddison-claims-spurs-denied-clear-penalty-at-anfield-jamie-redknapp-its-a-penalty",
+        "publishedAt": "2026-12-19T20:20:00+00:00",
+        "subtopics": [
+          "Premier League",
+          "Results"
+        ],
+        "sources": [
+          {
+            "name": "Sky Sports",
+            "url": "https://www.skysports.com/watch/video/13625936/james-maddison-claims-spurs-denied-clear-penalty-at-anfield-jamie-redknapp-its-a-penalty",
+            "publishedAt": "2026-12-19T20:20:00+00:00",
+            "tier": 2
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": true,
+        "score": 6.447,
+        "firstSeen": "2026-12-19T20:50:33.146224+00:00"
+      },
+      {
+        "id": "5ae66413692c",
+        "category": "football",
+        "lang": "en",
+        "title": "European football: Afonso Moreira double sends Leverkusen top; Milan held by Como",
+        "summary": "Leverkusen cruise to 4-1 win over 10-man Frankfurt Milan seven points adrift of Lazio heading into break Hosts Bayer Leverkusen eased past 10-man Eintracht Frankfurt 4-1 to go top of the Bundesliga after taking an early lead ⁠and then soaking up ⁠almost 50…",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.theguardian.com/football/2026/dec/19/european-football-borussia-dortmund-barcelona-milan-roma-psg",
+        "publishedAt": "2026-12-19T20:12:14+00:00",
+        "subtopics": [
+          "Bundesliga",
+          "Results"
+        ],
+        "sources": [
+          {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/football/2026/dec/19/european-football-borussia-dortmund-barcelona-milan-roma-psg",
+            "publishedAt": "2026-12-19T20:12:14+00:00",
+            "tier": 2
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": true,
+        "score": 6.434,
+        "firstSeen": "2026-12-19T20:50:33.146224+00:00"
+      },
+      {
+        "id": "8e18e8e6d236",
+        "category": "football",
+        "lang": "en",
+        "title": "Barnes scores twice as Newcastle come back to thrash Brentford",
+        "summary": "Harvey Barnes scores twice as Newcastle United come from behind to beat 10-man Brentford 4-1 at the Gtech Community Stadium in the Premier League.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.bbc.co.uk/sport/football/videos/cw7v2vjddpv5o?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-19T20:00:34+00:00",
+        "subtopics": [
+          "Premier League",
+          "Results"
+        ],
+        "sources": [
+          {
+            "name": "BBC Sport",
+            "url": "https://www.bbc.co.uk/sport/football/videos/cw7v2vjddpv5o?at_medium=RSS&at_campaign=rss",
+            "publishedAt": "2026-12-19T20:00:34+00:00",
+            "tier": 2
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": true,
+        "score": 6.414,
+        "firstSeen": "2026-12-19T20:50:33.146224+00:00"
+      },
+      {
+        "id": "a0dcdd31260b",
+        "category": "football",
+        "lang": "en",
+        "title": "Gakpo hits double to haunt Spurs again as Liverpool go third",
+        "summary": "Cody Gakpo's double ensured Liverpool moved up to third in the Premier League after a 2-1 victory over Tottenham at Anfield.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.skysports.com/football/liverpool-vs-tottenham-hotspur/report/559600",
+        "publishedAt": "2026-12-19T19:25:00+00:00",
+        "subtopics": [
+          "Premier League",
+          "Results"
+        ],
+        "sources": [
+          {
+            "name": "Sky Sports",
+            "url": "https://www.skysports.com/football/liverpool-vs-tottenham-hotspur/report/559600",
+            "publishedAt": "2026-12-19T19:25:00+00:00",
+            "tier": 2
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": true,
+        "score": 6.355,
+        "firstSeen": "2026-12-19T20:50:33.146224+00:00"
+      },
+      {
+        "id": "752dd4261099",
+        "category": "football",
+        "lang": "en",
+        "title": "'Best referees in the galaxy' - Arbeloa fumes after loss",
+        "summary": "Fulham boss Alvaro Arbeloa sarcastically states he has to say the Premier League has \"the best referees in the galaxy\" after several decisions in the 3-0 defeat by Leeds.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.bbc.co.uk/sport/football/articles/cvde1epdw0jzo?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-19T19:06:55+00:00",
+        "subtopics": [
+          "Premier League",
+          "Results"
+        ],
+        "sources": [
+          {
+            "name": "BBC Sport",
+            "url": "https://www.bbc.co.uk/sport/football/articles/cvde1epdw0jzo?at_medium=RSS&at_campaign=rss",
+            "publishedAt": "2026-12-19T19:06:55+00:00",
+            "tier": 2
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": true,
+        "score": 6.325,
+        "firstSeen": "2026-12-19T20:50:33.146224+00:00"
+      },
+      {
+        "id": "d9e563e63380",
+        "category": "football",
+        "lang": "en",
+        "title": "Man City 'deserved' to win against 'complicated' Hull - Maresca",
+        "summary": "Manchester City manager Enzo Maresca believes his side \"deserved\" their 2-1 Premier League win against Hull City, but admits the visitors caused his team problems at the Etihad Stadium.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.bbc.co.uk/sport/football/videos/cqvg2gekk9v7o?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-19T18:09:03+00:00",
+        "subtopics": [
+          "Premier League",
+          "Results"
+        ],
+        "sources": [
+          {
+            "name": "BBC Sport",
+            "url": "https://www.bbc.co.uk/sport/football/videos/cqvg2gekk9v7o?at_medium=RSS&at_campaign=rss",
+            "publishedAt": "2026-12-19T18:09:03+00:00",
+            "tier": 2
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": true,
+        "score": 6.232,
+        "firstSeen": "2026-12-19T20:50:33.146224+00:00"
+      },
+      {
+        "id": "32b22f64d5d0",
+        "category": "football",
+        "lang": "en",
+        "title": "Sakamoto grabs late point for Coventry as Bournemouth’s struggles continue",
+        "summary": "Bournemouth’s wild fluctuations continue. Bookending an 11-game winning run, two winless sequences, the latest stretching to six matches.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.theguardian.com/football/2026/dec/19/bournemouth-coventry-premier-league-match-report",
+        "publishedAt": "2026-12-19T17:57:40+00:00",
+        "subtopics": [
+          "Premier League",
+          "Results"
+        ],
+        "sources": [
+          {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/football/2026/dec/19/bournemouth-coventry-premier-league-match-report",
+            "publishedAt": "2026-12-19T17:57:40+00:00",
+            "tier": 2
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": true,
+        "score": 6.214,
+        "firstSeen": "2026-12-19T20:50:33.146224+00:00"
+      },
+      {
+        "id": "431ecff4fe0b",
+        "category": "football",
+        "lang": "en",
+        "title": "Leeds late show sinks 10-man Fulham as VAR takes centre-stage",
+        "summary": "Leeds won a fourth straight Premier League match for the first time in 25 years and climbed to fourth after beating 10-man Fulham 3-0 in a game where VAR took centre-stage again.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.skysports.com/football/leeds-united-vs-fulham/report/559599",
+        "publishedAt": "2026-12-19T17:00:00+00:00",
+        "subtopics": [
+          "Premier League",
+          "Results"
+        ],
+        "sources": [
+          {
+            "name": "Sky Sports",
+            "url": "https://www.skysports.com/football/leeds-united-vs-fulham/report/559599",
+            "publishedAt": "2026-12-19T17:00:00+00:00",
+            "tier": 2
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": true,
+        "score": 6.125,
+        "firstSeen": "2026-12-19T20:50:33.146224+00:00"
       },
       {
         "id": "18e4c531b9b9",
@@ -150,7 +481,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.509,
+        "score": 5.387,
         "firstSeen": "2026-12-17T12:17:29.022106+00:00"
       },
       {
@@ -179,7 +510,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.366,
+        "score": 5.278,
         "firstSeen": "2026-12-17T00:42:21.499866+00:00"
       },
       {
@@ -208,66 +539,8 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.274,
+        "score": 4.846,
         "firstSeen": "2026-12-18T22:34:52.008644+00:00"
-      },
-      {
-        "id": "62f9ec8ec333",
-        "category": "football",
-        "lang": "en",
-        "title": "Football Daily",
-        "summary": "Does the Bournemouth squad believe that they can win the Europa League?",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.bbc.co.uk/sounds/play/p0ptztml?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-19T10:00:00+00:00",
-        "subtopics": [
-          "Europa League",
-          "Results"
-        ],
-        "sources": [
-          {
-            "name": "BBC Sport",
-            "url": "https://www.bbc.co.uk/sounds/play/p0ptztml?at_medium=RSS&at_campaign=rss",
-            "publishedAt": "2026-12-19T10:00:00+00:00",
-            "tier": 2
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 5.212,
-        "firstSeen": "2026-12-19T11:26:35.730821+00:00"
-      },
-      {
-        "id": "639b390989b6",
-        "category": "football",
-        "lang": "en",
-        "title": "Premier League: 10 things to look out for this weekend",
-        "summary": "Buoyant Hull head for City, Sunderland’s Malick Fofana needs time, and Chelsea will have a dead-ball plan for Villa It might be instructive to hear the views of away fans on Newcastle’s proposal to leave St James’ Park . Brentford left Griffin Park in 2020…",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.theguardian.com/football/2026/dec/18/premier-league-10-things-to-look-out-for-this-weekend",
-        "publishedAt": "2026-12-18T00:01:51+00:00",
-        "subtopics": [
-          "Premier League",
-          "Results"
-        ],
-        "sources": [
-          {
-            "name": "The Guardian",
-            "url": "https://www.theguardian.com/football/2026/dec/18/premier-league-10-things-to-look-out-for-this-weekend",
-            "publishedAt": "2026-12-18T00:01:51+00:00",
-            "tier": 2
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 4.334,
-        "firstSeen": "2026-12-18T11:56:11.209873+00:00"
       },
       {
         "id": "c2ea387b48e0",
@@ -295,7 +568,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.776,
+        "score": 3.589,
         "firstSeen": "2026-12-18T11:56:11.209873+00:00"
       },
       {
@@ -324,81 +597,11 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.667,
+        "score": 3.506,
         "firstSeen": "2026-12-17T21:45:04.010507+00:00"
       }
     ],
     "news": [
-      {
-        "id": "53d8e8145235",
-        "category": "news",
-        "lang": "de",
-        "title": "Bundesrat zu AfD-Prüfverfahren: Lebhafte Debatte - klares Ergebnis",
-        "summary": "Am Ende war die Mehrheit überdeutlich: Zwölf der 16 Bundesländer stimmten im Bundesrat für eine Arbeitsgruppe, die ein AfD-Verbot prüfen soll. Vorausgegangen war eine lange und lebhafte Debatte.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.tagesschau.de/inland/innenpolitik/afd-pruefverfahren-100.html",
-        "publishedAt": "2026-12-18T17:54:31+00:00",
-        "subtopics": [
-          "Germany",
-          "Conflict"
-        ],
-        "sources": [
-          {
-            "name": "Tagesschau",
-            "url": "https://www.tagesschau.de/inland/innenpolitik/afd-pruefverfahren-100.html",
-            "publishedAt": "2026-12-18T17:54:31+00:00",
-            "tier": 1
-          },
-          {
-            "name": "Tagesschau",
-            "url": "https://www.tagesschau.de/inland/innenpolitik/afd-pruefverfahren-100.html",
-            "publishedAt": "2026-12-18T17:54:31+00:00",
-            "tier": 1
-          },
-          {
-            "name": "NDR",
-            "url": "https://www.ndr.de/bundesrat-stimmt-fuer-arbeitsgruppe-zu-afd-pruefverfahren,bundesrat-504.html",
-            "publishedAt": "2026-12-18T17:27:08+00:00",
-            "tier": 1
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 8.061,
-        "firstSeen": "2026-12-18T21:32:42.032628+00:00"
-      },
-      {
-        "id": "8e90a88689c1",
-        "category": "news",
-        "lang": "de",
-        "title": "Wie die VW-Krise Beschäftigten auch eine Chance bieten kann",
-        "summary": "Die Autobranche steckt in der Krise. Niedersachsen ist mit dem angeschlagenen VW-Konzern besonders betroffen.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.tagesschau.de/wirtschaft/arbeitsmarkt/volkswagen-mitarbeitende-jobsuche-100.html",
-        "publishedAt": "2026-12-19T09:53:39+00:00",
-        "subtopics": [
-          "Germany",
-          "Business"
-        ],
-        "sources": [
-          {
-            "name": "Tagesschau",
-            "url": "https://www.tagesschau.de/wirtschaft/arbeitsmarkt/volkswagen-mitarbeitende-jobsuche-100.html",
-            "publishedAt": "2026-12-19T09:53:39+00:00",
-            "tier": 1
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 7.868,
-        "firstSeen": "2026-12-19T11:26:35.730821+00:00"
-      },
       {
         "id": "1bb8785a3c4f",
         "category": "news",
@@ -437,8 +640,66 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 7.841,
+        "score": 7.569,
         "firstSeen": "2026-12-19T11:26:35.730821+00:00"
+      },
+      {
+        "id": "8e90a88689c1",
+        "category": "news",
+        "lang": "de",
+        "title": "Wie die VW-Krise Beschäftigten auch eine Chance bieten kann",
+        "summary": "Die Autobranche steckt in der Krise. Niedersachsen ist mit dem angeschlagenen VW-Konzern besonders betroffen.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.tagesschau.de/wirtschaft/arbeitsmarkt/volkswagen-mitarbeitende-jobsuche-100.html",
+        "publishedAt": "2026-12-19T09:53:39+00:00",
+        "subtopics": [
+          "Germany",
+          "Business"
+        ],
+        "sources": [
+          {
+            "name": "Tagesschau",
+            "url": "https://www.tagesschau.de/wirtschaft/arbeitsmarkt/volkswagen-mitarbeitende-jobsuche-100.html",
+            "publishedAt": "2026-12-19T09:53:39+00:00",
+            "tier": 1
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": false,
+        "score": 7.549,
+        "firstSeen": "2026-12-19T11:26:35.730821+00:00"
+      },
+      {
+        "id": "02aacd1e7d17",
+        "category": "news",
+        "lang": "de",
+        "title": "Ihr Thema der Woche aus Bramfeld",
+        "summary": "Stadtreporterin Anne Adams war in dem Hamburger Stadtteil unterwegs. Was hat die Menschen dort diese Woche bewegt?",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.ndr.de/fernsehen/sendungen/hamburg_journal/ihr-thema-der-woche-aus-bramfeld,hamj-17630.html",
+        "publishedAt": "2026-12-19T19:00:33+00:00",
+        "subtopics": [
+          "Hamburg",
+          "Conflict"
+        ],
+        "sources": [
+          {
+            "name": "NDR",
+            "url": "https://www.ndr.de/fernsehen/sendungen/hamburg_journal/ihr-thema-der-woche-aus-bramfeld,hamj-17630.html",
+            "publishedAt": "2026-12-19T19:00:33+00:00",
+            "tier": 1
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": true,
+        "score": 7.519,
+        "firstSeen": "2026-12-19T20:50:33.146224+00:00"
       },
       {
         "id": "4ad734bc0662",
@@ -472,7 +733,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 7.294,
+        "score": 7.039,
         "firstSeen": "2026-12-18T21:32:42.032628+00:00"
       },
       {
@@ -507,8 +768,43 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 7.294,
+        "score": 7.038,
         "firstSeen": "2026-12-18T11:56:11.209873+00:00"
+      },
+      {
+        "id": "53d8e8145235",
+        "category": "news",
+        "lang": "de",
+        "title": "Bundesrat zu AfD-Prüfverfahren: Lebhafte Debatte - klares Ergebnis",
+        "summary": "Am Ende war die Mehrheit überdeutlich: Zwölf der 16 Bundesländer stimmten im Bundesrat für eine Arbeitsgruppe, die ein AfD-Verbot prüfen soll. Vorausgegangen war eine lange und lebhafte Debatte.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.tagesschau.de/inland/innenpolitik/afd-pruefverfahren-100.html",
+        "publishedAt": "2026-12-18T17:54:31+00:00",
+        "subtopics": [
+          "Germany",
+          "Conflict"
+        ],
+        "sources": [
+          {
+            "name": "Tagesschau",
+            "url": "https://www.tagesschau.de/inland/innenpolitik/afd-pruefverfahren-100.html",
+            "publishedAt": "2026-12-18T17:54:31+00:00",
+            "tier": 1
+          },
+          {
+            "name": "Tagesschau",
+            "url": "https://www.tagesschau.de/inland/innenpolitik/afd-pruefverfahren-100.html",
+            "publishedAt": "2026-12-18T17:54:31+00:00",
+            "tier": 1
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": false,
+        "score": 7.009,
+        "firstSeen": "2026-12-18T21:32:42.032628+00:00"
       },
       {
         "id": "71fc409b94c9",
@@ -536,7 +832,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 7.237,
+        "score": 6.987,
         "firstSeen": "2026-12-18T11:56:11.209873+00:00"
       },
       {
@@ -565,7 +861,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 7.197,
+        "score": 6.952,
         "firstSeen": "2026-12-18T21:32:42.032628+00:00"
       },
       {
@@ -595,7 +891,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 7.15,
+        "score": 6.91,
         "firstSeen": "2026-12-18T21:32:42.032628+00:00"
       },
       {
@@ -631,7 +927,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 7.11,
+        "score": 6.875,
         "firstSeen": "2026-12-18T13:33:37.933484+00:00"
       },
       {
@@ -660,7 +956,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 7.056,
+        "score": 6.827,
         "firstSeen": "2026-12-18T11:56:11.209873+00:00"
       },
       {
@@ -701,7 +997,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 7.022,
+        "score": 6.797,
         "firstSeen": "2026-12-18T11:56:11.209873+00:00"
       },
       {
@@ -731,66 +1027,8 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.958,
+        "score": 6.74,
         "firstSeen": "2026-12-18T11:56:11.209873+00:00"
-      },
-      {
-        "id": "a305aa273d7f",
-        "category": "news",
-        "lang": "de",
-        "title": "Zoll nimmt Mitglieder einer Drogenbande fest - Razzien im Norden",
-        "summary": "Die Männer sollen etwa 50 Kilogramm Kokain nach Skandinavien verkauft haben. Der Hauptverdächtige wurde in Hamburg festgenommen.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.ndr.de/nachrichten/hamburg/zoll-nimmt-zwei-mitglieder-einer-drogenbande-fest-razzien-im-norden,zollfahnder-100.html",
-        "publishedAt": "2026-12-18T19:55:43+00:00",
-        "subtopics": [
-          "Hamburg",
-          "Economy"
-        ],
-        "sources": [
-          {
-            "name": "NDR",
-            "url": "https://www.ndr.de/nachrichten/hamburg/zoll-nimmt-zwei-mitglieder-einer-drogenbande-fest-razzien-im-norden,zollfahnder-100.html",
-            "publishedAt": "2026-12-18T19:55:43+00:00",
-            "tier": 1
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 6.93,
-        "firstSeen": "2026-12-18T21:32:42.032628+00:00"
-      },
-      {
-        "id": "f3e8e4ed55f1",
-        "category": "news",
-        "lang": "de",
-        "title": "Holstenstraße 197 in Hamburg-Altona: Ein Haus verschwindet",
-        "summary": "Ende Juli mussten die Bewohnerinnen und Bewohner des Holstenstraße 197 unverzüglich ihre Wohnungen verlassen, weil ihr Haus einsturzgefährdet war. Jetzt hat der Abriss begonnen.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.ndr.de/fernsehen/sendungen/hamburg_journal_1800/Hamburg-Journal-1800,hamj-17596.html",
-        "publishedAt": "2026-12-18T19:11:50+00:00",
-        "subtopics": [
-          "Hamburg",
-          "Conflict"
-        ],
-        "sources": [
-          {
-            "name": "NDR",
-            "url": "https://www.ndr.de/fernsehen/sendungen/hamburg_journal_1800/Hamburg-Journal-1800,hamj-17596.html",
-            "publishedAt": "2026-12-18T19:11:50+00:00",
-            "tier": 1
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 6.905,
-        "firstSeen": "2026-12-18T21:32:42.032628+00:00"
       },
       {
         "id": "e20635ddf47a",
@@ -818,7 +1056,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.87,
+        "score": 6.662,
         "firstSeen": "2026-12-18T11:56:11.209873+00:00"
       },
       {
@@ -853,7 +1091,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.596,
+        "score": 6.418,
         "firstSeen": "2026-12-17T21:45:04.010507+00:00"
       },
       {
@@ -888,7 +1126,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.559,
+        "score": 6.386,
         "firstSeen": "2026-12-17T21:45:04.010507+00:00"
       },
       {
@@ -924,7 +1162,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.508,
+        "score": 6.34,
         "firstSeen": "2026-12-17T13:55:53.308155+00:00"
       },
       {
@@ -959,7 +1197,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.484,
+        "score": 6.319,
         "firstSeen": "2026-12-17T13:55:53.308155+00:00"
       },
       {
@@ -988,7 +1226,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.463,
+        "score": 6.3,
         "firstSeen": "2026-12-17T12:17:29.022106+00:00"
       },
       {
@@ -1017,7 +1255,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.414,
+        "score": 6.257,
         "firstSeen": "2026-12-17T12:17:29.022106+00:00"
       },
       {
@@ -1052,7 +1290,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.389,
+        "score": 6.234,
         "firstSeen": "2026-12-17T12:17:29.022106+00:00"
       },
       {
@@ -1082,7 +1320,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.352,
+        "score": 6.201,
         "firstSeen": "2026-12-17T12:17:29.022106+00:00"
       },
       {
@@ -1111,7 +1349,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.339,
+        "score": 6.19,
         "firstSeen": "2026-12-17T12:17:29.022106+00:00"
       },
       {
@@ -1146,101 +1384,8 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.216,
+        "score": 5.969,
         "firstSeen": "2026-12-18T21:32:42.032628+00:00"
-      },
-      {
-        "id": "183cd11ed65a",
-        "category": "news",
-        "lang": "de",
-        "title": "Wehrpflichtgesetz geändert: Neue Regel für Auslandsaufenthalte",
-        "summary": "Müssen sich junge Männer wegen des Wehrpflichtgesetzes längere Reisen ins Ausland genehmigen lassen? Diese Frage hatte im Frühjahr die Gemüter erhitzt.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.tagesschau.de/inland/innenpolitik/bundestag-aenderung-wehrpflichtgesetz-100.html",
-        "publishedAt": "2026-12-18T14:05:26+00:00",
-        "subtopics": [
-          "Germany",
-          "Law & Policy"
-        ],
-        "sources": [
-          {
-            "name": "Tagesschau",
-            "url": "https://www.tagesschau.de/inland/innenpolitik/bundestag-aenderung-wehrpflichtgesetz-100.html",
-            "publishedAt": "2026-12-18T14:05:26+00:00",
-            "tier": 1
-          },
-          {
-            "name": "Tagesschau",
-            "url": "https://www.tagesschau.de/inland/innenpolitik/bundestag-aenderung-wehrpflichtgesetz-100.html",
-            "publishedAt": "2026-12-18T14:05:26+00:00",
-            "tier": 1
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 6.136,
-        "firstSeen": "2026-12-18T21:32:42.032628+00:00"
-      },
-      {
-        "id": "10d218c37b6d",
-        "category": "news",
-        "lang": "de",
-        "title": "SPD-Vorsitz: Mit Heil gegen die Langeweile?",
-        "summary": "Er war schon Generalsekretär und Vize-Fraktionschef der SPD - jetzt soll Hubertus Heil neben Manuela Schwesig an die Parteispitze rücken. Wofür steht der Mann, der seit 1988 Mitglied der SPD ist?",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.tagesschau.de/inland/innenpolitik/hubertus-heil-spd-vorsitz-100.html",
-        "publishedAt": "2026-12-16T16:31:34+00:00",
-        "subtopics": [
-          "Germany",
-          "Conflict"
-        ],
-        "sources": [
-          {
-            "name": "Tagesschau",
-            "url": "https://www.tagesschau.de/inland/innenpolitik/hubertus-heil-spd-vorsitz-100.html",
-            "publishedAt": "2026-12-16T16:31:34+00:00",
-            "tier": 1
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 6.084,
-        "firstSeen": "2026-12-16T16:39:13.939621+00:00"
-      },
-      {
-        "id": "754c404d9e13",
-        "category": "news",
-        "lang": "de",
-        "title": "Wohnungswirtschaft begrüßt Pläne gegen Vergesellschaftungen",
-        "summary": "Die Bundesregierung will enge Grenzen für mögliche Vergesellschaftungen von Wohnraum setzen. Nun hat sich das Kabinett auf Eckpunkte geeinigt.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.tagesschau.de/inland/innenpolitik/wohnungswirtschaft-vergesellschaftung-dobrindt-100.html",
-        "publishedAt": "2026-12-16T14:02:51+00:00",
-        "subtopics": [
-          "Germany",
-          "Government"
-        ],
-        "sources": [
-          {
-            "name": "Tagesschau",
-            "url": "https://www.tagesschau.de/inland/innenpolitik/wohnungswirtschaft-vergesellschaftung-dobrindt-100.html",
-            "publishedAt": "2026-12-16T14:02:51+00:00",
-            "tier": 1
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 6.045,
-        "firstSeen": "2026-12-16T16:39:13.939621+00:00"
       },
       {
         "id": "e134a84986b3",
@@ -1275,7 +1420,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.03,
+        "score": 5.915,
         "firstSeen": "2026-12-16T16:39:13.939621+00:00"
       },
       {
@@ -1304,8 +1449,43 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.019,
+        "score": 5.906,
         "firstSeen": "2026-12-16T16:39:13.939621+00:00"
+      },
+      {
+        "id": "183cd11ed65a",
+        "category": "news",
+        "lang": "de",
+        "title": "Wehrpflichtgesetz geändert: Neue Regel für Auslandsaufenthalte",
+        "summary": "Müssen sich junge Männer wegen des Wehrpflichtgesetzes längere Reisen ins Ausland genehmigen lassen? Diese Frage hatte im Frühjahr die Gemüter erhitzt.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.tagesschau.de/inland/innenpolitik/bundestag-aenderung-wehrpflichtgesetz-100.html",
+        "publishedAt": "2026-12-18T14:05:26+00:00",
+        "subtopics": [
+          "Germany",
+          "Law & Policy"
+        ],
+        "sources": [
+          {
+            "name": "Tagesschau",
+            "url": "https://www.tagesschau.de/inland/innenpolitik/bundestag-aenderung-wehrpflichtgesetz-100.html",
+            "publishedAt": "2026-12-18T14:05:26+00:00",
+            "tier": 1
+          },
+          {
+            "name": "Tagesschau",
+            "url": "https://www.tagesschau.de/inland/innenpolitik/bundestag-aenderung-wehrpflichtgesetz-100.html",
+            "publishedAt": "2026-12-18T14:05:26+00:00",
+            "tier": 1
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": false,
+        "score": 5.898,
+        "firstSeen": "2026-12-18T21:32:42.032628+00:00"
       },
       {
         "id": "40df02100f96",
@@ -1334,8 +1514,66 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.961,
+        "score": 5.854,
         "firstSeen": "2026-12-16T16:39:13.939621+00:00"
+      },
+      {
+        "id": "1d4677b4324c",
+        "category": "news",
+        "lang": "de",
+        "title": "Saturn verschwindet aus Innenstädten - Marke soll bleiben",
+        "summary": "Bis auf eine Filiale schließen die restlichen Standorte der Elektronikmarktkette Saturn. Nach der Übernahme durch einen chinesischen Händler sind weitere Veränderungen bei dem Unternehmen zu erwarten, zu dem auch MediaMarkt gehört.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.tagesschau.de/wirtschaft/unternehmen/saturn-filialen-verschwinden-aus-innenstaedten-100.html",
+        "publishedAt": "2026-12-15T10:19:02+00:00",
+        "subtopics": [
+          "Germany",
+          "Business"
+        ],
+        "sources": [
+          {
+            "name": "Tagesschau",
+            "url": "https://www.tagesschau.de/wirtschaft/unternehmen/saturn-filialen-verschwinden-aus-innenstaedten-100.html",
+            "publishedAt": "2026-12-15T10:19:02+00:00",
+            "tier": 1
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": false,
+        "score": 5.615,
+        "firstSeen": "2026-12-16T01:51:45.315679+00:00"
+      },
+      {
+        "id": "4b4971869ab5",
+        "category": "news",
+        "lang": "de",
+        "title": "\"Hidden Champions\" an der Börse - das Beispiel Symrise",
+        "summary": "Die \"heimlichen\" Weltmarktführer unter den deutschen Firmen gelten als Rückgrat der Wirtschaft. Meist sind sie mittelständisch geprägt, doch einige von ihnen findet man auch an der Börse.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.tagesschau.de/wirtschaft/unternehmen/hidden-champions-dax-boerse-symrise-100.html",
+        "publishedAt": "2026-12-15T07:49:24+00:00",
+        "subtopics": [
+          "Germany",
+          "Economy"
+        ],
+        "sources": [
+          {
+            "name": "Tagesschau",
+            "url": "https://www.tagesschau.de/wirtschaft/unternehmen/hidden-champions-dax-boerse-symrise-100.html",
+            "publishedAt": "2026-12-15T07:49:24+00:00",
+            "tier": 1
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": false,
+        "score": 5.592,
+        "firstSeen": "2026-12-16T01:51:45.315679+00:00"
       },
       {
         "id": "bcd25048422f",
@@ -1369,28 +1607,29 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.736,
+        "score": 5.542,
         "firstSeen": "2026-12-18T11:56:11.209873+00:00"
       },
       {
-        "id": "1d4677b4324c",
+        "id": "f340ee9c8551",
         "category": "news",
         "lang": "de",
-        "title": "Saturn verschwindet aus Innenstädten - Marke soll bleiben",
-        "summary": "Bis auf eine Filiale schließen die restlichen Standorte der Elektronikmarktkette Saturn. Nach der Übernahme durch einen chinesischen Händler sind weitere Veränderungen bei dem Unternehmen zu erwarten, zu dem auch MediaMarkt gehört.",
+        "title": "Europäische Zentralbank: Vögel bald auf Euro-Scheinen",
+        "summary": "Basstölpel statt Beethoven: Die Europäische Zentralbank hat die Motivserie bekannt gegeben, die bald die Euro-Banknoten zieren soll. Zuvor hatten fast zehn Millionen Menschen über die neuen Geldscheine abgestimmt.",
         "needsSummary": true,
         "readMore": null,
-        "url": "https://www.tagesschau.de/wirtschaft/unternehmen/saturn-filialen-verschwinden-aus-innenstaedten-100.html",
-        "publishedAt": "2026-12-15T10:19:02+00:00",
+        "url": "https://www.tagesschau.de/wirtschaft/eu-euro-banknoten-100.html",
+        "publishedAt": "2026-12-14T19:15:41+00:00",
         "subtopics": [
+          "EU",
           "Germany",
-          "Business"
+          "Markets"
         ],
         "sources": [
           {
             "name": "Tagesschau",
-            "url": "https://www.tagesschau.de/wirtschaft/unternehmen/saturn-filialen-verschwinden-aus-innenstaedten-100.html",
-            "publishedAt": "2026-12-15T10:19:02+00:00",
+            "url": "https://www.tagesschau.de/wirtschaft/eu-euro-banknoten-100.html",
+            "publishedAt": "2026-12-14T19:15:41+00:00",
             "tier": 1
           }
         ],
@@ -1398,28 +1637,28 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.692,
-        "firstSeen": "2026-12-16T01:51:45.315679+00:00"
+        "score": 5.491,
+        "firstSeen": "2026-12-15T00:22:42.693536+00:00"
       },
       {
-        "id": "4b4971869ab5",
+        "id": "b3f7ec52b61e",
         "category": "news",
         "lang": "de",
-        "title": "\"Hidden Champions\" an der Börse - das Beispiel Symrise",
-        "summary": "Die \"heimlichen\" Weltmarktführer unter den deutschen Firmen gelten als Rückgrat der Wirtschaft. Meist sind sie mittelständisch geprägt, doch einige von ihnen findet man auch an der Börse.",
+        "title": "Bilderstrecke: Die neuen Euro-Geldscheine mit Vögeln im Überblick",
+        "summary": "Im Wettbewerb um das Design der dritten Euro-Banknotenserie hat sich der Entwurf des deutschen Ateliers Goppel-Toperngpong zum Thema \"Flüsse und Vögel\" durchgesetzt. Die neuen Scheine im Überblick.",
         "needsSummary": true,
         "readMore": null,
-        "url": "https://www.tagesschau.de/wirtschaft/unternehmen/hidden-champions-dax-boerse-symrise-100.html",
-        "publishedAt": "2026-12-15T07:49:24+00:00",
+        "url": "https://www.tagesschau.de/wirtschaft/finanzen/euroscheine-dritte-serie-100.html",
+        "publishedAt": "2026-12-14T19:15:41+00:00",
         "subtopics": [
           "Germany",
-          "Economy"
+          "Markets"
         ],
         "sources": [
           {
             "name": "Tagesschau",
-            "url": "https://www.tagesschau.de/wirtschaft/unternehmen/hidden-champions-dax-boerse-symrise-100.html",
-            "publishedAt": "2026-12-15T07:49:24+00:00",
+            "url": "https://www.tagesschau.de/wirtschaft/finanzen/euroscheine-dritte-serie-100.html",
+            "publishedAt": "2026-12-14T19:15:41+00:00",
             "tier": 1
           }
         ],
@@ -1427,8 +1666,8 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.667,
-        "firstSeen": "2026-12-16T01:51:45.315679+00:00"
+        "score": 5.491,
+        "firstSeen": "2026-12-15T00:22:42.693536+00:00"
       },
       {
         "id": "a3645fb347d2",
@@ -1462,8 +1701,37 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.581,
+        "score": 5.405,
         "firstSeen": "2026-12-17T21:45:04.010507+00:00"
+      },
+      {
+        "id": "99e7b9bde671",
+        "category": "news",
+        "lang": "de",
+        "title": "2026 ist ein Rekordjahr für Fusionen und Übernahmen",
+        "summary": "2026 ist ein Rekordjahr für Fusionen und Übernahmen. Bevorzugtes Ziel: deutsche Unternehmen.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.tagesschau.de/wirtschaft/unternehmen/fusionen-uebernahmen-jpmorgan-rekordjahr-100.html",
+        "publishedAt": "2026-12-14T05:28:52+00:00",
+        "subtopics": [
+          "Germany",
+          "Business"
+        ],
+        "sources": [
+          {
+            "name": "Tagesschau",
+            "url": "https://www.tagesschau.de/wirtschaft/unternehmen/fusionen-uebernahmen-jpmorgan-rekordjahr-100.html",
+            "publishedAt": "2026-12-14T05:28:52+00:00",
+            "tier": 1
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": false,
+        "score": 5.4,
+        "firstSeen": "2026-12-15T00:22:42.693536+00:00"
       }
     ],
     "medical": [
@@ -1495,7 +1763,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 13.164,
+        "score": 13.127,
         "firstSeen": "2026-12-10T21:54:52.617841+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": true,
@@ -1530,7 +1798,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 10.918,
+        "score": 10.832,
         "firstSeen": "2026-12-17T13:55:53.308155+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": true
@@ -1562,7 +1830,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 7.669,
+        "score": 7.593,
         "firstSeen": "2026-12-16T16:39:13.939621+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": false
@@ -1594,38 +1862,8 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.786,
+        "score": 6.744,
         "firstSeen": "2026-11-06T14:44:19.438149+00:00",
-        "evidence": "peer_reviewed",
-        "matridermRelevant": false
-      },
-      {
-        "id": "15555dc0468e",
-        "category": "medical",
-        "lang": "en",
-        "title": "Safety and Preliminary Efficacy of TrophiPatch, an Adipose-Derived Stromal Cell Patch for Chronic Leg Ulcers",
-        "summary": "This study aims to evaluate the safety and effectiveness of an experimental biological dressing called TrophiPatch, applied to adults with chronic leg ulcers of diabetic or vascular orign. TrophiPatch contains stromal cells derived from a donor's fat tissue,…",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://clinicaltrials.gov/study/NCT07048054",
-        "publishedAt": "2026-12-16T00:00:00+00:00",
-        "subtopics": [
-          "Wound care"
-        ],
-        "sources": [
-          {
-            "name": "ClinicalTrials.gov",
-            "url": "https://clinicaltrials.gov/study/NCT07048054",
-            "publishedAt": "2026-12-16T00:00:00+00:00",
-            "tier": 2
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 6.669,
-        "firstSeen": "2026-12-16T16:39:13.939621+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": false
       },
@@ -1656,8 +1894,38 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.664,
+        "score": 6.627,
         "firstSeen": "2026-12-10T21:54:52.617841+00:00",
+        "evidence": "peer_reviewed",
+        "matridermRelevant": false
+      },
+      {
+        "id": "15555dc0468e",
+        "category": "medical",
+        "lang": "en",
+        "title": "Safety and Preliminary Efficacy of TrophiPatch, an Adipose-Derived Stromal Cell Patch for Chronic Leg Ulcers",
+        "summary": "This study aims to evaluate the safety and effectiveness of an experimental biological dressing called TrophiPatch, applied to adults with chronic leg ulcers of diabetic or vascular orign. TrophiPatch contains stromal cells derived from a donor's fat tissue,…",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://clinicaltrials.gov/study/NCT07048054",
+        "publishedAt": "2026-12-16T00:00:00+00:00",
+        "subtopics": [
+          "Wound care"
+        ],
+        "sources": [
+          {
+            "name": "ClinicalTrials.gov",
+            "url": "https://clinicaltrials.gov/study/NCT07048054",
+            "publishedAt": "2026-12-16T00:00:00+00:00",
+            "tier": 2
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": false,
+        "score": 6.593,
+        "firstSeen": "2026-12-16T16:39:13.939621+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": false
       },
@@ -1686,7 +1954,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.556,
+        "score": 5.523,
         "firstSeen": "2026-12-09T19:54:29.833271+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": false
@@ -1717,7 +1985,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.256,
+        "score": 5.223,
         "firstSeen": "2026-12-09T19:54:29.833271+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": false
@@ -1747,7 +2015,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.205,
+        "score": 5.101,
         "firstSeen": "2026-12-18T21:32:42.032628+00:00",
         "evidence": "trade_press",
         "matridermRelevant": false
@@ -1777,7 +2045,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.958,
+        "score": 3.851,
         "firstSeen": "2026-12-18T21:32:42.032628+00:00",
         "evidence": "trade_press",
         "matridermRelevant": false
@@ -1807,7 +2075,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.356,
+        "score": 3.323,
         "firstSeen": "2026-12-09T19:54:29.833271+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": false
@@ -1837,7 +2105,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.356,
+        "score": 3.323,
         "firstSeen": "2026-12-09T19:54:29.833271+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": false
@@ -1867,13 +2135,49 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.356,
+        "score": 3.323,
         "firstSeen": "2026-12-09T19:54:29.833271+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": false
       }
     ],
     "growth": [
+      {
+        "id": "cc06c0eda2bd",
+        "category": "growth",
+        "lang": "en",
+        "title": "Can AI Show Us How Language Works? | Jennifer Hu | TED",
+        "summary": "Language is central to nearly every moment of our lives, yet researchers know surprisingly little about how it works. Using AI models as a new kind of lab for studying how humans learn language, computational cognitive scientist Jennifer Hu shows where…",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.youtube.com/watch?v=qdA2RsUHUFA",
+        "publishedAt": "2026-12-19T16:00:25+00:00",
+        "subtopics": [
+          "AI & smart tools"
+        ],
+        "sources": [
+          {
+            "name": "TED",
+            "url": "https://www.youtube.com/watch?v=qdA2RsUHUFA",
+            "publishedAt": "2026-12-19T16:00:25+00:00",
+            "tier": 2
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": true,
+        "score": 6.392,
+        "firstSeen": "2026-12-19T20:50:33.146224+00:00",
+        "kind": "video",
+        "video": {
+          "id": "qdA2RsUHUFA",
+          "thumbUrl": "https://i2.ytimg.com/vi/qdA2RsUHUFA/hqdefault.jpg",
+          "duration": null,
+          "watchUrl": "https://www.youtube.com/watch?v=qdA2RsUHUFA",
+          "channel": "TED"
+        }
+      },
       {
         "id": "13fa851d56e8",
         "category": "growth",
@@ -1900,7 +2204,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.933,
+        "score": 5.673,
         "firstSeen": "2026-12-18T21:32:42.032628+00:00",
         "kind": "video",
         "video": {
@@ -1937,7 +2241,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.257,
+        "score": 5.072,
         "firstSeen": "2026-12-17T21:45:04.010507+00:00",
         "kind": "video",
         "video": {
@@ -1996,7 +2300,7 @@
           }
         ],
         "isNew": false,
-        "score": 4.886,
+        "score": 4.62,
         "firstSeen": "2026-12-17T21:45:04.010507+00:00",
         "kind": "article"
       },
@@ -2025,7 +2329,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 4.453,
+        "score": 4.236,
         "firstSeen": "2026-12-18T11:56:11.209873+00:00",
         "kind": "article"
       },
@@ -2054,66 +2358,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 4.427,
-        "firstSeen": "2026-12-18T11:56:11.209873+00:00",
-        "kind": "article"
-      },
-      {
-        "id": "e27862ee194d",
-        "category": "growth",
-        "lang": "en",
-        "title": "The Download: AI’s year in 10 charts and China’s grip on rare earths",
-        "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. These 10 charts show what changed in AI in 2026 It’s been a crazy year for AI.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/",
-        "publishedAt": "2026-12-17T13:10:00+00:00",
-        "subtopics": [
-          "AI & smart tools"
-        ],
-        "sources": [
-          {
-            "name": "MIT Technology Review",
-            "url": "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/",
-            "publishedAt": "2026-12-17T13:10:00+00:00",
-            "tier": 2
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 4.274,
-        "firstSeen": "2026-12-17T13:55:53.308155+00:00",
-        "kind": "article"
-      },
-      {
-        "id": "bd65a0cba885",
-        "category": "growth",
-        "lang": "en",
-        "title": "Quoting Gilad Edelman",
-        "summary": "The victims here are the writers who don’t cheat, the ones who choose their own words the old-fashioned way—which is to say, at excruciating emotional cost—and set them down, one after the other, until finally, maybe, they’ve got something good enough to…",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://simonwillison.net/2026/Dec/18/gilad-edelman/",
-        "publishedAt": "2026-12-18T00:27:27+00:00",
-        "subtopics": [
-          "AI & smart tools",
-          "Psychology"
-        ],
-        "sources": [
-          {
-            "name": "Simon Willison",
-            "url": "https://simonwillison.net/2026/Dec/18/gilad-edelman/",
-            "publishedAt": "2026-12-18T00:27:27+00:00",
-            "tier": 3
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 4.244,
+        "score": 4.213,
         "firstSeen": "2026-12-18T11:56:11.209873+00:00",
         "kind": "article"
       },
@@ -2143,7 +2388,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 4.23,
+        "score": 4.16,
         "firstSeen": "2026-12-16T01:51:45.315679+00:00",
         "kind": "video",
         "video": {
@@ -2151,6 +2396,71 @@
           "thumbUrl": "https://i4.ytimg.com/vi/Gos4iY0LpNo/hqdefault.jpg",
           "duration": null,
           "watchUrl": "https://www.youtube.com/watch?v=Gos4iY0LpNo",
+          "channel": "TED"
+        }
+      },
+      {
+        "id": "e27862ee194d",
+        "category": "growth",
+        "lang": "en",
+        "title": "The Download: AI’s year in 10 charts and China’s grip on rare earths",
+        "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. These 10 charts show what changed in AI in 2026 It’s been a crazy year for AI.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/",
+        "publishedAt": "2026-12-17T13:10:00+00:00",
+        "subtopics": [
+          "AI & smart tools"
+        ],
+        "sources": [
+          {
+            "name": "MIT Technology Review",
+            "url": "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/",
+            "publishedAt": "2026-12-17T13:10:00+00:00",
+            "tier": 2
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": false,
+        "score": 4.11,
+        "firstSeen": "2026-12-17T13:55:53.308155+00:00",
+        "kind": "article"
+      },
+      {
+        "id": "6a18f757afb6",
+        "category": "growth",
+        "lang": "en",
+        "title": "This artist shares how she trained an AI chatbot from her late grandfather’s archives. #TEDTalk",
+        "summary": "Amy Kurzweil is a cartoonist for The New Yorker and the author of Artificial: A Love Story, a memoir of her father's quest to construct an AI chatbot modeled on her grandfather's writings. Kurzweil's cartoons and long-form comics explore the questions…",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.youtube.com/shorts/tHqKXs9NqoA",
+        "publishedAt": "2026-12-14T21:00:33+00:00",
+        "subtopics": [
+          "AI & smart tools"
+        ],
+        "sources": [
+          {
+            "name": "TED",
+            "url": "https://www.youtube.com/shorts/tHqKXs9NqoA",
+            "publishedAt": "2026-12-14T21:00:33+00:00",
+            "tier": 2
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": false,
+        "score": 4.104,
+        "firstSeen": "2026-12-15T00:22:42.693536+00:00",
+        "kind": "video",
+        "video": {
+          "id": "tHqKXs9NqoA",
+          "thumbUrl": "https://i1.ytimg.com/vi/tHqKXs9NqoA/hqdefault.jpg",
+          "duration": null,
+          "watchUrl": "https://www.youtube.com/watch?v=tHqKXs9NqoA",
           "channel": "TED"
         }
       },
@@ -2180,8 +2490,38 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 4.228,
+        "score": 4.069,
         "firstSeen": "2026-12-17T12:17:29.022106+00:00",
+        "kind": "article"
+      },
+      {
+        "id": "bd65a0cba885",
+        "category": "growth",
+        "lang": "en",
+        "title": "Quoting Gilad Edelman",
+        "summary": "The victims here are the writers who don’t cheat, the ones who choose their own words the old-fashioned way—which is to say, at excruciating emotional cost—and set them down, one after the other, until finally, maybe, they’ve got something good enough to…",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://simonwillison.net/2026/Dec/18/gilad-edelman/",
+        "publishedAt": "2026-12-18T00:27:27+00:00",
+        "subtopics": [
+          "AI & smart tools",
+          "Psychology"
+        ],
+        "sources": [
+          {
+            "name": "Simon Willison",
+            "url": "https://simonwillison.net/2026/Dec/18/gilad-edelman/",
+            "publishedAt": "2026-12-18T00:27:27+00:00",
+            "tier": 3
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": false,
+        "score": 4.05,
+        "firstSeen": "2026-12-18T11:56:11.209873+00:00",
         "kind": "article"
       },
       {
@@ -2209,7 +2549,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 4.2,
+        "score": 4.044,
         "firstSeen": "2026-12-17T12:17:29.022106+00:00",
         "kind": "article"
       },
@@ -2238,28 +2578,29 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 4.195,
+        "score": 4.006,
         "firstSeen": "2026-12-18T11:56:11.209873+00:00",
         "kind": "article"
       },
       {
-        "id": "6a18f757afb6",
+        "id": "168a000c2c5e",
         "category": "growth",
         "lang": "en",
-        "title": "This artist shares how she trained an AI chatbot from her late grandfather’s archives. #TEDTalk",
-        "summary": "Amy Kurzweil is a cartoonist for The New Yorker and the author of Artificial: A Love Story, a memoir of her father's quest to construct an AI chatbot modeled on her grandfather's writings. Kurzweil's cartoons and long-form comics explore the questions…",
+        "title": "Ethereum’s Cofounder on the Future of Crypto and AI | Vitalik Buterin | TED",
+        "summary": "In 2015, Vitalik Buterin cofounded Ethereum, one of the world's largest cryptocurrency networks — but he says it was never just about money. In conversation with social technologist Divya Siddarth, he explores the bigger idea behind the technology and seeks…",
         "needsSummary": true,
         "readMore": null,
-        "url": "https://www.youtube.com/shorts/tHqKXs9NqoA",
-        "publishedAt": "2026-12-14T21:00:33+00:00",
+        "url": "https://www.youtube.com/watch?v=2zplQdnphJE",
+        "publishedAt": "2026-12-13T23:00:22+00:00",
         "subtopics": [
-          "AI & smart tools"
+          "AI & smart tools",
+          "Communication"
         ],
         "sources": [
           {
             "name": "TED",
-            "url": "https://www.youtube.com/shorts/tHqKXs9NqoA",
-            "publishedAt": "2026-12-14T21:00:33+00:00",
+            "url": "https://www.youtube.com/watch?v=2zplQdnphJE",
+            "publishedAt": "2026-12-13T23:00:22+00:00",
             "tier": 2
           }
         ],
@@ -2267,14 +2608,14 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 4.167,
+        "score": 3.963,
         "firstSeen": "2026-12-15T00:22:42.693536+00:00",
         "kind": "video",
         "video": {
-          "id": "tHqKXs9NqoA",
-          "thumbUrl": "https://i1.ytimg.com/vi/tHqKXs9NqoA/hqdefault.jpg",
+          "id": "2zplQdnphJE",
+          "thumbUrl": "https://i3.ytimg.com/vi/2zplQdnphJE/hqdefault.jpg",
           "duration": null,
-          "watchUrl": "https://www.youtube.com/watch?v=tHqKXs9NqoA",
+          "watchUrl": "https://www.youtube.com/watch?v=2zplQdnphJE",
           "channel": "TED"
         }
       },
@@ -2305,7 +2646,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 4.042,
+        "score": 3.959,
         "firstSeen": "2026-12-16T01:51:45.315679+00:00",
         "kind": "video",
         "video": {
@@ -2314,43 +2655,6 @@
           "duration": null,
           "watchUrl": "https://www.youtube.com/watch?v=cg-hhrSNXtg",
           "channel": "Y Combinator"
-        }
-      },
-      {
-        "id": "168a000c2c5e",
-        "category": "growth",
-        "lang": "en",
-        "title": "Ethereum’s Cofounder on the Future of Crypto and AI | Vitalik Buterin | TED",
-        "summary": "In 2015, Vitalik Buterin cofounded Ethereum, one of the world's largest cryptocurrency networks — but he says it was never just about money. In conversation with social technologist Divya Siddarth, he explores the bigger idea behind the technology and seeks…",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.youtube.com/watch?v=2zplQdnphJE",
-        "publishedAt": "2026-12-13T23:00:22+00:00",
-        "subtopics": [
-          "AI & smart tools",
-          "Communication"
-        ],
-        "sources": [
-          {
-            "name": "TED",
-            "url": "https://www.youtube.com/watch?v=2zplQdnphJE",
-            "publishedAt": "2026-12-13T23:00:22+00:00",
-            "tier": 2
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 4.009,
-        "firstSeen": "2026-12-15T00:22:42.693536+00:00",
-        "kind": "video",
-        "video": {
-          "id": "2zplQdnphJE",
-          "thumbUrl": "https://i3.ytimg.com/vi/2zplQdnphJE/hqdefault.jpg",
-          "duration": null,
-          "watchUrl": "https://www.youtube.com/watch?v=2zplQdnphJE",
-          "channel": "TED"
         }
       },
       {
@@ -2379,7 +2683,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 4.003,
+        "score": 3.958,
         "firstSeen": "2026-12-13T22:29:50.456446+00:00",
         "kind": "video",
         "video": {
@@ -2389,66 +2693,6 @@
           "watchUrl": "https://www.youtube.com/watch?v=AwqbYqltMbI",
           "channel": "TED"
         }
-      },
-      {
-        "id": "fb8fd557c623",
-        "category": "growth",
-        "lang": "en",
-        "title": "The Download: The internet’s bot takeover and introducing AI @ Work",
-        "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Bots have taken over the internet.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/",
-        "publishedAt": "2026-12-16T14:10:00+00:00",
-        "subtopics": [
-          "AI & smart tools"
-        ],
-        "sources": [
-          {
-            "name": "MIT Technology Review",
-            "url": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/",
-            "publishedAt": "2026-12-16T14:10:00+00:00",
-            "tier": 2
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 3.847,
-        "firstSeen": "2026-12-16T16:39:13.939621+00:00",
-        "kind": "article"
-      },
-      {
-        "id": "b2d0e62c1595",
-        "category": "growth",
-        "lang": "en",
-        "title": "Modernizing enterprise infrastructure for AI",
-        "summary": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
-        "publishedAt": "2026-12-16T13:30:00+00:00",
-        "subtopics": [
-          "AI & smart tools",
-          "Leadership",
-          "Business case studies"
-        ],
-        "sources": [
-          {
-            "name": "MIT Technology Review",
-            "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
-            "publishedAt": "2026-12-16T13:30:00+00:00",
-            "tier": 2
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 3.837,
-        "firstSeen": "2026-12-16T16:39:13.939621+00:00",
-        "kind": "article"
       },
       {
         "id": "9e281b9d6e93",
@@ -2475,7 +2719,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.831,
+        "score": 3.823,
         "firstSeen": "2026-12-16T16:39:13.939621+00:00",
         "kind": "video",
         "video": {
@@ -2511,7 +2755,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.816,
+        "score": 3.808,
         "firstSeen": "2026-12-16T01:51:45.315679+00:00",
         "kind": "video",
         "video": {
@@ -2547,7 +2791,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.808,
+        "score": 3.801,
         "firstSeen": "2026-12-16T01:51:45.315679+00:00",
         "kind": "video",
         "video": {
@@ -2583,7 +2827,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.786,
+        "score": 3.779,
         "firstSeen": "2026-12-15T00:22:42.693536+00:00",
         "kind": "video",
         "video": {
@@ -2593,6 +2837,66 @@
           "watchUrl": "https://www.youtube.com/watch?v=-X4BIE1yTn8",
           "channel": "TED"
         }
+      },
+      {
+        "id": "fb8fd557c623",
+        "category": "growth",
+        "lang": "en",
+        "title": "The Download: The internet’s bot takeover and introducing AI @ Work",
+        "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Bots have taken over the internet.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/",
+        "publishedAt": "2026-12-16T14:10:00+00:00",
+        "subtopics": [
+          "AI & smart tools"
+        ],
+        "sources": [
+          {
+            "name": "MIT Technology Review",
+            "url": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/",
+            "publishedAt": "2026-12-16T14:10:00+00:00",
+            "tier": 2
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": false,
+        "score": 3.73,
+        "firstSeen": "2026-12-16T16:39:13.939621+00:00",
+        "kind": "article"
+      },
+      {
+        "id": "b2d0e62c1595",
+        "category": "growth",
+        "lang": "en",
+        "title": "Modernizing enterprise infrastructure for AI",
+        "summary": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+        "publishedAt": "2026-12-16T13:30:00+00:00",
+        "subtopics": [
+          "AI & smart tools",
+          "Leadership",
+          "Business case studies"
+        ],
+        "sources": [
+          {
+            "name": "MIT Technology Review",
+            "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+            "publishedAt": "2026-12-16T13:30:00+00:00",
+            "tier": 2
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": false,
+        "score": 3.721,
+        "firstSeen": "2026-12-16T16:39:13.939621+00:00",
+        "kind": "article"
       },
       {
         "id": "ac968c903ccd",
@@ -2619,45 +2923,9 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.731,
+        "score": 3.594,
         "firstSeen": "2026-12-17T21:45:04.010507+00:00",
         "kind": "article"
-      },
-      {
-        "id": "9d2465107b68",
-        "category": "growth",
-        "lang": "en",
-        "title": "Your Phone Is Disgusting. Here’s How to Clean It | Lotti Tajouri | TED",
-        "summary": "What’s dirtier: your phone or your hands? Molecular biologist Lotti Tajouri says there’s a gaping hole in our hygiene routine.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.youtube.com/watch?v=oVWem9yjsLY",
-        "publishedAt": "2026-12-10T16:00:32+00:00",
-        "subtopics": [
-          "Productivity & systems"
-        ],
-        "sources": [
-          {
-            "name": "TED",
-            "url": "https://www.youtube.com/watch?v=oVWem9yjsLY",
-            "publishedAt": "2026-12-10T16:00:32+00:00",
-            "tier": 2
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 3.703,
-        "firstSeen": "2026-12-10T21:54:52.617841+00:00",
-        "kind": "video",
-        "video": {
-          "id": "oVWem9yjsLY",
-          "thumbUrl": "https://i4.ytimg.com/vi/oVWem9yjsLY/hqdefault.jpg",
-          "duration": null,
-          "watchUrl": "https://www.youtube.com/watch?v=oVWem9yjsLY",
-          "channel": "TED"
-        }
       },
       {
         "id": "4355db63ce5c",
@@ -2684,7 +2952,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.687,
+        "score": 3.555,
         "firstSeen": "2026-12-17T21:45:04.010507+00:00",
         "kind": "article"
       },
@@ -2713,7 +2981,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.682,
+        "score": 3.55,
         "firstSeen": "2026-12-16T23:43:43.841446+00:00",
         "kind": "article"
       },
@@ -2742,7 +3010,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.514,
+        "score": 3.507,
         "firstSeen": "2026-12-16T01:51:45.315679+00:00",
         "kind": "video",
         "video": {
@@ -2752,70 +3020,6 @@
           "watchUrl": "https://www.youtube.com/watch?v=b4smxP8kHJo",
           "channel": "Y Combinator"
         }
-      },
-      {
-        "id": "4ff0dc14799f",
-        "category": "growth",
-        "lang": "en",
-        "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
-        "summary": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15) Fly.io released Sprites 2.0 today - the upgraded version of their Sprites sandboxing product, which I first wrote about back in January . I've been looking for…",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
-        "publishedAt": "2026-12-15T23:54:07+00:00",
-        "subtopics": [
-          "AI & smart tools"
-        ],
-        "sources": [
-          {
-            "name": "Simon Willison",
-            "url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
-            "publishedAt": "2026-12-15T23:54:07+00:00",
-            "tier": 3
-          },
-          {
-            "name": "Simon Willison",
-            "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/",
-            "publishedAt": "2026-12-15T22:58:14+00:00",
-            "tier": 3
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 3.347,
-        "firstSeen": "2026-12-16T01:51:45.315679+00:00",
-        "kind": "article"
-      },
-      {
-        "id": "cc4c4d38c43b",
-        "category": "growth",
-        "lang": "en",
-        "title": "datasette-agent-sandbox 0.1a0",
-        "summary": "Release: datasette-agent-sandbox 0.1a0 An underlying abstraction that currently powers just datasette-agent-sandbox-sprites . Tags: datasette-agent , sandboxing , datasette",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/",
-        "publishedAt": "2026-12-15T22:50:58+00:00",
-        "subtopics": [
-          "AI & smart tools"
-        ],
-        "sources": [
-          {
-            "name": "Simon Willison",
-            "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/",
-            "publishedAt": "2026-12-15T22:50:58+00:00",
-            "tier": 3
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 3.334,
-        "firstSeen": "2026-12-16T01:51:45.315679+00:00",
-        "kind": "article"
       },
       {
         "id": "aff1aa6f3416",
@@ -2842,7 +3046,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.301,
+        "score": 3.295,
         "firstSeen": "2026-12-05T00:35:25.315067+00:00",
         "kind": "video",
         "video": {
@@ -2878,7 +3082,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.295,
+        "score": 3.289,
         "firstSeen": "2026-12-05T00:35:25.315067+00:00",
         "kind": "video",
         "video": {
@@ -2888,6 +3092,70 @@
           "watchUrl": "https://www.youtube.com/watch?v=O2NZbIlHUB4",
           "channel": "Y Combinator"
         }
+      },
+      {
+        "id": "4ff0dc14799f",
+        "category": "growth",
+        "lang": "en",
+        "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
+        "summary": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15) Fly.io released Sprites 2.0 today - the upgraded version of their Sprites sandboxing product, which I first wrote about back in January . I've been looking for…",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
+        "publishedAt": "2026-12-15T23:54:07+00:00",
+        "subtopics": [
+          "AI & smart tools"
+        ],
+        "sources": [
+          {
+            "name": "Simon Willison",
+            "url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
+            "publishedAt": "2026-12-15T23:54:07+00:00",
+            "tier": 3
+          },
+          {
+            "name": "Simon Willison",
+            "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/",
+            "publishedAt": "2026-12-15T22:58:14+00:00",
+            "tier": 3
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": false,
+        "score": 3.252,
+        "firstSeen": "2026-12-16T01:51:45.315679+00:00",
+        "kind": "article"
+      },
+      {
+        "id": "cc4c4d38c43b",
+        "category": "growth",
+        "lang": "en",
+        "title": "datasette-agent-sandbox 0.1a0",
+        "summary": "Release: datasette-agent-sandbox 0.1a0 An underlying abstraction that currently powers just datasette-agent-sandbox-sprites . Tags: datasette-agent , sandboxing , datasette",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/",
+        "publishedAt": "2026-12-15T22:50:58+00:00",
+        "subtopics": [
+          "AI & smart tools"
+        ],
+        "sources": [
+          {
+            "name": "Simon Willison",
+            "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/",
+            "publishedAt": "2026-12-15T22:50:58+00:00",
+            "tier": 3
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": false,
+        "score": 3.241,
+        "firstSeen": "2026-12-16T01:51:45.315679+00:00",
+        "kind": "article"
       },
       {
         "id": "650a83722084",
@@ -2915,7 +3183,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.253,
+        "score": 3.169,
         "firstSeen": "2026-12-16T01:51:45.315679+00:00",
         "kind": "article"
       },
@@ -2944,7 +3212,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.164,
+        "score": 3.16,
         "firstSeen": "2026-11-25T17:44:48.092040+00:00",
         "kind": "video",
         "video": {
@@ -2981,7 +3249,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.085,
+        "score": 3.02,
         "firstSeen": "2026-12-15T00:22:42.693536+00:00",
         "kind": "article"
       },
@@ -3010,7 +3278,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.082,
+        "score": 3.017,
         "firstSeen": "2026-12-15T00:22:42.693536+00:00",
         "kind": "article"
       },
@@ -3039,7 +3307,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 2.914,
+        "score": 2.868,
         "firstSeen": "2026-12-15T00:22:42.693536+00:00",
         "kind": "article"
       }
@@ -3079,7 +3347,7 @@
     {
       "id": "tagesschau-wirtschaft",
       "ok": true,
-      "items": 21,
+      "items": 22,
       "error": null
     },
     {
@@ -3222,8 +3490,8 @@
     }
   ],
   "filteredOut": {
-    "football": 66,
-    "news": 62,
+    "football": 51,
+    "news": 61,
     "medical": 17,
     "growth": 39
   }
