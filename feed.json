@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T14:07:16.834929+00:00",
+  "generatedAt": "2026-12-21T16:30:52.954238+00:00",
   "windowsDays": {
     "football": 3,
     "news": 7,
@@ -34,8 +34,8 @@
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
-        "isNew": true,
-        "score": 12.828,
+        "isNew": false,
+        "score": 12.682,
         "firstSeen": "2026-12-21T14:07:16.834929+00:00"
       },
       {
@@ -62,8 +62,8 @@
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
-        "isNew": true,
-        "score": 12.055,
+        "isNew": false,
+        "score": 11.851,
         "firstSeen": "2026-12-21T14:07:16.834929+00:00"
       },
       {
@@ -92,7 +92,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 7.962,
+        "score": 7.845,
         "firstSeen": "2026-12-20T21:02:23.716346+00:00"
       },
       {
@@ -121,7 +121,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.627,
+        "score": 6.497,
         "firstSeen": "2026-12-20T21:02:23.716346+00:00"
       },
       {
@@ -150,7 +150,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.602,
+        "score": 6.474,
         "firstSeen": "2026-12-20T21:02:23.716346+00:00"
       },
       {
@@ -179,8 +179,37 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.601,
+        "score": 6.474,
         "firstSeen": "2026-12-20T21:02:23.716346+00:00"
+      },
+      {
+        "id": "5ac5a5335fae",
+        "category": "football",
+        "lang": "en",
+        "title": "Arsenal’s resolution for 2027: ditch dependency on making things difficult",
+        "summary": "Arsenal have developed a habit of doing things the hard way – they must now rediscover their suffocating control When Kai Havertz flashed an instinctive volley high into Manchester United’s net on Sunday, it was the prompt for the Arsenal support to exhale.…",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.theguardian.com/football/2026/dec/21/arsenal-kai-havertz-manchester-united-premier-league",
+        "publishedAt": "2026-12-21T15:43:54+00:00",
+        "subtopics": [
+          "Premier League",
+          "Results"
+        ],
+        "sources": [
+          {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/football/2026/dec/21/arsenal-kai-havertz-manchester-united-premier-league",
+            "publishedAt": "2026-12-21T15:43:54+00:00",
+            "tier": 2
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": true,
+        "score": 6.42,
+        "firstSeen": "2026-12-21T16:30:52.954238+00:00"
       },
       {
         "id": "cfb6eda7c799",
@@ -207,8 +236,8 @@
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
-        "isNew": true,
-        "score": 6.363,
+        "isNew": false,
+        "score": 6.134,
         "firstSeen": "2026-12-21T14:07:16.834929+00:00"
       },
       {
@@ -237,7 +266,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.702,
+        "score": 5.646,
         "firstSeen": "2026-12-19T20:50:33.146224+00:00"
       },
       {
@@ -265,38 +294,9 @@
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
-        "isNew": true,
-        "score": 5.224,
-        "firstSeen": "2026-12-21T14:07:16.834929+00:00"
-      },
-      {
-        "id": "e36994113950",
-        "category": "football",
-        "lang": "en",
-        "title": "'It became a basketball game' - Arteta dissatisfied despite Arsenal win",
-        "summary": "Arsenal manager Mikel Arteta feels his side were \"too open\" and \"missed huge chances\" in their 3-2 win over Manchester United, which restores Arsenal's six-point lead at the top of the Premier League.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.bbc.co.uk/sport/football/videos/cm0rrw1znypwo?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-20T20:49:44+00:00",
-        "subtopics": [
-          "Premier League",
-          "Results"
-        ],
-        "sources": [
-          {
-            "name": "BBC Sport",
-            "url": "https://www.bbc.co.uk/sport/football/videos/cm0rrw1znypwo?at_medium=RSS&at_campaign=rss",
-            "publishedAt": "2026-12-20T20:49:44+00:00",
-            "tier": 2
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
         "isNew": false,
-        "score": 5.146,
-        "firstSeen": "2026-12-20T21:02:23.716346+00:00"
+        "score": 5.087,
+        "firstSeen": "2026-12-21T14:07:16.834929+00:00"
       },
       {
         "id": "401f93804831",
@@ -324,7 +324,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.137,
+        "score": 5.007,
         "firstSeen": "2026-12-20T21:02:23.716346+00:00"
       },
       {
@@ -353,7 +353,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.102,
+        "score": 4.974,
         "firstSeen": "2026-12-20T21:02:23.716346+00:00"
       },
       {
@@ -382,36 +382,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.024,
-        "firstSeen": "2026-12-20T21:02:23.716346+00:00"
-      },
-      {
-        "id": "f99840b98061",
-        "category": "football",
-        "lang": "en",
-        "title": "Ndoye and Delap on target as Nottingham Forest hold on to defeat Everton",
-        "summary": "For David Moyes, a 500th Premier League match in charge of Everton ended in exasperation. Defeat at Nottingham Forest extended an alarming run to six league matches without a win and Everton’s manager could only drag his fingers down his cheeks when, in the…",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.theguardian.com/football/2026/dec/20/nottingham-forest-everton-premier-league-match-report",
-        "publishedAt": "2026-12-20T16:12:41+00:00",
-        "subtopics": [
-          "Premier League",
-          "Results"
-        ],
-        "sources": [
-          {
-            "name": "The Guardian",
-            "url": "https://www.theguardian.com/football/2026/dec/20/nottingham-forest-everton-premier-league-match-report",
-            "publishedAt": "2026-12-20T16:12:41+00:00",
-            "tier": 2
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 4.902,
+        "score": 4.903,
         "firstSeen": "2026-12-20T21:02:23.716346+00:00"
       },
       {
@@ -440,7 +411,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 4.589,
+        "score": 4.462,
         "firstSeen": "2026-12-20T21:02:23.716346+00:00"
       },
       {
@@ -469,40 +440,76 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 4.547,
+        "score": 4.424,
         "firstSeen": "2026-12-20T21:02:23.716346+00:00"
-      },
+      }
+    ],
+    "news": [
       {
-        "id": "5cdfbde7a615",
-        "category": "football",
-        "lang": "en",
-        "title": "Calvert-Lewin strikes as Leeds punish 10-man Fulham to extend unbeaten home run",
-        "summary": "As Christmas specials go, Leeds eventually played all the right notes, but not necessarily in the right order, as they secured victory despite a disjointed display. It was a confused performance as they struggled to break down 10-man Fulham, Dominic…",
+        "id": "9bdf70873f0c",
+        "category": "news",
+        "lang": "de",
+        "title": "IG Metall will zum Jahresanfang zu Warnstreiks bei VW aufrufen",
+        "summary": "Die Fronten im Tarifkonflikt bei Volkswagen sind verhärtet. Der Konzern plant deutliche Einschnitte.",
         "needsSummary": true,
         "readMore": null,
-        "url": "https://www.theguardian.com/football/2026/dec/19/leeds-fulham-premier-league-match-report",
-        "publishedAt": "2026-12-19T17:34:56+00:00",
+        "url": "https://www.tagesschau.de/wirtschaft/ig-metall-macht-weg-fuer-warnstreiks-frei-100.html",
+        "publishedAt": "2026-12-21T15:29:36+00:00",
         "subtopics": [
-          "Premier League",
-          "Results"
+          "Germany",
+          "Business"
         ],
         "sources": [
           {
-            "name": "The Guardian",
-            "url": "https://www.theguardian.com/football/2026/dec/19/leeds-fulham-premier-league-match-report",
-            "publishedAt": "2026-12-19T17:34:56+00:00",
-            "tier": 2
+            "name": "Tagesschau",
+            "url": "https://www.tagesschau.de/wirtschaft/ig-metall-macht-weg-fuer-warnstreiks-frei-100.html",
+            "publishedAt": "2026-12-21T15:29:36+00:00",
+            "tier": 1
           }
         ],
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
-        "isNew": false,
-        "score": 4.139,
-        "firstSeen": "2026-12-20T21:02:23.716346+00:00"
-      }
-    ],
-    "news": [
+        "isNew": true,
+        "score": 7.955,
+        "firstSeen": "2026-12-21T16:30:52.954238+00:00"
+      },
+      {
+        "id": "ca20d6cf6375",
+        "category": "news",
+        "lang": "de",
+        "title": "Cyberangriffe auf Banken: EZB-Aufseherin rät zu Bargeld für den Notfall",
+        "summary": "Cyberattacken auf Finanzinstitute nehmen zu. Verbraucher sollten deshalb vorsichtshalber ausreichend Bargeld im Haushalt haben, rät Anneli Tuominen, Bankenaufseherin der Europäischen Zentralbank.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.tagesschau.de/wirtschaft/finanzen/bargeld-cyberangriffe-banken-100.html",
+        "publishedAt": "2026-12-21T14:53:47+00:00",
+        "subtopics": [
+          "EU",
+          "Germany",
+          "Economy"
+        ],
+        "sources": [
+          {
+            "name": "Tagesschau",
+            "url": "https://www.tagesschau.de/wirtschaft/finanzen/bargeld-cyberangriffe-banken-100.html",
+            "publishedAt": "2026-12-21T14:53:47+00:00",
+            "tier": 1
+          },
+          {
+            "name": "Tagesschau",
+            "url": "https://www.tagesschau.de/wirtschaft/finanzen/bargeld-cyberangriffe-banken-100.html",
+            "publishedAt": "2026-12-21T14:53:47+00:00",
+            "tier": 1
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": true,
+        "score": 7.929,
+        "firstSeen": "2026-12-21T16:30:52.954238+00:00"
+      },
       {
         "id": "b72d3149ed64",
         "category": "news",
@@ -534,8 +541,8 @@
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
-        "isNew": true,
-        "score": 7.984,
+        "isNew": false,
+        "score": 7.879,
         "firstSeen": "2026-12-21T14:07:16.834929+00:00"
       },
       {
@@ -563,8 +570,8 @@
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
-        "isNew": true,
-        "score": 7.809,
+        "isNew": false,
+        "score": 7.711,
         "firstSeen": "2026-12-21T14:07:16.834929+00:00"
       },
       {
@@ -593,9 +600,38 @@
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
-        "isNew": true,
-        "score": 7.791,
+        "isNew": false,
+        "score": 7.694,
         "firstSeen": "2026-12-21T14:07:16.834929+00:00"
+      },
+      {
+        "id": "6ba881f9babd",
+        "category": "news",
+        "lang": "de",
+        "title": "Hamburg kauft 280 E-Busse für 255 Millionen",
+        "summary": "Hamburg investiert 255 Millionen Euro in neue Elektrobusse. Das Geld stammt aus dem sogenannten Sondervermögen des Bundes.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.ndr.de/nachrichten/hamburg/hamburg-kauft-280-e-busse-fuer-255-millionen,e-busse-120.html",
+        "publishedAt": "2026-12-21T16:12:20+00:00",
+        "subtopics": [
+          "Hamburg",
+          "Markets"
+        ],
+        "sources": [
+          {
+            "name": "NDR",
+            "url": "https://www.ndr.de/nachrichten/hamburg/hamburg-kauft-280-e-busse-fuer-255-millionen,e-busse-120.html",
+            "publishedAt": "2026-12-21T16:12:20+00:00",
+            "tier": 1
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": true,
+        "score": 7.586,
+        "firstSeen": "2026-12-21T16:30:52.954238+00:00"
       },
       {
         "id": "c9dedcbe9c0e",
@@ -622,8 +658,8 @@
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
-        "isNew": true,
-        "score": 7.676,
+        "isNew": false,
+        "score": 7.582,
         "firstSeen": "2026-12-21T14:07:16.834929+00:00"
       },
       {
@@ -657,8 +693,8 @@
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
-        "isNew": true,
-        "score": 7.556,
+        "isNew": false,
+        "score": 7.466,
         "firstSeen": "2026-12-21T14:07:16.834929+00:00"
       },
       {
@@ -686,37 +722,8 @@
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
-        "isNew": true,
-        "score": 7.507,
-        "firstSeen": "2026-12-21T14:07:16.834929+00:00"
-      },
-      {
-        "id": "7c4cd4ec73f9",
-        "category": "news",
-        "lang": "de",
-        "title": "Hamburg schafft 280 neue Elektrobusse an",
-        "summary": "Hamburg investiert 255 Millionen Euro in neue Elektrobusse. Das Geld stammt aus dem sogenannten Sondervermögen des Bundes.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.ndr.de/nachrichten/hamburg/hamburg-schafft-280-neue-elektrobusse-an,e-busse-120.html",
-        "publishedAt": "2026-12-21T05:13:32+00:00",
-        "subtopics": [
-          "Hamburg",
-          "Markets"
-        ],
-        "sources": [
-          {
-            "name": "NDR",
-            "url": "https://www.ndr.de/nachrichten/hamburg/hamburg-schafft-280-neue-elektrobusse-an,e-busse-120.html",
-            "publishedAt": "2026-12-21T05:13:32+00:00",
-            "tier": 1
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": true,
-        "score": 7.228,
+        "isNew": false,
+        "score": 7.405,
         "firstSeen": "2026-12-21T14:07:16.834929+00:00"
       },
       {
@@ -745,7 +752,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 7.107,
+        "score": 7.034,
         "firstSeen": "2026-12-20T21:02:23.716346+00:00"
       },
       {
@@ -780,7 +787,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 7.022,
+        "score": 6.951,
         "firstSeen": "2026-12-20T11:34:37.207367+00:00"
       },
       {
@@ -809,7 +816,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.855,
+        "score": 6.776,
         "firstSeen": "2026-12-20T21:02:23.716346+00:00"
       },
       {
@@ -837,8 +844,8 @@
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
-        "isNew": true,
-        "score": 6.679,
+        "isNew": false,
+        "score": 6.586,
         "firstSeen": "2026-12-21T14:07:16.834929+00:00"
       },
       {
@@ -867,7 +874,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.379,
+        "score": 6.331,
         "firstSeen": "2026-12-19T11:26:35.730821+00:00"
       },
       {
@@ -902,7 +909,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.103,
+        "score": 6.064,
         "firstSeen": "2026-12-18T21:32:42.032628+00:00"
       },
       {
@@ -937,7 +944,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.103,
+        "score": 6.064,
         "firstSeen": "2026-12-18T11:56:11.209873+00:00"
       },
       {
@@ -972,7 +979,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.087,
+        "score": 6.049,
         "firstSeen": "2026-12-18T21:32:42.032628+00:00"
       },
       {
@@ -1001,7 +1008,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.056,
+        "score": 6.019,
         "firstSeen": "2026-12-18T21:32:42.032628+00:00"
       },
       {
@@ -1031,7 +1038,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.034,
+        "score": 5.997,
         "firstSeen": "2026-12-18T21:32:42.032628+00:00"
       },
       {
@@ -1061,7 +1068,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.014,
+        "score": 5.979,
         "firstSeen": "2026-12-18T13:33:37.933484+00:00"
       },
       {
@@ -1096,43 +1103,8 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.972,
+        "score": 5.938,
         "firstSeen": "2026-12-18T11:56:11.209873+00:00"
-      },
-      {
-        "id": "1bb8785a3c4f",
-        "category": "news",
-        "lang": "de",
-        "title": "Tschentscher: \"Ein starkes Signal an Dobrindt und die Regierung\"",
-        "summary": "Hamburgs Erster Bürgermeister sieht in dem Bundesrats-Votum zur AfD einen Auftrag an die Bundesregierung. Falls es zu einem Verbotsverfahren kommen sollte, müsse dies gut vorbereitet sein, sagte der SPD-Politiker in den tagesthemen.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.tagesschau.de/inland/innenpolitik/tschentscher-afd-tagesthemen-100.html",
-        "publishedAt": "2026-12-18T23:02:23+00:00",
-        "subtopics": [
-          "Hamburg",
-          "Government"
-        ],
-        "sources": [
-          {
-            "name": "Tagesschau",
-            "url": "https://www.tagesschau.de/inland/innenpolitik/tschentscher-afd-tagesthemen-100.html",
-            "publishedAt": "2026-12-18T23:02:23+00:00",
-            "tier": 1
-          },
-          {
-            "name": "Tagesschau",
-            "url": "https://www.tagesschau.de/inland/innenpolitik/tschentscher-afd-tagesthemen-100.html",
-            "publishedAt": "2026-12-18T23:02:23+00:00",
-            "tier": 1
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 5.773,
-        "firstSeen": "2026-12-19T11:26:35.730821+00:00"
       },
       {
         "id": "1ebb9deb14af",
@@ -1166,8 +1138,43 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.767,
+        "score": 5.741,
         "firstSeen": "2026-12-17T21:45:04.010507+00:00"
+      },
+      {
+        "id": "1bb8785a3c4f",
+        "category": "news",
+        "lang": "de",
+        "title": "Tschentscher: \"Ein starkes Signal an Dobrindt und die Regierung\"",
+        "summary": "Hamburgs Erster Bürgermeister sieht in dem Bundesrats-Votum zur AfD einen Auftrag an die Bundesregierung. Falls es zu einem Verbotsverfahren kommen sollte, müsse dies gut vorbereitet sein, sagte der SPD-Politiker in den tagesthemen.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.tagesschau.de/inland/innenpolitik/tschentscher-afd-tagesthemen-100.html",
+        "publishedAt": "2026-12-18T23:02:23+00:00",
+        "subtopics": [
+          "Hamburg",
+          "Government"
+        ],
+        "sources": [
+          {
+            "name": "Tagesschau",
+            "url": "https://www.tagesschau.de/inland/innenpolitik/tschentscher-afd-tagesthemen-100.html",
+            "publishedAt": "2026-12-18T23:02:23+00:00",
+            "tier": 1
+          },
+          {
+            "name": "Tagesschau",
+            "url": "https://www.tagesschau.de/inland/innenpolitik/tschentscher-afd-tagesthemen-100.html",
+            "publishedAt": "2026-12-18T23:02:23+00:00",
+            "tier": 1
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": false,
+        "score": 5.732,
+        "firstSeen": "2026-12-19T11:26:35.730821+00:00"
       },
       {
         "id": "7da8662e0c15",
@@ -1201,7 +1208,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.75,
+        "score": 5.724,
         "firstSeen": "2026-12-17T21:45:04.010507+00:00"
       },
       {
@@ -1231,7 +1238,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.725,
+        "score": 5.7,
         "firstSeen": "2026-12-17T13:55:53.308155+00:00"
       },
       {
@@ -1266,7 +1273,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.714,
+        "score": 5.689,
         "firstSeen": "2026-12-17T13:55:53.308155+00:00"
       },
       {
@@ -1295,7 +1302,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.668,
+        "score": 5.644,
         "firstSeen": "2026-12-17T12:17:29.022106+00:00"
       },
       {
@@ -1325,7 +1332,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.65,
+        "score": 5.627,
         "firstSeen": "2026-12-17T12:17:29.022106+00:00"
       },
       {
@@ -1355,7 +1362,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.495,
+        "score": 5.478,
         "firstSeen": "2026-12-16T16:39:13.939621+00:00"
       },
       {
@@ -1384,7 +1391,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.49,
+        "score": 5.473,
         "firstSeen": "2026-12-16T16:39:13.939621+00:00"
       },
       {
@@ -1414,7 +1421,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.462,
+        "score": 5.446,
         "firstSeen": "2026-12-16T16:39:13.939621+00:00"
       },
       {
@@ -1443,7 +1450,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.333,
+        "score": 5.321,
         "firstSeen": "2026-12-16T01:51:45.315679+00:00"
       },
       {
@@ -1472,7 +1479,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.32,
+        "score": 5.309,
         "firstSeen": "2026-12-16T01:51:45.315679+00:00"
       },
       {
@@ -1502,7 +1509,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.266,
+        "score": 5.257,
         "firstSeen": "2026-12-15T00:22:42.693536+00:00"
       },
       {
@@ -1531,78 +1538,8 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.266,
+        "score": 5.257,
         "firstSeen": "2026-12-15T00:22:42.693536+00:00"
-      },
-      {
-        "id": "8151cabd1f4e",
-        "category": "news",
-        "lang": "de",
-        "title": "Von Pflegereform bis Zuckersteuer: Was der Bundesrat noch gebilligt hat",
-        "summary": "Von Pflegereform über Zuckersteuer bis Spritpreisdeckel: Der Bundesrat hat über zahlreiche Gesetze abgestimmt - einige greifen bereits ab Januar. Ein Überblick über alle beschlossenen Regelungen.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.tagesschau.de/inland/innenpolitik/bundesrat-pflege-organspende-zuckersteuer-100.html",
-        "publishedAt": "2026-12-18T16:33:43+00:00",
-        "subtopics": [
-          "Germany",
-          "Law & Policy"
-        ],
-        "sources": [
-          {
-            "name": "Tagesschau",
-            "url": "https://www.tagesschau.de/inland/innenpolitik/bundesrat-pflege-organspende-zuckersteuer-100.html",
-            "publishedAt": "2026-12-18T16:33:43+00:00",
-            "tier": 1
-          },
-          {
-            "name": "Tagesschau",
-            "url": "https://www.tagesschau.de/inland/innenpolitik/bundesrat-pflege-organspende-zuckersteuer-100.html",
-            "publishedAt": "2026-12-18T16:33:43+00:00",
-            "tier": 1
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 5.066,
-        "firstSeen": "2026-12-18T21:32:42.032628+00:00"
-      },
-      {
-        "id": "183cd11ed65a",
-        "category": "news",
-        "lang": "de",
-        "title": "Wehrpflichtgesetz geändert: Neue Regel für Auslandsaufenthalte",
-        "summary": "Müssen sich junge Männer wegen des Wehrpflichtgesetzes längere Reisen ins Ausland genehmigen lassen? Diese Frage hatte im Frühjahr die Gemüter erhitzt.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.tagesschau.de/inland/innenpolitik/bundestag-aenderung-wehrpflichtgesetz-100.html",
-        "publishedAt": "2026-12-18T14:05:26+00:00",
-        "subtopics": [
-          "Germany",
-          "Law & Policy"
-        ],
-        "sources": [
-          {
-            "name": "Tagesschau",
-            "url": "https://www.tagesschau.de/inland/innenpolitik/bundestag-aenderung-wehrpflichtgesetz-100.html",
-            "publishedAt": "2026-12-18T14:05:26+00:00",
-            "tier": 1
-          },
-          {
-            "name": "Tagesschau",
-            "url": "https://www.tagesschau.de/inland/innenpolitik/bundestag-aenderung-wehrpflichtgesetz-100.html",
-            "publishedAt": "2026-12-18T14:05:26+00:00",
-            "tier": 1
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 5.027,
-        "firstSeen": "2026-12-18T21:32:42.032628+00:00"
       }
     ],
     "medical": [
@@ -1634,7 +1571,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 12.955,
+        "score": 12.946,
         "firstSeen": "2026-12-10T21:54:52.617841+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": true,
@@ -1669,7 +1606,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 10.437,
+        "score": 10.417,
         "firstSeen": "2026-12-17T13:55:53.308155+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": true
@@ -1701,7 +1638,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 7.242,
+        "score": 7.224,
         "firstSeen": "2026-12-16T16:39:13.939621+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": false
@@ -1733,7 +1670,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.551,
+        "score": 6.54,
         "firstSeen": "2026-11-06T14:44:19.438149+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": false
@@ -1765,7 +1702,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.455,
+        "score": 6.446,
         "firstSeen": "2026-12-10T21:54:52.617841+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": false
@@ -1795,7 +1732,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.242,
+        "score": 6.224,
         "firstSeen": "2026-12-16T16:39:13.939621+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": false
@@ -1825,7 +1762,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.37,
+        "score": 5.362,
         "firstSeen": "2026-12-09T19:54:29.833271+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": false
@@ -1856,7 +1793,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.07,
+        "score": 5.062,
         "firstSeen": "2026-12-09T19:54:29.833271+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": false
@@ -1886,7 +1823,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 4.619,
+        "score": 4.594,
         "firstSeen": "2026-12-18T21:32:42.032628+00:00",
         "evidence": "trade_press",
         "matridermRelevant": false
@@ -1896,7 +1833,7 @@
         "category": "medical",
         "lang": "en",
         "title": "Quest scales up consumer push with lab tests on Apple Health",
-        "summary": "Growth in Quest Diagnostics’ consumer health business is expected to top 30% this year as more people buy lab tests directly without waiting for a doctor’s referral.",
+        "summary": "Growth in Quest Diagnostics’ consumer health business is expected to top 30% this year as more people buy lab tests without waiting for a doctor’s referral.",
         "needsSummary": true,
         "readMore": null,
         "url": "https://www.medtechdive.com/news/quest-scales-up-consumer-push-with-lab-tests-on-apple-health/886352/",
@@ -1916,7 +1853,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.36,
+        "score": 3.335,
         "firstSeen": "2026-12-18T21:32:42.032628+00:00",
         "evidence": "trade_press",
         "matridermRelevant": false
@@ -1946,7 +1883,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.17,
+        "score": 3.162,
         "firstSeen": "2026-12-09T19:54:29.833271+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": false
@@ -1976,7 +1913,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.17,
+        "score": 3.162,
         "firstSeen": "2026-12-09T19:54:29.833271+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": false
@@ -2006,13 +1943,50 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.17,
+        "score": 3.162,
         "firstSeen": "2026-12-09T19:54:29.833271+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": false
       }
     ],
     "growth": [
+      {
+        "id": "7e75c80a0b3f",
+        "category": "growth",
+        "lang": "en",
+        "title": "Clean Energy Got 99% Cheaper. Why Aren’t We Using It More? | Tom Steyer, Amy Harder | TED",
+        "summary": "Energy from solar, wind and batteries now undercuts fossil fuels on price across much of the world. So why is the US racing to build natural gas plants to power the AI boom?",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.youtube.com/watch?v=rctEOVDSdYw",
+        "publishedAt": "2026-12-21T16:00:30+00:00",
+        "subtopics": [
+          "AI & smart tools",
+          "Personal finance"
+        ],
+        "sources": [
+          {
+            "name": "TED",
+            "url": "https://www.youtube.com/watch?v=rctEOVDSdYw",
+            "publishedAt": "2026-12-21T16:00:30+00:00",
+            "tier": 2
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": true,
+        "score": 6.577,
+        "firstSeen": "2026-12-21T16:30:52.954238+00:00",
+        "kind": "video",
+        "video": {
+          "id": "rctEOVDSdYw",
+          "thumbUrl": "https://i3.ytimg.com/vi/rctEOVDSdYw/hqdefault.jpg",
+          "duration": null,
+          "watchUrl": "https://www.youtube.com/watch?v=rctEOVDSdYw",
+          "channel": "TED"
+        }
+      },
       {
         "id": "43d7c1b19828",
         "category": "growth",
@@ -2038,7 +2012,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.759,
+        "score": 5.683,
         "firstSeen": "2026-12-20T21:02:23.716346+00:00",
         "kind": "video",
         "video": {
@@ -2074,7 +2048,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.11,
+        "score": 5.058,
         "firstSeen": "2026-12-19T20:50:33.146224+00:00",
         "kind": "video",
         "video": {
@@ -2116,7 +2090,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 4.89,
+        "score": 4.806,
         "firstSeen": "2026-12-17T21:45:04.010507+00:00",
         "kind": "article"
       },
@@ -2146,7 +2120,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 4.722,
+        "score": 4.682,
         "firstSeen": "2026-12-18T21:32:42.032628+00:00",
         "kind": "video",
         "video": {
@@ -2183,7 +2157,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 4.396,
+        "score": 4.369,
         "firstSeen": "2026-12-17T21:45:04.010507+00:00",
         "kind": "video",
         "video": {
@@ -2218,8 +2192,8 @@
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
-        "isNew": true,
-        "score": 4.2,
+        "isNew": false,
+        "score": 4.14,
         "firstSeen": "2026-12-21T14:07:16.834929+00:00",
         "kind": "article"
       },
@@ -2248,7 +2222,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 4.149,
+        "score": 4.091,
         "firstSeen": "2026-12-20T11:34:37.207367+00:00",
         "kind": "article"
       },
@@ -2278,7 +2252,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.903,
+        "score": 3.892,
         "firstSeen": "2026-12-16T01:51:45.315679+00:00",
         "kind": "video",
         "video": {
@@ -2314,7 +2288,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.873,
+        "score": 3.863,
         "firstSeen": "2026-12-15T00:22:42.693536+00:00",
         "kind": "video",
         "video": {
@@ -2350,7 +2324,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.785,
+        "score": 3.783,
         "firstSeen": "2026-12-16T16:39:13.939621+00:00",
         "kind": "video",
         "video": {
@@ -2386,7 +2360,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.771,
+        "score": 3.768,
         "firstSeen": "2026-12-16T01:51:45.315679+00:00",
         "kind": "video",
         "video": {
@@ -2422,7 +2396,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.763,
+        "score": 3.761,
         "firstSeen": "2026-12-16T01:51:45.315679+00:00",
         "kind": "video",
         "video": {
@@ -2458,7 +2432,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.743,
+        "score": 3.741,
         "firstSeen": "2026-12-15T00:22:42.693536+00:00",
         "kind": "video",
         "video": {
@@ -2496,7 +2470,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.657,
+        "score": 3.644,
         "firstSeen": "2026-12-16T01:51:45.315679+00:00",
         "kind": "video",
         "video": {
@@ -2532,9 +2506,45 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.509,
+        "score": 3.484,
         "firstSeen": "2026-12-17T13:55:53.308155+00:00",
         "kind": "article"
+      },
+      {
+        "id": "46f9660d7407",
+        "category": "growth",
+        "lang": "en",
+        "title": "The Best Startup Ideas Pick You",
+        "summary": "Steve Wozniak wanted a computer. Zuck wanted to see what all his friends were up to.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.youtube.com/shorts/b4smxP8kHJo",
+        "publishedAt": "2026-12-15T22:13:03+00:00",
+        "subtopics": [
+          "Entrepreneurship"
+        ],
+        "sources": [
+          {
+            "name": "Y Combinator",
+            "url": "https://www.youtube.com/shorts/b4smxP8kHJo",
+            "publishedAt": "2026-12-15T22:13:03+00:00",
+            "tier": 3
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": false,
+        "score": 3.467,
+        "firstSeen": "2026-12-16T01:51:45.315679+00:00",
+        "kind": "video",
+        "video": {
+          "id": "b4smxP8kHJo",
+          "thumbUrl": "https://i3.ytimg.com/vi/b4smxP8kHJo/hqdefault.jpg",
+          "duration": null,
+          "watchUrl": "https://www.youtube.com/watch?v=b4smxP8kHJo",
+          "channel": "Y Combinator"
+        }
       },
       {
         "id": "44fd3a0e109e",
@@ -2562,7 +2572,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.486,
+        "score": 3.462,
         "firstSeen": "2026-12-17T12:17:29.022106+00:00",
         "kind": "article"
       },
@@ -2591,45 +2601,9 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.473,
+        "score": 3.449,
         "firstSeen": "2026-12-17T12:17:29.022106+00:00",
         "kind": "article"
-      },
-      {
-        "id": "46f9660d7407",
-        "category": "growth",
-        "lang": "en",
-        "title": "The Best Startup Ideas Pick You",
-        "summary": "Steve Wozniak wanted a computer. Zuck wanted to see what all his friends were up to.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.youtube.com/shorts/b4smxP8kHJo",
-        "publishedAt": "2026-12-15T22:13:03+00:00",
-        "subtopics": [
-          "Entrepreneurship"
-        ],
-        "sources": [
-          {
-            "name": "Y Combinator",
-            "url": "https://www.youtube.com/shorts/b4smxP8kHJo",
-            "publishedAt": "2026-12-15T22:13:03+00:00",
-            "tier": 3
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 3.469,
-        "firstSeen": "2026-12-16T01:51:45.315679+00:00",
-        "kind": "video",
-        "video": {
-          "id": "b4smxP8kHJo",
-          "thumbUrl": "https://i3.ytimg.com/vi/b4smxP8kHJo/hqdefault.jpg",
-          "duration": null,
-          "watchUrl": "https://www.youtube.com/watch?v=b4smxP8kHJo",
-          "channel": "Y Combinator"
-        }
       },
       {
         "id": "8555768d3c68",
@@ -2656,7 +2630,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.439,
+        "score": 3.406,
         "firstSeen": "2026-12-18T11:56:11.209873+00:00",
         "kind": "article"
       },
@@ -2685,7 +2659,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.427,
+        "score": 3.394,
         "firstSeen": "2026-12-18T11:56:11.209873+00:00",
         "kind": "article"
       },
@@ -2715,7 +2689,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.338,
+        "score": 3.309,
         "firstSeen": "2026-12-18T11:56:11.209873+00:00",
         "kind": "article"
       },
@@ -2744,7 +2718,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.315,
+        "score": 3.286,
         "firstSeen": "2026-12-18T11:56:11.209873+00:00",
         "kind": "article"
       },
@@ -2773,7 +2747,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.303,
+        "score": 3.286,
         "firstSeen": "2026-12-16T16:39:13.939621+00:00",
         "kind": "article"
       },
@@ -2802,7 +2776,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.268,
+        "score": 3.266,
         "firstSeen": "2026-12-05T00:35:25.315067+00:00",
         "kind": "video",
         "video": {
@@ -2838,7 +2812,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.262,
+        "score": 3.26,
         "firstSeen": "2026-12-05T00:35:25.315067+00:00",
         "kind": "video",
         "video": {
@@ -2874,7 +2848,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.139,
+        "score": 3.138,
         "firstSeen": "2026-11-25T17:44:48.092040+00:00",
         "kind": "video",
         "video": {
@@ -2910,7 +2884,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.092,
+        "score": 3.071,
         "firstSeen": "2026-12-17T21:45:04.010507+00:00",
         "kind": "article"
       },
@@ -2939,7 +2913,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.071,
+        "score": 3.051,
         "firstSeen": "2026-12-17T21:45:04.010507+00:00",
         "kind": "article"
       },
@@ -2968,7 +2942,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.068,
+        "score": 3.048,
         "firstSeen": "2026-12-16T23:43:43.841446+00:00",
         "kind": "article"
       },
@@ -3003,7 +2977,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 2.907,
+        "score": 2.893,
         "firstSeen": "2026-12-16T01:51:45.315679+00:00",
         "kind": "article"
       },
@@ -3032,7 +3006,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 2.901,
+        "score": 2.887,
         "firstSeen": "2026-12-16T01:51:45.315679+00:00",
         "kind": "article"
       },
@@ -3062,7 +3036,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 2.862,
+        "score": 2.849,
         "firstSeen": "2026-12-16T01:51:45.315679+00:00",
         "kind": "article"
       },
@@ -3092,7 +3066,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 2.781,
+        "score": 2.771,
         "firstSeen": "2026-12-15T00:22:42.693536+00:00",
         "kind": "article"
       },
@@ -3121,37 +3095,8 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 2.78,
+        "score": 2.77,
         "firstSeen": "2026-12-15T00:22:42.693536+00:00",
-        "kind": "article"
-      },
-      {
-        "id": "299fb4b4b75e",
-        "category": "growth",
-        "lang": "en",
-        "title": "Year In Review: The Knowledge Project",
-        "summary": "We’re revisiting the best advice and lessons from this year to guide your thinking in 2027. In this episode you’ll learn how to: Build habits that actually stick using the “two-minute rule” (James Clear, author of Atomic Habits) Create a winning culture of…",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://fs.blog/knowledge-project-podcast/2026-year-in-review/",
-        "publishedAt": "2026-12-17T10:55:00+00:00",
-        "subtopics": [
-          "Behaviour change"
-        ],
-        "sources": [
-          {
-            "name": "Farnam Street",
-            "url": "https://fs.blog/knowledge-project-podcast/2026-year-in-review/",
-            "publishedAt": "2026-12-17T10:55:00+00:00",
-            "tier": 3
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 2.702,
-        "firstSeen": "2026-12-17T12:17:29.022106+00:00",
         "kind": "article"
       }
     ]
@@ -3190,7 +3135,7 @@
     {
       "id": "tagesschau-wirtschaft",
       "ok": true,
-      "items": 14,
+      "items": 16,
       "error": null
     },
     {
@@ -3291,9 +3236,9 @@
     },
     {
       "id": "behavioral-scientist",
-      "ok": true,
-      "items": 10,
-      "error": null
+      "ok": false,
+      "items": 0,
+      "error": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "id": "onefutureuseful",
@@ -3333,9 +3278,9 @@
     }
   ],
   "filteredOut": {
-    "football": 62,
+    "football": 66,
     "news": 65,
     "medical": 17,
-    "growth": 41
+    "growth": 40
   }
 }
