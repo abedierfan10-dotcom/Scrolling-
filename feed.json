@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T13:25:17.026792+00:00",
+  "generatedAt": "2026-12-22T14:45:07.189205+00:00",
   "windowsDays": {
     "football": 3,
     "news": 7,
@@ -9,32 +9,57 @@
   "tabs": {
     "football": [
       {
-        "id": "fe7c9922cd18",
+        "id": "e955310f276a",
         "category": "football",
         "lang": "en",
-        "title": "Euro Debrief: We need to talk about Raphinha",
-        "summary": "",
+        "title": "Richarlison agrees to join Trabzonspor from Tottenham",
+        "summary": "Brazil forward has been out in cold since start of season Deal to Turkish club would include €2m in add-ons Tottenham have agreed a deal with Trabzonspor for the sale of Richarlison in January for €10m plus €2m in add-ons. Spurs are keen for the Brazil…",
         "needsSummary": true,
         "readMore": null,
-        "url": "https://www.skysports.com/football/news/11095/13625649/raphinha-kylian-mbappe-and-jude-bellingham-in-the-goals-as-lazio-score-six-and-leverkusen-go-top-euro-debrief",
-        "publishedAt": "2026-12-21T09:30:00+00:00",
+        "url": "https://www.bbc.co.uk/sport/football/articles/cmdxx6kdr9p7o?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-22T13:27:14+00:00",
         "subtopics": [
-          "Barcelona"
+          "Premier League",
+          "Transfers"
         ],
         "sources": [
           {
+            "name": "BBC Sport",
+            "url": "https://www.bbc.co.uk/sport/football/articles/cmdxx6kdr9p7o?at_medium=RSS&at_campaign=rss",
+            "publishedAt": "2026-12-22T13:27:14+00:00",
+            "tier": 2
+          },
+          {
             "name": "Sky Sports",
-            "url": "https://www.skysports.com/football/news/11095/13625649/raphinha-kylian-mbappe-and-jude-bellingham-in-the-goals-as-lazio-score-six-and-leverkusen-go-top-euro-debrief",
-            "publishedAt": "2026-12-21T09:30:00+00:00",
+            "url": "https://www.skysports.com/football/live-blog/11095/13025489/tottenham-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+            "publishedAt": "2026-12-22T12:36:00+00:00",
+            "tier": 2
+          },
+          {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/football/2026/dec/21/tottenham-agree-deal-richarlison-trabzonspor",
+            "publishedAt": "2026-12-21T11:23:21+00:00",
             "tier": 2
           }
         ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 10.638,
-        "firstSeen": "2026-12-21T14:07:16.834929+00:00"
+        "developing": true,
+        "latestUpdate": "Richarlison agrees to join Trabzonspor from Tottenham",
+        "earlier": [
+          {
+            "title": "Spurs latest: Richarlison agrees to join Trabzonspor",
+            "source": "Sky Sports",
+            "publishedAt": "2026-12-22T12:36:00+00:00"
+          },
+          {
+            "title": "Tottenham agree €10m deal with Trabzonspor for sale of Richarlison",
+            "source": "The Guardian",
+            "publishedAt": "2026-12-21T11:23:21+00:00"
+          }
+        ],
+        "isNew": true,
+        "score": 7.968,
+        "firstSeen": "2026-12-22T14:45:07.189205+00:00",
+        "transfer": "REPORTED"
       },
       {
         "id": "c6e2e12907bb",
@@ -62,8 +87,8 @@
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
-        "isNew": true,
-        "score": 7.665,
+        "isNew": false,
+        "score": 7.545,
         "firstSeen": "2026-12-22T13:25:17.026792+00:00"
       },
       {
@@ -92,7 +117,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.725,
+        "score": 5.692,
         "firstSeen": "2026-12-20T21:02:23.716346+00:00"
       },
       {
@@ -121,7 +146,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.713,
+        "score": 5.681,
         "firstSeen": "2026-12-20T21:02:23.716346+00:00"
       },
       {
@@ -150,37 +175,8 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.713,
+        "score": 5.681,
         "firstSeen": "2026-12-20T21:02:23.716346+00:00"
-      },
-      {
-        "id": "d908859e65bd",
-        "category": "football",
-        "lang": "en",
-        "title": "'Resilient' and 'cool' - Emery praises Villa spirit after Chelsea win",
-        "summary": "Premier League: Chelsea 0-2 Aston Villa - Unai Emery interview",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.bbc.co.uk/sport/football/videos/c8n55r5nv70zo?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-21T23:30:04+00:00",
-        "subtopics": [
-          "Premier League",
-          "Results"
-        ],
-        "sources": [
-          {
-            "name": "BBC Sport",
-            "url": "https://www.bbc.co.uk/sport/football/videos/c8n55r5nv70zo?at_medium=RSS&at_campaign=rss",
-            "publishedAt": "2026-12-21T23:30:04+00:00",
-            "tier": 2
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 5.35,
-        "firstSeen": "2026-12-21T23:59:47.708301+00:00"
       },
       {
         "id": "d6a15fca9fa2",
@@ -208,8 +204,37 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.313,
+        "score": 5.298,
         "firstSeen": "2026-12-19T20:50:33.146224+00:00"
+      },
+      {
+        "id": "d908859e65bd",
+        "category": "football",
+        "lang": "en",
+        "title": "'Resilient' and 'cool' - Emery praises Villa spirit after Chelsea win",
+        "summary": "Premier League: Chelsea 0-2 Aston Villa - Unai Emery interview",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.bbc.co.uk/sport/football/videos/c8n55r5nv70zo?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-21T23:30:04+00:00",
+        "subtopics": [
+          "Premier League",
+          "Results"
+        ],
+        "sources": [
+          {
+            "name": "BBC Sport",
+            "url": "https://www.bbc.co.uk/sport/football/videos/c8n55r5nv70zo?at_medium=RSS&at_campaign=rss",
+            "publishedAt": "2026-12-21T23:30:04+00:00",
+            "tier": 2
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": false,
+        "score": 5.267,
+        "firstSeen": "2026-12-21T23:59:47.708301+00:00"
       },
       {
         "id": "32a8eb61b5e2",
@@ -231,13 +256,19 @@
             "url": "https://www.bbc.co.uk/sport/football/videos/cxj05vve9lr1o?at_medium=RSS&at_campaign=rss",
             "publishedAt": "2026-12-21T22:52:40+00:00",
             "tier": 2
+          },
+          {
+            "name": "BBC Sport",
+            "url": "https://www.bbc.co.uk/sport/football/videos/cxj05vve9lr1o?at_medium=RSS&at_campaign=rss",
+            "publishedAt": "2026-12-21T22:52:40+00:00",
+            "tier": 2
           }
         ],
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.311,
+        "score": 5.229,
         "firstSeen": "2026-12-21T23:59:47.708301+00:00"
       },
       {
@@ -266,7 +297,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.277,
+        "score": 5.196,
         "firstSeen": "2026-12-21T23:59:47.708301+00:00"
       },
       {
@@ -295,7 +326,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 4.913,
+        "score": 4.849,
         "firstSeen": "2026-12-21T16:30:52.954238+00:00"
       },
       {
@@ -324,7 +355,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 4.775,
+        "score": 4.717,
         "firstSeen": "2026-12-21T14:07:16.834929+00:00"
       },
       {
@@ -353,7 +384,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 4.213,
+        "score": 4.181,
         "firstSeen": "2026-12-20T21:02:23.716346+00:00"
       }
     ],
@@ -390,8 +421,8 @@
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
-        "isNew": true,
-        "score": 7.996,
+        "isNew": false,
+        "score": 7.937,
         "firstSeen": "2026-12-22T13:25:17.026792+00:00"
       },
       {
@@ -425,8 +456,8 @@
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
-        "isNew": true,
-        "score": 7.819,
+        "isNew": false,
+        "score": 7.764,
         "firstSeen": "2026-12-22T13:25:17.026792+00:00"
       },
       {
@@ -454,8 +485,8 @@
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
-        "isNew": true,
-        "score": 7.78,
+        "isNew": false,
+        "score": 7.725,
         "firstSeen": "2026-12-22T13:25:17.026792+00:00"
       },
       {
@@ -490,8 +521,66 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 7.712,
+        "score": 7.659,
         "firstSeen": "2026-12-18T11:56:11.209873+00:00"
+      },
+      {
+        "id": "c1bad4ec8435",
+        "category": "news",
+        "lang": "de",
+        "title": "Debatte um AfD-Verbotsverfahren: Kritik aus dem Norden an Merz",
+        "summary": "Der Kanzler hat einer von den Ländern geforderten Arbeitsgruppe mit dem Bund eine klare Absage erteilt. Mehrere Länderchefs fordern jetzt weitere Gespräche.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.ndr.de/nachrichten/info/debatte-um-afd-verbotsverfahren-kritik-aus-dem-norden-an-merz,reaktionen-aus-dem-norden-100.html",
+        "publishedAt": "2026-12-22T13:59:53+00:00",
+        "subtopics": [
+          "Hamburg",
+          "Government"
+        ],
+        "sources": [
+          {
+            "name": "NDR",
+            "url": "https://www.ndr.de/nachrichten/info/debatte-um-afd-verbotsverfahren-kritik-aus-dem-norden-an-merz,reaktionen-aus-dem-norden-100.html",
+            "publishedAt": "2026-12-22T13:59:53+00:00",
+            "tier": 1
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": true,
+        "score": 7.567,
+        "firstSeen": "2026-12-22T14:45:07.189205+00:00"
+      },
+      {
+        "id": "ea5a36408380",
+        "category": "news",
+        "lang": "de",
+        "title": "Mutter stirbt bei mutmaßlichem Autorennen in Bahrenfeld: Fahrer gefasst",
+        "summary": "Bei einem schweren Autounfall in Bahrenfeld Anfang Juni war eine 23-jährige Frau ums Leben gekommen. Der Fahrer flüchtete, konnte jetzt aber ermittelt werden.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.ndr.de/nachrichten/hamburg/toedlicher-unfall-in-bahrenfeld-fahrer-gefasst,kurzehh-5242.html",
+        "publishedAt": "2026-12-22T13:26:57+00:00",
+        "subtopics": [
+          "Hamburg",
+          "Conflict"
+        ],
+        "sources": [
+          {
+            "name": "NDR",
+            "url": "https://www.ndr.de/nachrichten/hamburg/toedlicher-unfall-in-bahrenfeld-fahrer-gefasst,kurzehh-5242.html",
+            "publishedAt": "2026-12-22T13:26:57+00:00",
+            "tier": 1
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": true,
+        "score": 7.542,
+        "firstSeen": "2026-12-22T14:45:07.189205+00:00"
       },
       {
         "id": "62ac6e455080",
@@ -518,8 +607,8 @@
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
-        "isNew": true,
-        "score": 7.247,
+        "isNew": false,
+        "score": 7.195,
         "firstSeen": "2026-12-22T13:25:17.026792+00:00"
       },
       {
@@ -548,7 +637,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 7.232,
+        "score": 7.188,
         "firstSeen": "2026-12-21T14:07:16.834929+00:00"
       },
       {
@@ -584,7 +673,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 7.146,
+        "score": 7.104,
         "firstSeen": "2026-12-21T16:30:52.954238+00:00"
       },
       {
@@ -613,7 +702,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 7.109,
+        "score": 7.068,
         "firstSeen": "2026-12-21T14:07:16.834929+00:00"
       },
       {
@@ -642,7 +731,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.986,
+        "score": 6.947,
         "firstSeen": "2026-12-21T14:07:16.834929+00:00"
       },
       {
@@ -671,7 +760,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.892,
+        "score": 6.855,
         "firstSeen": "2026-12-21T14:07:16.834929+00:00"
       },
       {
@@ -700,7 +789,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.874,
+        "score": 6.829,
         "firstSeen": "2026-12-21T23:59:47.708301+00:00"
       },
       {
@@ -735,7 +824,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.807,
+        "score": 6.771,
         "firstSeen": "2026-12-21T14:07:16.834929+00:00"
       },
       {
@@ -764,7 +853,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.49,
+        "score": 6.461,
         "firstSeen": "2026-12-20T21:02:23.716346+00:00"
       },
       {
@@ -799,7 +888,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.429,
+        "score": 6.401,
         "firstSeen": "2026-12-20T11:34:37.207367+00:00"
       },
       {
@@ -827,8 +916,8 @@
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
-        "isNew": true,
-        "score": 6.072,
+        "isNew": false,
+        "score": 6.017,
         "firstSeen": "2026-12-22T13:25:17.026792+00:00"
       },
       {
@@ -857,7 +946,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.975,
+        "score": 5.956,
         "firstSeen": "2026-12-19T11:26:35.730821+00:00"
       },
       {
@@ -886,7 +975,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.894,
+        "score": 5.857,
         "firstSeen": "2026-12-21T14:07:16.834929+00:00"
       },
       {
@@ -921,7 +1010,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.78,
+        "score": 5.765,
         "firstSeen": "2026-12-18T21:32:42.032628+00:00"
       },
       {
@@ -956,7 +1045,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.769,
+        "score": 5.754,
         "firstSeen": "2026-12-18T21:32:42.032628+00:00"
       },
       {
@@ -985,7 +1074,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.747,
+        "score": 5.732,
         "firstSeen": "2026-12-18T21:32:42.032628+00:00"
       },
       {
@@ -1015,7 +1104,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.731,
+        "score": 5.716,
         "firstSeen": "2026-12-18T21:32:42.032628+00:00"
       },
       {
@@ -1045,7 +1134,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.717,
+        "score": 5.703,
         "firstSeen": "2026-12-18T13:33:37.933484+00:00"
       },
       {
@@ -1080,7 +1169,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.687,
+        "score": 5.674,
         "firstSeen": "2026-12-18T11:56:11.209873+00:00"
       },
       {
@@ -1109,7 +1198,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.543,
+        "score": 5.532,
         "firstSeen": "2026-12-17T21:45:04.010507+00:00"
       },
       {
@@ -1138,7 +1227,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.53,
+        "score": 5.52,
         "firstSeen": "2026-12-17T21:45:04.010507+00:00"
       },
       {
@@ -1168,7 +1257,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.513,
+        "score": 5.503,
         "firstSeen": "2026-12-17T13:55:53.308155+00:00"
       },
       {
@@ -1203,7 +1292,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.504,
+        "score": 5.495,
         "firstSeen": "2026-12-17T13:55:53.308155+00:00"
       },
       {
@@ -1233,7 +1322,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.459,
+        "score": 5.45,
         "firstSeen": "2026-12-17T12:17:29.022106+00:00"
       },
       {
@@ -1268,7 +1357,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.43,
+        "score": 5.413,
         "firstSeen": "2026-12-19T11:26:35.730821+00:00"
       },
       {
@@ -1298,7 +1387,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.35,
+        "score": 5.343,
         "firstSeen": "2026-12-16T16:39:13.939621+00:00"
       },
       {
@@ -1327,7 +1416,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.346,
+        "score": 5.34,
         "firstSeen": "2026-12-16T16:39:13.939621+00:00"
       },
       {
@@ -1357,7 +1446,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.327,
+        "score": 5.32,
         "firstSeen": "2026-12-16T16:39:13.939621+00:00"
       },
       {
@@ -1392,78 +1481,8 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 4.753,
+        "score": 4.739,
         "firstSeen": "2026-12-18T21:32:42.032628+00:00"
-      },
-      {
-        "id": "183cd11ed65a",
-        "category": "news",
-        "lang": "de",
-        "title": "Wehrpflichtgesetz geändert: Neue Regel für Auslandsaufenthalte",
-        "summary": "Müssen sich junge Männer wegen des Wehrpflichtgesetzes längere Reisen ins Ausland genehmigen lassen? Diese Frage hatte im Frühjahr die Gemüter erhitzt.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.tagesschau.de/inland/innenpolitik/bundestag-aenderung-wehrpflichtgesetz-100.html",
-        "publishedAt": "2026-12-18T14:05:26+00:00",
-        "subtopics": [
-          "Germany",
-          "Law & Policy"
-        ],
-        "sources": [
-          {
-            "name": "Tagesschau",
-            "url": "https://www.tagesschau.de/inland/innenpolitik/bundestag-aenderung-wehrpflichtgesetz-100.html",
-            "publishedAt": "2026-12-18T14:05:26+00:00",
-            "tier": 1
-          },
-          {
-            "name": "Tagesschau",
-            "url": "https://www.tagesschau.de/inland/innenpolitik/bundestag-aenderung-wehrpflichtgesetz-100.html",
-            "publishedAt": "2026-12-18T14:05:26+00:00",
-            "tier": 1
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 4.726,
-        "firstSeen": "2026-12-18T21:32:42.032628+00:00"
-      },
-      {
-        "id": "bcd25048422f",
-        "category": "news",
-        "lang": "de",
-        "title": "Bundeswehr: Wehrübung für Reservisten zukünftig verpflichtend",
-        "summary": "Reservisten können künftig zu Wehrübungen verpflichtet werden: Der Bundestag beschloss dazu ein Gesetz zur Stärkung der Reserve. Zudem soll die Reserve bis 2033 auf mindestens 200.000 Menschen aufgestockt werden.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.tagesschau.de/inland/innenpolitik/reservisten-wehruebungen-100.html",
-        "publishedAt": "2026-12-18T00:07:46+00:00",
-        "subtopics": [
-          "Germany",
-          "Law & Policy"
-        ],
-        "sources": [
-          {
-            "name": "Tagesschau",
-            "url": "https://www.tagesschau.de/inland/innenpolitik/reservisten-wehruebungen-100.html",
-            "publishedAt": "2026-12-18T00:07:46+00:00",
-            "tier": 1
-          },
-          {
-            "name": "Tagesschau",
-            "url": "https://www.tagesschau.de/inland/innenpolitik/reservisten-wehruebungen-100.html",
-            "publishedAt": "2026-12-18T00:07:46+00:00",
-            "tier": 1
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 4.59,
-        "firstSeen": "2026-12-18T11:56:11.209873+00:00"
       }
     ],
     "medical": [
@@ -1495,7 +1514,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 12.873,
+        "score": 12.868,
         "firstSeen": "2026-12-10T21:54:52.617841+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": true,
@@ -1530,7 +1549,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 10.248,
+        "score": 10.238,
         "firstSeen": "2026-12-17T13:55:53.308155+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": true
@@ -1562,7 +1581,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 8.192,
+        "score": 8.175,
         "firstSeen": "2026-12-21T23:59:47.708301+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": false
@@ -1591,8 +1610,8 @@
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
-        "isNew": true,
-        "score": 7.507,
+        "isNew": false,
+        "score": 7.488,
         "firstSeen": "2026-12-22T13:25:17.026792+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": false
@@ -1622,7 +1641,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 7.192,
+        "score": 7.175,
         "firstSeen": "2026-12-21T23:59:47.708301+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": false
@@ -1654,7 +1673,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 7.074,
+        "score": 7.065,
         "firstSeen": "2026-12-16T16:39:13.939621+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": false
@@ -1686,7 +1705,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.458,
+        "score": 6.453,
         "firstSeen": "2026-11-06T14:44:19.438149+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": false
@@ -1718,7 +1737,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.373,
+        "score": 6.368,
         "firstSeen": "2026-12-10T21:54:52.617841+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": false
@@ -1748,7 +1767,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.074,
+        "score": 6.065,
         "firstSeen": "2026-12-16T16:39:13.939621+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": false
@@ -1779,7 +1798,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 4.997,
+        "score": 4.993,
         "firstSeen": "2026-12-09T19:54:29.833271+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": false
@@ -1809,7 +1828,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 4.388,
+        "score": 4.376,
         "firstSeen": "2026-12-18T21:32:42.032628+00:00",
         "evidence": "trade_press",
         "matridermRelevant": false
@@ -1839,7 +1858,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.125,
+        "score": 3.112,
         "firstSeen": "2026-12-18T21:32:42.032628+00:00",
         "evidence": "trade_press",
         "matridermRelevant": false
@@ -1869,7 +1888,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.097,
+        "score": 3.093,
         "firstSeen": "2026-12-09T19:54:29.833271+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": false
@@ -1899,7 +1918,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.097,
+        "score": 3.093,
         "firstSeen": "2026-12-09T19:54:29.833271+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": false
@@ -1932,7 +1951,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.781,
+        "score": 5.739,
         "firstSeen": "2026-12-21T16:30:52.954238+00:00",
         "kind": "video",
         "video": {
@@ -1942,6 +1961,35 @@
           "watchUrl": "https://www.youtube.com/watch?v=rctEOVDSdYw",
           "channel": "TED"
         }
+      },
+      {
+        "id": "c79ba50963ca",
+        "category": "growth",
+        "lang": "en",
+        "title": "The Download: The year’s worst tech and biology’s AI reckoning",
+        "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The six worst technologies of 2026 It’s time for MIT Technology Review’s list of the top technological mistakes,…",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/",
+        "publishedAt": "2026-12-22T13:10:00+00:00",
+        "subtopics": [
+          "AI & smart tools"
+        ],
+        "sources": [
+          {
+            "name": "MIT Technology Review",
+            "url": "https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/",
+            "publishedAt": "2026-12-22T13:10:00+00:00",
+            "tier": 2
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": true,
+        "score": 5.73,
+        "firstSeen": "2026-12-22T14:45:07.189205+00:00",
+        "kind": "article"
       },
       {
         "id": "936530825d2e",
@@ -1967,8 +2015,8 @@
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
-        "isNew": true,
-        "score": 5.651,
+        "isNew": false,
+        "score": 5.595,
         "firstSeen": "2026-12-22T13:25:17.026792+00:00",
         "kind": "article"
       },
@@ -1997,7 +2045,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.126,
+        "score": 5.096,
         "firstSeen": "2026-12-20T21:02:23.716346+00:00",
         "kind": "video",
         "video": {
@@ -2033,7 +2081,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.096,
+        "score": 5.051,
         "firstSeen": "2026-12-21T23:59:47.708301+00:00",
         "kind": "article"
       },
@@ -2063,7 +2111,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 4.957,
+        "score": 4.908,
         "firstSeen": "2026-12-22T01:09:50.581647+00:00",
         "kind": "article"
       },
@@ -2094,7 +2142,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 4.949,
+        "score": 4.901,
         "firstSeen": "2026-12-21T23:59:47.708301+00:00",
         "kind": "article"
       },
@@ -2193,7 +2241,7 @@
           }
         ],
         "isNew": false,
-        "score": 4.831,
+        "score": 4.785,
         "firstSeen": "2026-12-21T14:07:16.834929+00:00",
         "kind": "article"
       },
@@ -2222,7 +2270,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 4.668,
+        "score": 4.647,
         "firstSeen": "2026-12-19T20:50:33.146224+00:00",
         "kind": "video",
         "video": {
@@ -2259,7 +2307,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 4.393,
+        "score": 4.377,
         "firstSeen": "2026-12-18T21:32:42.032628+00:00",
         "kind": "video",
         "video": {
@@ -2296,7 +2344,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 4.163,
+        "score": 4.152,
         "firstSeen": "2026-12-17T21:45:04.010507+00:00",
         "kind": "video",
         "video": {
@@ -2332,7 +2380,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.764,
+        "score": 3.763,
         "firstSeen": "2026-12-16T16:39:13.939621+00:00",
         "kind": "video",
         "video": {
@@ -2368,7 +2416,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.75,
+        "score": 3.749,
         "firstSeen": "2026-12-16T01:51:45.315679+00:00",
         "kind": "video",
         "video": {
@@ -2404,7 +2452,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.743,
+        "score": 3.742,
         "firstSeen": "2026-12-16T01:51:45.315679+00:00",
         "kind": "video",
         "video": {
@@ -2440,7 +2488,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.723,
+        "score": 3.722,
         "firstSeen": "2026-12-15T00:22:42.693536+00:00",
         "kind": "video",
         "video": {
@@ -2476,7 +2524,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.666,
+        "score": 3.643,
         "firstSeen": "2026-12-20T11:34:37.207367+00:00",
         "kind": "article"
       },
@@ -2507,7 +2555,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.552,
+        "score": 3.547,
         "firstSeen": "2026-12-16T01:51:45.315679+00:00",
         "kind": "video",
         "video": {
@@ -2543,7 +2591,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.449,
+        "score": 3.447,
         "firstSeen": "2026-12-16T01:51:45.315679+00:00",
         "kind": "video",
         "video": {
@@ -2553,35 +2601,6 @@
           "watchUrl": "https://www.youtube.com/watch?v=b4smxP8kHJo",
           "channel": "Y Combinator"
         }
-      },
-      {
-        "id": "e27862ee194d",
-        "category": "growth",
-        "lang": "en",
-        "title": "The Download: AI’s year in 10 charts and China’s grip on rare earths",
-        "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. These 10 charts show what changed in AI in 2026 It’s been a crazy year for AI.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/",
-        "publishedAt": "2026-12-17T13:10:00+00:00",
-        "subtopics": [
-          "AI & smart tools"
-        ],
-        "sources": [
-          {
-            "name": "MIT Technology Review",
-            "url": "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/",
-            "publishedAt": "2026-12-17T13:10:00+00:00",
-            "tier": 2
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 3.301,
-        "firstSeen": "2026-12-17T13:55:53.308155+00:00",
-        "kind": "article"
       },
       {
         "id": "aff1aa6f3416",
@@ -2608,7 +2627,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.253,
+        "score": 3.252,
         "firstSeen": "2026-12-05T00:35:25.315067+00:00",
         "kind": "video",
         "video": {
@@ -2644,7 +2663,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.247,
+        "score": 3.246,
         "firstSeen": "2026-12-05T00:35:25.315067+00:00",
         "kind": "video",
         "video": {
@@ -2680,7 +2699,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.164,
+        "score": 3.151,
         "firstSeen": "2026-12-18T11:56:11.209873+00:00",
         "kind": "article"
       },
@@ -2709,7 +2728,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.155,
+        "score": 3.142,
         "firstSeen": "2026-12-18T11:56:11.209873+00:00",
         "kind": "article"
       },
@@ -2738,7 +2757,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.127,
+        "score": 3.126,
         "firstSeen": "2026-11-25T17:44:48.092040+00:00",
         "kind": "video",
         "video": {
@@ -2773,8 +2792,8 @@
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
-        "isNew": true,
-        "score": 3.096,
+        "isNew": false,
+        "score": 3.095,
         "firstSeen": "2026-12-22T13:25:17.026792+00:00",
         "kind": "article"
       },
@@ -2804,7 +2823,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.093,
+        "score": 3.081,
         "firstSeen": "2026-12-18T11:56:11.209873+00:00",
         "kind": "article"
       },
@@ -2833,7 +2852,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.076,
+        "score": 3.065,
         "firstSeen": "2026-12-18T11:56:11.209873+00:00",
         "kind": "article"
       },
@@ -2862,7 +2881,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 2.918,
+        "score": 2.91,
         "firstSeen": "2026-12-17T21:45:04.010507+00:00",
         "kind": "article"
       },
@@ -2891,7 +2910,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 2.904,
+        "score": 2.896,
         "firstSeen": "2026-12-17T21:45:04.010507+00:00",
         "kind": "article"
       },
@@ -2920,8 +2939,39 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 2.902,
+        "score": 2.894,
         "firstSeen": "2026-12-16T23:43:43.841446+00:00",
+        "kind": "article"
+      },
+      {
+        "id": "b3b734d167bc",
+        "category": "growth",
+        "lang": "en",
+        "title": "Which Is Easier: Top 1% Income or Top 1% Wealth?",
+        "summary": "A few weeks ago, someone asked the following : what's easier: Top 1% in the U.S. by Wealth: Net worth around $16.46M or more.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://ofdollarsanddata.com/top-1pct-income-or-top-1pct-wealth/",
+        "publishedAt": "2026-12-22T12:45:26+00:00",
+        "subtopics": [
+          "Communication",
+          "Personal finance",
+          "Relationships"
+        ],
+        "sources": [
+          {
+            "name": "Of Dollars And Data",
+            "url": "https://ofdollarsanddata.com/top-1pct-income-or-top-1pct-wealth/",
+            "publishedAt": "2026-12-22T12:45:26+00:00",
+            "tier": 3
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": true,
+        "score": 2.798,
+        "firstSeen": "2026-12-22T14:45:07.189205+00:00",
         "kind": "article"
       },
       {
@@ -2955,7 +3005,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 2.784,
+        "score": 2.778,
         "firstSeen": "2026-12-16T01:51:45.315679+00:00",
         "kind": "article"
       },
@@ -2985,7 +3035,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 2.756,
+        "score": 2.751,
         "firstSeen": "2026-12-16T01:51:45.315679+00:00",
         "kind": "article"
       },
@@ -3014,7 +3064,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 2.681,
+        "score": 2.68,
         "firstSeen": "2026-12-17T12:17:29.022106+00:00",
         "kind": "article"
       },
@@ -3043,7 +3093,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 2.672,
+        "score": 2.671,
         "firstSeen": "2026-12-17T21:45:04.010507+00:00",
         "kind": "article"
       },
@@ -3074,38 +3124,8 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 2.51,
+        "score": 2.509,
         "firstSeen": "2026-12-08T17:36:12.946601+00:00",
-        "kind": "article"
-      },
-      {
-        "id": "b88301ac2e25",
-        "category": "growth",
-        "lang": "en",
-        "title": "What Income Makes You Rich? [2025 Latest Data]",
-        "summary": "Have you ever wondered what it really means to be rich? Is it a certain salary?",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://ofdollarsanddata.com/what-is-considered-rich/",
-        "publishedAt": "2026-12-01T08:15:33+00:00",
-        "subtopics": [
-          "Communication",
-          "Relationships"
-        ],
-        "sources": [
-          {
-            "name": "Of Dollars And Data",
-            "url": "https://ofdollarsanddata.com/what-is-considered-rich/",
-            "publishedAt": "2026-12-01T08:15:33+00:00",
-            "tier": 3
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 2.399,
-        "firstSeen": "2026-12-02T01:05:02.818586+00:00",
         "kind": "article"
       }
     ]
@@ -3144,7 +3164,7 @@
     {
       "id": "tagesschau-wirtschaft",
       "ok": true,
-      "items": 17,
+      "items": 18,
       "error": null
     },
     {
@@ -3247,7 +3267,7 @@
       "id": "behavioral-scientist",
       "ok": false,
       "items": 0,
-      "error": "HTTPError: HTTP Error 415: Unsupported Media Type"
+      "error": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "id": "onefutureuseful",
@@ -3287,9 +3307,9 @@
     }
   ],
   "filteredOut": {
-    "football": 67,
-    "news": 63,
+    "football": 65,
+    "news": 62,
     "medical": 16,
-    "growth": 41
+    "growth": 40
   }
 }
