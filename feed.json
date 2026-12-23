@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T14:35:18.762031+00:00",
+  "generatedAt": "2026-12-23T22:31:29.454142+00:00",
   "windowsDays": {
     "football": 3,
     "news": 7,
@@ -34,7 +34,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 12.171,
+        "score": 11.889,
         "firstSeen": "2026-10-16T20:27:30.951362+00:00",
         "transfer": "RUMOUR"
       },
@@ -64,7 +64,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 12.037,
+        "score": 11.787,
         "firstSeen": "2026-12-23T13:01:38.505925+00:00"
       },
       {
@@ -93,7 +93,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 7.764,
+        "score": 7.098,
         "firstSeen": "2026-12-23T13:01:38.505925+00:00"
       },
       {
@@ -123,7 +123,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.112,
+        "score": 5.844,
         "firstSeen": "2026-12-22T13:25:17.026792+00:00"
       },
       {
@@ -158,7 +158,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.927,
+        "score": 5.535,
         "firstSeen": "2026-12-22T22:42:40.036642+00:00",
         "transfer": "REPORTED"
       },
@@ -187,8 +187,8 @@
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
-        "isNew": true,
-        "score": 5.34,
+        "isNew": false,
+        "score": 4.656,
         "firstSeen": "2026-12-23T14:35:18.762031+00:00"
       },
       {
@@ -217,7 +217,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 4.52,
+        "score": 4.154,
         "firstSeen": "2026-12-22T22:42:40.036642+00:00"
       },
       {
@@ -246,7 +246,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 4.272,
+        "score": 4.086,
         "firstSeen": "2026-12-21T23:59:47.708301+00:00"
       },
       {
@@ -275,7 +275,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 4.256,
+        "score": 4.074,
         "firstSeen": "2026-12-21T23:59:47.708301+00:00"
       },
       {
@@ -304,7 +304,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 4.032,
+        "score": 3.904,
         "firstSeen": "2026-12-21T14:07:16.834929+00:00"
       }
     ],
@@ -335,7 +335,72 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 8.163,
+        "score": 7.877,
+        "firstSeen": "2026-12-23T13:01:38.505925+00:00"
+      },
+      {
+        "id": "1d64cfacf525",
+        "category": "news",
+        "lang": "de",
+        "title": "Wirtschaft vor acht vom 23.12.2026",
+        "summary": "Wirtschaft vor acht vom 23.12.2026",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.tagesschau.de/video/video-1706374.html",
+        "publishedAt": "2026-12-23T19:39:24+00:00",
+        "subtopics": [
+          "Germany",
+          "Economy"
+        ],
+        "sources": [
+          {
+            "name": "Tagesschau",
+            "url": "https://www.tagesschau.de/video/video-1706374.html",
+            "publishedAt": "2026-12-23T19:39:24+00:00",
+            "tier": 1
+          },
+          {
+            "name": "Tagesschau",
+            "url": "https://www.tagesschau.de/multimedia/sendung/tagesschau24/boerselive/video-1703448.html",
+            "publishedAt": "2026-12-18T09:08:15+00:00",
+            "tier": 1
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": false,
+        "score": 7.875,
+        "firstSeen": "2026-12-18T11:56:11.209873+00:00"
+      },
+      {
+        "id": "e327be5fe4a6",
+        "category": "news",
+        "lang": "de",
+        "title": "Marktbericht: Dem DAX gelingt eine kleine Weihnachtsrally",
+        "summary": "An der Frankfurter Börse gelingt dem DAX eine kleine Weihnachtsrally. Er beendet den Handel mit dem fünften gewinnbringenden Tag in Folge.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-weihnachtsrally-100.html",
+        "publishedAt": "2026-12-23T18:24:44+00:00",
+        "subtopics": [
+          "US",
+          "Germany",
+          "Markets"
+        ],
+        "sources": [
+          {
+            "name": "Tagesschau",
+            "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-weihnachtsrally-100.html",
+            "publishedAt": "2026-12-23T18:24:44+00:00",
+            "tier": 1
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": false,
+        "score": 7.822,
         "firstSeen": "2026-12-23T13:01:38.505925+00:00"
       },
       {
@@ -363,39 +428,9 @@
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
-        "isNew": true,
-        "score": 7.986,
-        "firstSeen": "2026-12-23T14:35:18.762031+00:00"
-      },
-      {
-        "id": "e327be5fe4a6",
-        "category": "news",
-        "lang": "de",
-        "title": "Marktbericht: DAX klettert weiter",
-        "summary": "Die Weihnachtsrally läuft: Der Leitindex DAX steuert auf den fünften Gewinntag in Folge zu. Bis zum Handelsende sind aber noch einige Hürden zu nehmen - vor allem wichtige Inflationsdaten aus den USA.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-weihnachtsrally-100.html",
-        "publishedAt": "2026-12-23T09:35:55+00:00",
-        "subtopics": [
-          "US",
-          "Germany",
-          "Markets"
-        ],
-        "sources": [
-          {
-            "name": "Tagesschau",
-            "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-weihnachtsrally-100.html",
-            "publishedAt": "2026-12-23T09:35:55+00:00",
-            "tier": 1
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
         "isNew": false,
-        "score": 7.785,
-        "firstSeen": "2026-12-23T13:01:38.505925+00:00"
+        "score": 7.654,
+        "firstSeen": "2026-12-23T14:35:18.762031+00:00"
       },
       {
         "id": "811f18b3bc1e",
@@ -423,7 +458,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 7.756,
+        "score": 7.449,
         "firstSeen": "2026-12-23T13:01:38.505925+00:00"
       },
       {
@@ -458,7 +493,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 7.63,
+        "score": 7.337,
         "firstSeen": "2026-12-23T13:01:38.505925+00:00"
       },
       {
@@ -466,7 +501,7 @@
         "category": "news",
         "lang": "de",
         "title": "Sprint-Europameister Owen Ansah und sein (Alb-)Traumjahr",
-        "summary": "Deutscher Rekord, EM-Gold, aber auch eine möglicherweise verhängnisvolle Dopingkontrolle: Das Jahr des HSV-Sprinters war eine emotionale Achterbahnfahrt, die noch lange nicht vorbei ist.",
+        "summary": "Deutscher Rekord, EM-Gold, aber auch eine möglicherweise verhängnisvolle Dopingkontrolle: Das Jahr des Owen Ansah war eine emotionale Achterbahnfahrt, die noch lange nicht vorbei ist.",
         "needsSummary": true,
         "readMore": null,
         "url": "https://www.ndr.de/sport/mehr_sport/sehr-turbulent-owen-ansah-und-sein-alb-traumjahr-2026,ansah-192.html",
@@ -487,43 +522,8 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 7.376,
+        "score": 7.067,
         "firstSeen": "2026-12-23T13:01:38.505925+00:00"
-      },
-      {
-        "id": "1d64cfacf525",
-        "category": "news",
-        "lang": "de",
-        "title": "Wirtschaft vor acht vom 22.12.2026",
-        "summary": "Wirtschaft vor acht vom 22.12.2026",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.tagesschau.de/video/video-1705728.html",
-        "publishedAt": "2026-12-22T18:56:54+00:00",
-        "subtopics": [
-          "Germany",
-          "Economy"
-        ],
-        "sources": [
-          {
-            "name": "Tagesschau",
-            "url": "https://www.tagesschau.de/video/video-1705728.html",
-            "publishedAt": "2026-12-22T18:56:54+00:00",
-            "tier": 1
-          },
-          {
-            "name": "Tagesschau",
-            "url": "https://www.tagesschau.de/multimedia/sendung/tagesschau24/boerselive/video-1703448.html",
-            "publishedAt": "2026-12-18T09:08:15+00:00",
-            "tier": 1
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 7.24,
-        "firstSeen": "2026-12-18T11:56:11.209873+00:00"
       },
       {
         "id": "7bd4a7bbdf5a",
@@ -557,7 +557,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 7.206,
+        "score": 6.96,
         "firstSeen": "2026-12-22T22:42:40.036642+00:00"
       },
       {
@@ -592,7 +592,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 7.165,
+        "score": 6.924,
         "firstSeen": "2026-12-22T22:42:40.036642+00:00"
       },
       {
@@ -627,7 +627,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 7.13,
+        "score": 6.893,
         "firstSeen": "2026-12-22T22:42:40.036642+00:00"
       },
       {
@@ -657,7 +657,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 7.06,
+        "score": 6.831,
         "firstSeen": "2026-12-22T22:42:40.036642+00:00"
       },
       {
@@ -692,7 +692,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.938,
+        "score": 6.723,
         "firstSeen": "2026-12-22T13:25:17.026792+00:00"
       },
       {
@@ -721,66 +721,8 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.911,
+        "score": 6.699,
         "firstSeen": "2026-12-22T13:25:17.026792+00:00"
-      },
-      {
-        "id": "ea5a36408380",
-        "category": "news",
-        "lang": "de",
-        "title": "Mutter stirbt bei mutmaßlichem Autorennen in Bahrenfeld: Fahrer ermittelt",
-        "summary": "Bei einem schweren Autounfall in Bahrenfeld Anfang Juni war eine 23-jährige Frau ums Leben gekommen. Der Fahrer flüchtete, konnte jetzt aber ermittelt werden.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.ndr.de/nachrichten/hamburg/toedlicher-unfall-in-bahrenfeld-fahrer-gefasst,kurzehh-5242.html",
-        "publishedAt": "2026-12-22T16:44:59+00:00",
-        "subtopics": [
-          "Hamburg",
-          "Conflict"
-        ],
-        "sources": [
-          {
-            "name": "NDR",
-            "url": "https://www.ndr.de/nachrichten/hamburg/toedlicher-unfall-in-bahrenfeld-fahrer-gefasst,kurzehh-5242.html",
-            "publishedAt": "2026-12-22T16:44:59+00:00",
-            "tier": 1
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 6.768,
-        "firstSeen": "2026-12-22T14:45:07.189205+00:00"
-      },
-      {
-        "id": "c1bad4ec8435",
-        "category": "news",
-        "lang": "de",
-        "title": "Debatte um AfD-Verbotsverfahren: Kritik aus dem Norden an Merz",
-        "summary": "Der Kanzler hat einer von den Ländern geforderten Arbeitsgruppe mit dem Bund eine klare Absage erteilt. Mehrere Länderchefs fordern jetzt weitere Gespräche.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.ndr.de/nachrichten/info/debatte-um-afd-verbotsverfahren-kritik-aus-dem-norden-an-merz,reaktionen-aus-dem-norden-100.html",
-        "publishedAt": "2026-12-22T16:44:00+00:00",
-        "subtopics": [
-          "Hamburg",
-          "Government"
-        ],
-        "sources": [
-          {
-            "name": "NDR",
-            "url": "https://www.ndr.de/nachrichten/info/debatte-um-afd-verbotsverfahren-kritik-aus-dem-norden-an-merz,reaktionen-aus-dem-norden-100.html",
-            "publishedAt": "2026-12-22T16:44:00+00:00",
-            "tier": 1
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 6.767,
-        "firstSeen": "2026-12-22T14:45:07.189205+00:00"
       },
       {
         "id": "714bd361dd63",
@@ -815,7 +757,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.704,
+        "score": 6.403,
         "firstSeen": "2026-12-23T13:01:38.505925+00:00"
       },
       {
@@ -851,7 +793,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.475,
+        "score": 6.311,
         "firstSeen": "2026-12-21T16:30:52.954238+00:00"
       },
       {
@@ -880,7 +822,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.45,
+        "score": 6.289,
         "firstSeen": "2026-12-21T14:07:16.834929+00:00"
       },
       {
@@ -909,7 +851,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.301,
+        "score": 6.156,
         "firstSeen": "2026-12-21T14:07:16.834929+00:00"
       },
       {
@@ -944,7 +886,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.242,
+        "score": 6.104,
         "firstSeen": "2026-12-21T14:07:16.834929+00:00"
       },
       {
@@ -979,7 +921,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.238,
+        "score": 5.989,
         "firstSeen": "2026-12-22T22:42:40.036642+00:00"
       },
       {
@@ -1009,7 +951,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.216,
+        "score": 5.924,
         "firstSeen": "2026-12-23T13:01:38.505925+00:00"
       },
       {
@@ -1044,36 +986,8 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.983,
+        "score": 5.873,
         "firstSeen": "2026-12-20T11:34:37.207367+00:00"
-      },
-      {
-        "id": "916e437b80d4",
-        "category": "news",
-        "lang": "de",
-        "title": "Lastwagen bleibt im Hamburger Wallringtunnel stecken",
-        "summary": "Der Tunnel musste über mehrere Stunden gesperrt werden. Für die Bergung musste ein Teil der Ladung abgeladen werden.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.ndr.de/fernsehen/sendungen/hamburg_journal/lastwagen-bleibt-im-hamburger-wallringtunnel-stecken,hamj-17722.html",
-        "publishedAt": "2026-12-22T20:18:48+00:00",
-        "subtopics": [
-          "Hamburg"
-        ],
-        "sources": [
-          {
-            "name": "NDR",
-            "url": "https://www.ndr.de/fernsehen/sendungen/hamburg_journal/lastwagen-bleibt-im-hamburger-wallringtunnel-stecken,hamj-17722.html",
-            "publishedAt": "2026-12-22T20:18:48+00:00",
-            "tier": 1
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 5.886,
-        "firstSeen": "2026-12-22T22:42:40.036642+00:00"
       },
       {
         "id": "8e90a88689c1",
@@ -1101,7 +1015,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.67,
+        "score": 5.596,
         "firstSeen": "2026-12-19T11:26:35.730821+00:00"
       },
       {
@@ -1136,7 +1050,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.536,
+        "score": 5.477,
         "firstSeen": "2026-12-18T21:32:42.032628+00:00"
       },
       {
@@ -1171,7 +1085,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.529,
+        "score": 5.47,
         "firstSeen": "2026-12-18T21:32:42.032628+00:00"
       },
       {
@@ -1200,7 +1114,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.514,
+        "score": 5.456,
         "firstSeen": "2026-12-18T21:32:42.032628+00:00"
       },
       {
@@ -1230,7 +1144,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.502,
+        "score": 5.446,
         "firstSeen": "2026-12-18T21:32:42.032628+00:00"
       },
       {
@@ -1260,7 +1174,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.493,
+        "score": 5.438,
         "firstSeen": "2026-12-18T13:33:37.933484+00:00"
       },
       {
@@ -1295,7 +1209,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.473,
+        "score": 5.42,
         "firstSeen": "2026-12-18T11:56:11.209873+00:00"
       },
       {
@@ -1325,7 +1239,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.352,
+        "score": 5.313,
         "firstSeen": "2026-12-17T13:55:53.308155+00:00"
       },
       {
@@ -1360,7 +1274,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.347,
+        "score": 5.308,
         "firstSeen": "2026-12-17T13:55:53.308155+00:00"
       },
       {
@@ -1390,8 +1304,43 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.316,
+        "score": 5.281,
         "firstSeen": "2026-12-17T12:17:29.022106+00:00"
+      },
+      {
+        "id": "1bb8785a3c4f",
+        "category": "news",
+        "lang": "de",
+        "title": "Tschentscher: \"Ein starkes Signal an Dobrindt und die Regierung\"",
+        "summary": "Hamburgs Erster Bürgermeister sieht in dem Bundesrats-Votum zur AfD einen Auftrag an die Bundesregierung. Falls es zu einem Verbotsverfahren kommen sollte, müsse dies gut vorbereitet sein, sagte der SPD-Politiker in den tagesthemen.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.tagesschau.de/inland/innenpolitik/tschentscher-afd-tagesthemen-100.html",
+        "publishedAt": "2026-12-18T23:02:23+00:00",
+        "subtopics": [
+          "Hamburg",
+          "Government"
+        ],
+        "sources": [
+          {
+            "name": "Tagesschau",
+            "url": "https://www.tagesschau.de/inland/innenpolitik/tschentscher-afd-tagesthemen-100.html",
+            "publishedAt": "2026-12-18T23:02:23+00:00",
+            "tier": 1
+          },
+          {
+            "name": "Tagesschau",
+            "url": "https://www.tagesschau.de/inland/innenpolitik/tschentscher-afd-tagesthemen-100.html",
+            "publishedAt": "2026-12-18T23:02:23+00:00",
+            "tier": 1
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": false,
+        "score": 5.107,
+        "firstSeen": "2026-12-19T11:26:35.730821+00:00"
       },
       {
         "id": "c0aa7ade7702",
@@ -1419,8 +1368,78 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.206,
+        "score": 4.994,
         "firstSeen": "2026-12-22T13:25:17.026792+00:00"
+      },
+      {
+        "id": "8151cabd1f4e",
+        "category": "news",
+        "lang": "de",
+        "title": "Von Pflegereform bis Zuckersteuer: Was der Bundesrat noch gebilligt hat",
+        "summary": "Von Pflegereform über Zuckersteuer bis Spritpreisdeckel: Der Bundesrat hat über zahlreiche Gesetze abgestimmt - einige greifen bereits ab Januar. Ein Überblick über alle beschlossenen Regelungen.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.tagesschau.de/inland/innenpolitik/bundesrat-pflege-organspende-zuckersteuer-100.html",
+        "publishedAt": "2026-12-18T16:33:43+00:00",
+        "subtopics": [
+          "Germany",
+          "Law & Policy"
+        ],
+        "sources": [
+          {
+            "name": "Tagesschau",
+            "url": "https://www.tagesschau.de/inland/innenpolitik/bundesrat-pflege-organspende-zuckersteuer-100.html",
+            "publishedAt": "2026-12-18T16:33:43+00:00",
+            "tier": 1
+          },
+          {
+            "name": "Tagesschau",
+            "url": "https://www.tagesschau.de/inland/innenpolitik/bundesrat-pflege-organspende-zuckersteuer-100.html",
+            "publishedAt": "2026-12-18T16:33:43+00:00",
+            "tier": 1
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": false,
+        "score": 4.46,
+        "firstSeen": "2026-12-18T21:32:42.032628+00:00"
+      },
+      {
+        "id": "183cd11ed65a",
+        "category": "news",
+        "lang": "de",
+        "title": "Wehrpflichtgesetz geändert: Neue Regel für Auslandsaufenthalte",
+        "summary": "Müssen sich junge Männer wegen des Wehrpflichtgesetzes längere Reisen ins Ausland genehmigen lassen? Diese Frage hatte im Frühjahr die Gemüter erhitzt.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.tagesschau.de/inland/innenpolitik/bundestag-aenderung-wehrpflichtgesetz-100.html",
+        "publishedAt": "2026-12-18T14:05:26+00:00",
+        "subtopics": [
+          "Germany",
+          "Law & Policy"
+        ],
+        "sources": [
+          {
+            "name": "Tagesschau",
+            "url": "https://www.tagesschau.de/inland/innenpolitik/bundestag-aenderung-wehrpflichtgesetz-100.html",
+            "publishedAt": "2026-12-18T14:05:26+00:00",
+            "tier": 1
+          },
+          {
+            "name": "Tagesschau",
+            "url": "https://www.tagesschau.de/inland/innenpolitik/bundestag-aenderung-wehrpflichtgesetz-100.html",
+            "publishedAt": "2026-12-18T14:05:26+00:00",
+            "tier": 1
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": false,
+        "score": 4.444,
+        "firstSeen": "2026-12-18T21:32:42.032628+00:00"
       }
     ],
     "medical": [
@@ -1452,7 +1471,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 12.794,
+        "score": 12.771,
         "firstSeen": "2026-12-10T21:54:52.617841+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": true,
@@ -1487,7 +1506,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 10.066,
+        "score": 10.013,
         "firstSeen": "2026-12-17T13:55:53.308155+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": true
@@ -1519,7 +1538,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 7.899,
+        "score": 7.814,
         "firstSeen": "2026-12-21T23:59:47.708301+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": false
@@ -1549,7 +1568,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 7.177,
+        "score": 7.082,
         "firstSeen": "2026-12-22T13:25:17.026792+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": false
@@ -1581,7 +1600,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.913,
+        "score": 6.866,
         "firstSeen": "2026-12-16T16:39:13.939621+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": false
@@ -1611,7 +1630,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.899,
+        "score": 6.814,
         "firstSeen": "2026-12-21T23:59:47.708301+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": false
@@ -1643,7 +1662,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.369,
+        "score": 6.343,
         "firstSeen": "2026-11-06T14:44:19.438149+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": false
@@ -1675,7 +1694,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.294,
+        "score": 6.271,
         "firstSeen": "2026-12-10T21:54:52.617841+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": false
@@ -1705,9 +1724,40 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.913,
+        "score": 5.866,
         "firstSeen": "2026-12-16T16:39:13.939621+00:00",
         "evidence": "peer_reviewed",
+        "matridermRelevant": false
+      },
+      {
+        "id": "fc71255c17b4",
+        "category": "medical",
+        "lang": "en",
+        "title": "Breakthrough device policy passes in Congress’ healthcare package",
+        "summary": "Medical device lobbying groups AdvaMed and MDMA praised the policy, which would codify faster Medicare coverage of breakthrough devices.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.medtechdive.com/news/breakthrough-device-policy-passes-in-congress-healthcare-package/886718/",
+        "publishedAt": "2026-12-23T15:30:20+00:00",
+        "subtopics": [
+          "Industry",
+          "Conference"
+        ],
+        "sources": [
+          {
+            "name": "MedTech Dive",
+            "url": "https://www.medtechdive.com/news/breakthrough-device-policy-passes-in-congress-healthcare-package/886718/",
+            "publishedAt": "2026-12-23T15:30:20+00:00",
+            "tier": 5
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": true,
+        "score": 5.197,
+        "firstSeen": "2026-12-23T22:31:29.454142+00:00",
+        "evidence": "trade_press",
         "matridermRelevant": false
       },
       {
@@ -1736,7 +1786,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 4.927,
+        "score": 4.907,
         "firstSeen": "2026-12-09T19:54:29.833271+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": false
@@ -1766,8 +1816,46 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 4.167,
+        "score": 4.102,
         "firstSeen": "2026-12-18T21:32:42.032628+00:00",
+        "evidence": "trade_press",
+        "matridermRelevant": false
+      },
+      {
+        "id": "bd9fe27cdba8",
+        "category": "medical",
+        "lang": "en",
+        "title": "Top medtech AI stories of 2026",
+        "summary": "Medical device firms are watching for regulatory guidance and experimenting with new tools as generative artificial intelligence proliferates.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.medtechdive.com/news/top-medtech-ai-stories-of-2026/886699/",
+        "publishedAt": "2026-12-23T14:23:11+00:00",
+        "subtopics": [
+          "AI & digital health",
+          "Industry",
+          "Safety"
+        ],
+        "sources": [
+          {
+            "name": "MedTech Dive",
+            "url": "https://www.medtechdive.com/news/top-medtech-ai-stories-of-2026/886699/",
+            "publishedAt": "2026-12-23T14:23:11+00:00",
+            "tier": 5
+          },
+          {
+            "name": "MedTech Dive",
+            "url": "https://www.medtechdive.com/news/top-diabetes-tech-stories-of-2026/886585/",
+            "publishedAt": "2026-12-22T16:31:18+00:00",
+            "tier": 5
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": true,
+        "score": 3.281,
+        "firstSeen": "2026-12-23T22:31:29.454142+00:00",
         "evidence": "trade_press",
         "matridermRelevant": false
       },
@@ -1796,7 +1884,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.027,
+        "score": 3.007,
         "firstSeen": "2026-12-09T19:54:29.833271+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": false
@@ -1826,7 +1914,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.027,
+        "score": 3.007,
         "firstSeen": "2026-12-09T19:54:29.833271+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": false
@@ -1856,13 +1944,78 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 2.899,
+        "score": 2.833,
         "firstSeen": "2026-12-18T21:32:42.032628+00:00",
         "evidence": "trade_press",
         "matridermRelevant": false
       }
     ],
     "growth": [
+      {
+        "id": "43ce98e33239",
+        "category": "growth",
+        "lang": "en",
+        "title": "Overwhelmed by AI? You have more power than you think #TEDTalks",
+        "summary": "The TED conference is a playground for anyone who is curious about how tech is reshaping our lives — from its wondrous possibilities to terrifying contingencies — as the digital world evolves at an accelerating pace. Here’s what an interdisciplinary…",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.youtube.com/shorts/q9x_eHEMX2c",
+        "publishedAt": "2026-12-23T20:00:38+00:00",
+        "subtopics": [
+          "AI & smart tools"
+        ],
+        "sources": [
+          {
+            "name": "TED",
+            "url": "https://www.youtube.com/shorts/q9x_eHEMX2c",
+            "publishedAt": "2026-12-23T20:00:38+00:00",
+            "tier": 2
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": true,
+        "score": 6.49,
+        "firstSeen": "2026-12-23T22:31:29.454142+00:00",
+        "kind": "video",
+        "video": {
+          "id": "q9x_eHEMX2c",
+          "thumbUrl": "https://i2.ytimg.com/vi/q9x_eHEMX2c/hqdefault.jpg",
+          "duration": null,
+          "watchUrl": "https://www.youtube.com/watch?v=q9x_eHEMX2c",
+          "channel": "TED"
+        }
+      },
+      {
+        "id": "b175221c2e05",
+        "category": "growth",
+        "lang": "en",
+        "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
+        "summary": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
+        "publishedAt": "2026-12-23T17:00:00+00:00",
+        "subtopics": [
+          "AI & smart tools"
+        ],
+        "sources": [
+          {
+            "name": "MIT Technology Review",
+            "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
+            "publishedAt": "2026-12-23T17:00:00+00:00",
+            "tier": 2
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": true,
+        "score": 5.563,
+        "firstSeen": "2026-12-23T22:31:29.454142+00:00",
+        "kind": "article"
+      },
       {
         "id": "dadf51b10417",
         "category": "growth",
@@ -1887,8 +2040,8 @@
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
-        "isNew": true,
-        "score": 5.737,
+        "isNew": false,
+        "score": 5.41,
         "firstSeen": "2026-12-23T14:35:18.762031+00:00",
         "kind": "article"
       },
@@ -1919,7 +2072,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.412,
+        "score": 5.177,
         "firstSeen": "2026-12-22T22:42:40.036642+00:00",
         "kind": "video",
         "video": {
@@ -1956,7 +2109,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.323,
+        "score": 5.008,
         "firstSeen": "2026-12-23T13:01:38.505925+00:00",
         "kind": "article"
       },
@@ -1986,7 +2139,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.1,
+        "score": 4.933,
         "firstSeen": "2026-12-21T16:30:52.954238+00:00",
         "kind": "video",
         "video": {
@@ -2046,7 +2199,7 @@
           }
         ],
         "isNew": false,
-        "score": 4.914,
+        "score": 4.645,
         "firstSeen": "2026-12-17T21:45:04.010507+00:00",
         "kind": "article"
       },
@@ -2075,7 +2228,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 4.913,
+        "score": 4.644,
         "firstSeen": "2026-12-23T13:01:38.505925+00:00",
         "kind": "article"
       },
@@ -2104,7 +2257,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 4.91,
+        "score": 4.642,
         "firstSeen": "2026-12-23T13:01:38.505925+00:00",
         "kind": "article"
       },
@@ -2133,7 +2286,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 4.855,
+        "score": 4.626,
         "firstSeen": "2026-12-22T14:45:07.189205+00:00",
         "kind": "article"
       },
@@ -2162,7 +2315,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 4.76,
+        "score": 4.542,
         "firstSeen": "2026-12-22T13:25:17.026792+00:00",
         "kind": "article"
       },
@@ -2191,7 +2344,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 4.65,
+        "score": 4.533,
         "firstSeen": "2026-12-20T21:02:23.716346+00:00",
         "kind": "video",
         "video": {
@@ -2199,6 +2352,42 @@
           "thumbUrl": "https://i2.ytimg.com/vi/U4C3aJNQ1wI/hqdefault.jpg",
           "duration": null,
           "watchUrl": "https://www.youtube.com/watch?v=U4C3aJNQ1wI",
+          "channel": "TED"
+        }
+      },
+      {
+        "id": "cc06c0eda2bd",
+        "category": "growth",
+        "lang": "en",
+        "title": "Can AI Show Us How Language Works? | Jennifer Hu | TED",
+        "summary": "Language is central to nearly every moment of our lives, yet researchers know surprisingly little about how it works. Using AI models as a new kind of lab for studying how humans learn language, computational cognitive scientist Jennifer Hu shows where…",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.youtube.com/watch?v=qdA2RsUHUFA",
+        "publishedAt": "2026-12-19T16:00:25+00:00",
+        "subtopics": [
+          "AI & smart tools"
+        ],
+        "sources": [
+          {
+            "name": "TED",
+            "url": "https://www.youtube.com/watch?v=qdA2RsUHUFA",
+            "publishedAt": "2026-12-19T16:00:25+00:00",
+            "tier": 2
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": false,
+        "score": 4.252,
+        "firstSeen": "2026-12-19T20:50:33.146224+00:00",
+        "kind": "video",
+        "video": {
+          "id": "qdA2RsUHUFA",
+          "thumbUrl": "https://i2.ytimg.com/vi/qdA2RsUHUFA/hqdefault.jpg",
+          "duration": null,
+          "watchUrl": "https://www.youtube.com/watch?v=qdA2RsUHUFA",
           "channel": "TED"
         }
       },
@@ -2227,28 +2416,29 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 4.379,
+        "score": 4.203,
         "firstSeen": "2026-12-21T23:59:47.708301+00:00",
         "kind": "article"
       },
       {
-        "id": "cc06c0eda2bd",
+        "id": "13fa851d56e8",
         "category": "growth",
         "lang": "en",
-        "title": "Can AI Show Us How Language Works? | Jennifer Hu | TED",
-        "summary": "Language is central to nearly every moment of our lives, yet researchers know surprisingly little about how it works. Using AI models as a new kind of lab for studying how humans learn language, computational cognitive scientist Jennifer Hu shows where…",
+        "title": "What does it take to keep AI in check? AI safety expert Melissa Rad gives us some tips in #TEDTalks",
+        "summary": "What does it take to keep AI in check? AI safety expert Melissa Rad shares how she stays up to date with policy and handles risk — plus her advice for anyone looking to enter this field.",
         "needsSummary": true,
         "readMore": null,
-        "url": "https://www.youtube.com/watch?v=qdA2RsUHUFA",
-        "publishedAt": "2026-12-19T16:00:25+00:00",
+        "url": "https://www.youtube.com/shorts/T_mWyOxGuYI",
+        "publishedAt": "2026-12-18T20:00:29+00:00",
         "subtopics": [
-          "AI & smart tools"
+          "AI & smart tools",
+          "Personal finance"
         ],
         "sources": [
           {
             "name": "TED",
-            "url": "https://www.youtube.com/watch?v=qdA2RsUHUFA",
-            "publishedAt": "2026-12-19T16:00:25+00:00",
+            "url": "https://www.youtube.com/shorts/T_mWyOxGuYI",
+            "publishedAt": "2026-12-18T20:00:29+00:00",
             "tier": 2
           }
         ],
@@ -2256,14 +2446,14 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 4.334,
-        "firstSeen": "2026-12-19T20:50:33.146224+00:00",
+        "score": 4.085,
+        "firstSeen": "2026-12-18T21:32:42.032628+00:00",
         "kind": "video",
         "video": {
-          "id": "qdA2RsUHUFA",
-          "thumbUrl": "https://i2.ytimg.com/vi/qdA2RsUHUFA/hqdefault.jpg",
+          "id": "T_mWyOxGuYI",
+          "thumbUrl": "https://i1.ytimg.com/vi/T_mWyOxGuYI/hqdefault.jpg",
           "duration": null,
-          "watchUrl": "https://www.youtube.com/watch?v=qdA2RsUHUFA",
+          "watchUrl": "https://www.youtube.com/watch?v=T_mWyOxGuYI",
           "channel": "TED"
         }
       },
@@ -2293,7 +2483,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 4.189,
+        "score": 4.001,
         "firstSeen": "2026-12-22T01:09:50.581647+00:00",
         "kind": "article"
       },
@@ -2324,46 +2514,9 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 4.184,
+        "score": 3.997,
         "firstSeen": "2026-12-21T23:59:47.708301+00:00",
         "kind": "article"
-      },
-      {
-        "id": "13fa851d56e8",
-        "category": "growth",
-        "lang": "en",
-        "title": "What does it take to keep AI in check? AI safety expert Melissa Rad gives us some tips in #TEDTalks",
-        "summary": "What does it take to keep AI in check? AI safety expert Melissa Rad shares how she stays up to date with policy and handles risk — plus her advice for anyone looking to enter this field.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.youtube.com/shorts/T_mWyOxGuYI",
-        "publishedAt": "2026-12-18T20:00:29+00:00",
-        "subtopics": [
-          "AI & smart tools",
-          "Personal finance"
-        ],
-        "sources": [
-          {
-            "name": "TED",
-            "url": "https://www.youtube.com/shorts/T_mWyOxGuYI",
-            "publishedAt": "2026-12-18T20:00:29+00:00",
-            "tier": 2
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 4.145,
-        "firstSeen": "2026-12-18T21:32:42.032628+00:00",
-        "kind": "video",
-        "video": {
-          "id": "T_mWyOxGuYI",
-          "thumbUrl": "https://i1.ytimg.com/vi/T_mWyOxGuYI/hqdefault.jpg",
-          "duration": null,
-          "watchUrl": "https://www.youtube.com/watch?v=T_mWyOxGuYI",
-          "channel": "TED"
-        }
       },
       {
         "id": "a025293cac87",
@@ -2391,7 +2544,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.987,
+        "score": 3.944,
         "firstSeen": "2026-12-17T21:45:04.010507+00:00",
         "kind": "video",
         "video": {
@@ -2401,35 +2554,6 @@
           "watchUrl": "https://www.youtube.com/watch?v=S8q97J0bN2U",
           "channel": "TED"
         }
-      },
-      {
-        "id": "7ffa6156e451",
-        "category": "growth",
-        "lang": "en",
-        "title": "Fetching and streaming user-provided URLs with safehttpx",
-        "summary": "Research: Fetching and streaming user-provided URLs with safehttpx Making user-initiated HTTP requests from inside a web application is a surprisingly gnarly problem. You need to consider attacks like Server-side request forgery , where an attacker uses your…",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://simonwillison.net/2026/Dec/21/safehttpx-evaluation/",
-        "publishedAt": "2026-12-21T04:55:00+00:00",
-        "subtopics": [
-          "AI & smart tools"
-        ],
-        "sources": [
-          {
-            "name": "Simon Willison",
-            "url": "https://simonwillison.net/2026/Dec/21/safehttpx-evaluation/",
-            "publishedAt": "2026-12-21T04:55:00+00:00",
-            "tier": 3
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 3.772,
-        "firstSeen": "2026-12-23T13:01:38.505925+00:00",
-        "kind": "article"
       },
       {
         "id": "9e281b9d6e93",
@@ -2456,7 +2580,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.742,
+        "score": 3.735,
         "firstSeen": "2026-12-16T16:39:13.939621+00:00",
         "kind": "video",
         "video": {
@@ -2492,7 +2616,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.729,
+        "score": 3.722,
         "firstSeen": "2026-12-16T01:51:45.315679+00:00",
         "kind": "video",
         "video": {
@@ -2528,7 +2652,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.722,
+        "score": 3.715,
         "firstSeen": "2026-12-16T01:51:45.315679+00:00",
         "kind": "video",
         "video": {
@@ -2540,40 +2664,33 @@
         }
       },
       {
-        "id": "5f9736f0c4a6",
+        "id": "7ffa6156e451",
         "category": "growth",
         "lang": "en",
-        "title": "Could This Ancient Greek Idea Make Us Better Citizens? | Scott Reich | TED",
-        "summary": "More than 2,000 years ago in ancient Athens, young citizens were required to complete \"ephebeia,\" a two-year civic service program that taught them the laws of the city and how to defend their democracy. Author and historian Scott Reich believes this…",
+        "title": "Fetching and streaming user-provided URLs with safehttpx",
+        "summary": "Research: Fetching and streaming user-provided URLs with safehttpx Making user-initiated HTTP requests from inside a web application is a surprisingly gnarly problem. You need to consider attacks like Server-side request forgery , where an attacker uses your…",
         "needsSummary": true,
         "readMore": null,
-        "url": "https://www.youtube.com/watch?v=-X4BIE1yTn8",
-        "publishedAt": "2026-12-14T16:00:12+00:00",
+        "url": "https://simonwillison.net/2026/Dec/21/safehttpx-evaluation/",
+        "publishedAt": "2026-12-21T04:55:00+00:00",
         "subtopics": [
-          "Communication"
+          "AI & smart tools"
         ],
         "sources": [
           {
-            "name": "TED",
-            "url": "https://www.youtube.com/watch?v=-X4BIE1yTn8",
-            "publishedAt": "2026-12-14T16:00:12+00:00",
-            "tier": 2
+            "name": "Simon Willison",
+            "url": "https://simonwillison.net/2026/Dec/21/safehttpx-evaluation/",
+            "publishedAt": "2026-12-21T04:55:00+00:00",
+            "tier": 3
           }
         ],
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.702,
-        "firstSeen": "2026-12-15T00:22:42.693536+00:00",
-        "kind": "video",
-        "video": {
-          "id": "-X4BIE1yTn8",
-          "thumbUrl": "https://i2.ytimg.com/vi/-X4BIE1yTn8/hqdefault.jpg",
-          "duration": null,
-          "watchUrl": "https://www.youtube.com/watch?v=-X4BIE1yTn8",
-          "channel": "TED"
-        }
+        "score": 3.63,
+        "firstSeen": "2026-12-23T13:01:38.505925+00:00",
+        "kind": "article"
       },
       {
         "id": "46f9660d7407",
@@ -2600,7 +2717,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.427,
+        "score": 3.42,
         "firstSeen": "2026-12-16T01:51:45.315679+00:00",
         "kind": "video",
         "video": {
@@ -2636,37 +2753,8 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.326,
+        "score": 3.234,
         "firstSeen": "2026-12-21T14:07:16.834929+00:00",
-        "kind": "article"
-      },
-      {
-        "id": "4f6bc478807e",
-        "category": "growth",
-        "lang": "en",
-        "title": "Quoting Maciej Cegłowski",
-        "summary": "There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely persuaded that AI was a transformative…",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
-        "publishedAt": "2026-12-19T21:53:24+00:00",
-        "subtopics": [
-          "AI & smart tools"
-        ],
-        "sources": [
-          {
-            "name": "Simon Willison",
-            "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
-            "publishedAt": "2026-12-19T21:53:24+00:00",
-            "tier": 3
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 3.301,
-        "firstSeen": "2026-12-20T11:34:37.207367+00:00",
         "kind": "article"
       },
       {
@@ -2694,7 +2782,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.237,
+        "score": 3.232,
         "firstSeen": "2026-12-05T00:35:25.315067+00:00",
         "kind": "video",
         "video": {
@@ -2730,7 +2818,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.231,
+        "score": 3.226,
         "firstSeen": "2026-12-05T00:35:25.315067+00:00",
         "kind": "video",
         "video": {
@@ -2740,6 +2828,35 @@
           "watchUrl": "https://www.youtube.com/watch?v=O2NZbIlHUB4",
           "channel": "Y Combinator"
         }
+      },
+      {
+        "id": "4f6bc478807e",
+        "category": "growth",
+        "lang": "en",
+        "title": "Quoting Maciej Cegłowski",
+        "summary": "There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely persuaded that AI was a transformative…",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
+        "publishedAt": "2026-12-19T21:53:24+00:00",
+        "subtopics": [
+          "AI & smart tools"
+        ],
+        "sources": [
+          {
+            "name": "Simon Willison",
+            "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
+            "publishedAt": "2026-12-19T21:53:24+00:00",
+            "tier": 3
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": false,
+        "score": 3.212,
+        "firstSeen": "2026-12-20T11:34:37.207367+00:00",
+        "kind": "article"
       },
       {
         "id": "e928bb520a50",
@@ -2766,7 +2883,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.071,
+        "score": 3.063,
         "firstSeen": "2026-12-22T13:25:17.026792+00:00",
         "kind": "article"
       },
@@ -2795,7 +2912,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 2.956,
+        "score": 2.906,
         "firstSeen": "2026-12-18T11:56:11.209873+00:00",
         "kind": "article"
       },
@@ -2824,7 +2941,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 2.95,
+        "score": 2.9,
         "firstSeen": "2026-12-18T11:56:11.209873+00:00",
         "kind": "article"
       },
@@ -2854,7 +2971,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 2.908,
+        "score": 2.862,
         "firstSeen": "2026-12-18T11:56:11.209873+00:00",
         "kind": "article"
       },
@@ -2883,95 +3000,8 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 2.896,
+        "score": 2.852,
         "firstSeen": "2026-12-18T11:56:11.209873+00:00",
-        "kind": "article"
-      },
-      {
-        "id": "ac968c903ccd",
-        "category": "growth",
-        "lang": "en",
-        "title": "datasette-enrichments-re2 0.2a0",
-        "summary": "Release: datasette-enrichments-re2 0.2a0 Enrichment plugin for running regular expression transformations against data stored in SQLite, using Google's re2 library. This version adds hints for Datasette Agent (see recent video ), a preview of the expected…",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2/",
-        "publishedAt": "2026-12-17T01:02:01+00:00",
-        "subtopics": [
-          "AI & smart tools"
-        ],
-        "sources": [
-          {
-            "name": "Simon Willison",
-            "url": "https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2/",
-            "publishedAt": "2026-12-17T01:02:01+00:00",
-            "tier": 3
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 2.788,
-        "firstSeen": "2026-12-17T21:45:04.010507+00:00",
-        "kind": "article"
-      },
-      {
-        "id": "4355db63ce5c",
-        "category": "growth",
-        "lang": "en",
-        "title": "datasette-enrichments 0.7a0",
-        "summary": "Release: datasette-enrichments 0.7a0 Datasette Enrichments provides a platform for enriching tables in Datasette - by performing actions that work against every row in a table or filtered table, such as geocoding. This new release of the base plugin upgrades…",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
-        "publishedAt": "2026-12-16T22:37:40+00:00",
-        "subtopics": [
-          "AI & smart tools"
-        ],
-        "sources": [
-          {
-            "name": "Simon Willison",
-            "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
-            "publishedAt": "2026-12-16T22:37:40+00:00",
-            "tier": 3
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 2.778,
-        "firstSeen": "2026-12-17T21:45:04.010507+00:00",
-        "kind": "article"
-      },
-      {
-        "id": "a4d92262a4cb",
-        "category": "growth",
-        "lang": "en",
-        "title": "xkcd 3338: Internet Friends",
-        "summary": "xkcd 3338: Internet Friends Today's xkcd is beautiful, and worth spending some time with (it's a long one). Via Lobste.rs Tags: internet-history , xkcd , ai , generative-ai , llms",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/",
-        "publishedAt": "2026-12-16T22:17:40+00:00",
-        "subtopics": [
-          "AI & smart tools"
-        ],
-        "sources": [
-          {
-            "name": "Simon Willison",
-            "url": "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/",
-            "publishedAt": "2026-12-16T22:17:40+00:00",
-            "tier": 3
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 2.776,
-        "firstSeen": "2026-12-16T23:43:43.841446+00:00",
         "kind": "article"
       },
       {
@@ -3001,8 +3031,66 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 2.773,
+        "score": 2.766,
         "firstSeen": "2026-12-22T14:45:07.189205+00:00",
+        "kind": "article"
+      },
+      {
+        "id": "ac968c903ccd",
+        "category": "growth",
+        "lang": "en",
+        "title": "datasette-enrichments-re2 0.2a0",
+        "summary": "Release: datasette-enrichments-re2 0.2a0 Enrichment plugin for running regular expression transformations against data stored in SQLite, using Google's re2 library. This version adds hints for Datasette Agent (see recent video ), a preview of the expected…",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2/",
+        "publishedAt": "2026-12-17T01:02:01+00:00",
+        "subtopics": [
+          "AI & smart tools"
+        ],
+        "sources": [
+          {
+            "name": "Simon Willison",
+            "url": "https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2/",
+            "publishedAt": "2026-12-17T01:02:01+00:00",
+            "tier": 3
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": false,
+        "score": 2.756,
+        "firstSeen": "2026-12-17T21:45:04.010507+00:00",
+        "kind": "article"
+      },
+      {
+        "id": "4355db63ce5c",
+        "category": "growth",
+        "lang": "en",
+        "title": "datasette-enrichments 0.7a0",
+        "summary": "Release: datasette-enrichments 0.7a0 Datasette Enrichments provides a platform for enriching tables in Datasette - by performing actions that work against every row in a table or filtered table, such as geocoding. This new release of the base plugin upgrades…",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
+        "publishedAt": "2026-12-16T22:37:40+00:00",
+        "subtopics": [
+          "AI & smart tools"
+        ],
+        "sources": [
+          {
+            "name": "Simon Willison",
+            "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
+            "publishedAt": "2026-12-16T22:37:40+00:00",
+            "tier": 3
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": false,
+        "score": 2.747,
+        "firstSeen": "2026-12-17T21:45:04.010507+00:00",
         "kind": "article"
       }
     ]
@@ -3142,9 +3230,9 @@
     },
     {
       "id": "behavioral-scientist",
-      "ok": true,
-      "items": 10,
-      "error": null
+      "ok": false,
+      "items": 0,
+      "error": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "id": "onefutureuseful",
@@ -3184,9 +3272,9 @@
     }
   ],
   "filteredOut": {
-    "football": 68,
-    "news": 65,
-    "medical": 16,
+    "football": 65,
+    "news": 67,
+    "medical": 13,
     "growth": 42
   }
 }
