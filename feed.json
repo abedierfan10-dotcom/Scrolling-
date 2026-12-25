@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T23:19:32.792092+00:00",
+  "generatedAt": "2026-12-25T12:59:29.396544+00:00",
   "windowsDays": {
     "football": 3,
     "news": 7,
@@ -35,7 +35,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 12.768,
+        "score": 12.1,
         "firstSeen": "2026-12-24T13:10:31.255121+00:00"
       },
       {
@@ -64,7 +64,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 12.762,
+        "score": 12.096,
         "firstSeen": "2026-12-23T13:01:38.505925+00:00"
       },
       {
@@ -94,7 +94,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 12.759,
+        "score": 12.095,
         "firstSeen": "2026-12-24T13:10:31.255121+00:00"
       },
       {
@@ -124,7 +124,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 9.674,
+        "score": 8.664,
         "firstSeen": "2026-12-24T22:27:35.464851+00:00",
         "transfer": "RUMOUR"
       },
@@ -154,7 +154,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 7.494,
+        "score": 6.552,
         "firstSeen": "2026-12-24T22:27:35.464851+00:00",
         "transfer": "REPORTED"
       },
@@ -184,7 +184,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 7.327,
+        "score": 6.448,
         "firstSeen": "2026-12-24T22:27:35.464851+00:00"
       },
       {
@@ -213,8 +213,37 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.889,
+        "score": 6.175,
         "firstSeen": "2026-12-24T13:10:31.255121+00:00"
+      },
+      {
+        "id": "1d587d16f9ab",
+        "category": "football",
+        "lang": "en",
+        "title": "‘That’s why we’re everyone’s second team’: Premier League fans assess the season so far",
+        "summary": "The Guardian’s fans’ network on 2026-27 at the halfway stage: best games, worst setbacks, and their January window wish lists Story so far Absolutely delighted to have a six-point cushion at the top – even if it’s largely by default, thanks to rivals…",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.theguardian.com/football/2026/dec/25/thats-why-were-everyones-second-team-premier-league-fans-assess-the-season-so-far",
+        "publishedAt": "2026-12-25T08:00:48+00:00",
+        "subtopics": [
+          "Premier League",
+          "Results"
+        ],
+        "sources": [
+          {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/football/2026/dec/25/thats-why-were-everyones-second-team-premier-league-fans-assess-the-season-so-far",
+            "publishedAt": "2026-12-25T08:00:48+00:00",
+            "tier": 2
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": true,
+        "score": 6.024,
+        "firstSeen": "2026-12-25T12:59:29.396544+00:00"
       },
       {
         "id": "9dd9dd18c630",
@@ -242,38 +271,8 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.887,
+        "score": 5.552,
         "firstSeen": "2026-12-23T13:01:38.505925+00:00"
-      },
-      {
-        "id": "c6e2e12907bb",
-        "category": "football",
-        "lang": "en",
-        "title": "‘I don’t see it rewinding’: ex-Fifa exec James Johnson on mega World Cups and soccer’s North American future",
-        "summary": "The Canadian Premier League commissioner and former Football Australia CEO sees the success of the 2026 World Cup as proof the sport has a new epicenter North America is now the epicenter of global soccer and the era of the co-hosted mega World Cup is here…",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.theguardian.com/football/2026/dec/22/james-johnson-canada-soccer-interview-world-cups",
-        "publishedAt": "2026-12-22T10:00:50+00:00",
-        "subtopics": [
-          "World Cup",
-          "Premier League",
-          "Results"
-        ],
-        "sources": [
-          {
-            "name": "The Guardian",
-            "url": "https://www.theguardian.com/football/2026/dec/22/james-johnson-canada-soccer-interview-world-cups",
-            "publishedAt": "2026-12-22T10:00:50+00:00",
-            "tier": 2
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 5.357,
-        "firstSeen": "2026-12-22T13:25:17.026792+00:00"
       },
       {
         "id": "57b809b3c9bb",
@@ -301,37 +300,8 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.166,
+        "score": 4.347,
         "firstSeen": "2026-12-24T14:35:18.633211+00:00"
-      },
-      {
-        "id": "d908859e65bd",
-        "category": "football",
-        "lang": "en",
-        "title": "'Resilient' and 'cool' - Emery praises Villa spirit after Chelsea win",
-        "summary": "Premier League: Chelsea 0-2 Aston Villa - Unai Emery interview",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.bbc.co.uk/sport/football/videos/c8n55r5nv70zo?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-21T23:30:04+00:00",
-        "subtopics": [
-          "Premier League",
-          "Results"
-        ],
-        "sources": [
-          {
-            "name": "BBC Sport",
-            "url": "https://www.bbc.co.uk/sport/football/videos/c8n55r5nv70zo?at_medium=RSS&at_campaign=rss",
-            "publishedAt": "2026-12-21T23:30:04+00:00",
-            "tier": 2
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 3.748,
-        "firstSeen": "2026-12-21T23:59:47.708301+00:00"
       },
       {
         "id": "817f3cc41d3a",
@@ -359,7 +329,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.488,
+        "score": 3.303,
         "firstSeen": "2026-12-22T22:42:40.036642+00:00"
       },
       {
@@ -388,13 +358,77 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.411,
+        "score": 3.067,
         "firstSeen": "2026-12-23T14:35:18.762031+00:00"
       }
     ],
     "news": [
       {
-        "id": "1d64cfacf525",
+        "id": "c2b0277ff939",
+        "category": "news",
+        "lang": "de",
+        "title": "Schwarz-rote Bilanz für 2026: Gesundheit, Pflege, Rente - was ist geschafft, was nicht?",
+        "summary": "Trotz häufiger Meinungsverschiedenheiten und mühsamer Kompromisse: Die schwarz-rote Koalition hat 2026 auch vieles auf den Weg gebracht. Wo kam die Bundesregierung voran - und welche Brocken stehen noch bevor?",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.tagesschau.de/inland/innenpolitik/schwarz-rot-reformen-bilanz-100.html",
+        "publishedAt": "2026-12-25T08:23:47+00:00",
+        "subtopics": [
+          "Germany",
+          "Government"
+        ],
+        "sources": [
+          {
+            "name": "Tagesschau",
+            "url": "https://www.tagesschau.de/inland/innenpolitik/schwarz-rot-reformen-bilanz-100.html",
+            "publishedAt": "2026-12-25T08:23:47+00:00",
+            "tier": 1
+          },
+          {
+            "name": "Tagesschau",
+            "url": "https://www.tagesschau.de/inland/innenpolitik/schwarz-rot-reformen-bilanz-100.html",
+            "publishedAt": "2026-12-25T08:23:47+00:00",
+            "tier": 1
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": true,
+        "score": 7.802,
+        "firstSeen": "2026-12-25T12:59:29.396544+00:00"
+      },
+      {
+        "id": "50a39a96df94",
+        "category": "news",
+        "lang": "de",
+        "title": "Abstieg mit St. Pauli und Neubeginn in Wolfsburg: Hauke Wahls emotionales Fußball-Jahr",
+        "summary": "Für den Verteidiger war der FC St. Pauli mehr als ein Arbeitgeber.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.ndr.de/sport/fussball/zwischen-traenen-und-neubeginn-hauke-wahls-emotionales-fussball-jahr,wahl-666.html",
+        "publishedAt": "2026-12-25T08:09:45+00:00",
+        "subtopics": [
+          "Hamburg",
+          "Elections"
+        ],
+        "sources": [
+          {
+            "name": "NDR",
+            "url": "https://www.ndr.de/sport/fussball/zwischen-traenen-und-neubeginn-hauke-wahls-emotionales-fussball-jahr,wahl-666.html",
+            "publishedAt": "2026-12-25T08:09:45+00:00",
+            "tier": 1
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": true,
+        "score": 7.392,
+        "firstSeen": "2026-12-25T12:59:29.396544+00:00"
+      },
+      {
+        "id": "c05cd8c3e560",
         "category": "news",
         "lang": "de",
         "title": "Wirtschaft vor acht vom 23.12.2026",
@@ -413,20 +447,14 @@
             "url": "https://www.tagesschau.de/video/video-1706374.html",
             "publishedAt": "2026-12-23T19:39:24+00:00",
             "tier": 1
-          },
-          {
-            "name": "Tagesschau",
-            "url": "https://www.tagesschau.de/multimedia/sendung/tagesschau24/boerselive/video-1703448.html",
-            "publishedAt": "2026-12-18T09:08:15+00:00",
-            "tier": 1
           }
         ],
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
-        "isNew": false,
-        "score": 6.987,
-        "firstSeen": "2026-12-18T11:56:11.209873+00:00"
+        "isNew": true,
+        "score": 6.622,
+        "firstSeen": "2026-12-25T12:59:29.396544+00:00"
       },
       {
         "id": "e327be5fe4a6",
@@ -455,37 +483,8 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.951,
+        "score": 6.592,
         "firstSeen": "2026-12-23T13:01:38.505925+00:00"
-      },
-      {
-        "id": "17593ecc65b7",
-        "category": "news",
-        "lang": "de",
-        "title": "So war Weihnachten in Hamburg in den 60er-Jahren",
-        "summary": "In den Hamburger Warenhäusern war es voll, die Post hatte gut zu tun. Und zur Familie ging es noch mit der Dampflok.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.ndr.de/geschichte/chronologie/modelleisenbahnen-und-engel-weihnachten-in-60ern,weihnachtendamals-100.html",
-        "publishedAt": "2026-12-24T04:00:00+00:00",
-        "subtopics": [
-          "Hamburg",
-          "Conflict"
-        ],
-        "sources": [
-          {
-            "name": "NDR",
-            "url": "https://www.ndr.de/geschichte/chronologie/modelleisenbahnen-und-engel-weihnachten-in-60ern,weihnachtendamals-100.html",
-            "publishedAt": "2026-12-24T04:00:00+00:00",
-            "tier": 1
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 6.85,
-        "firstSeen": "2026-12-24T13:10:31.255121+00:00"
       },
       {
         "id": "618588ddff7b",
@@ -513,8 +512,37 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.835,
+        "score": 6.497,
         "firstSeen": "2026-12-23T14:35:18.762031+00:00"
+      },
+      {
+        "id": "17593ecc65b7",
+        "category": "news",
+        "lang": "de",
+        "title": "So war Weihnachten in Hamburg in den 60er-Jahren",
+        "summary": "In den Hamburger Warenhäusern war es voll, die Post hatte gut zu tun. Und zur Familie ging es noch mit der Dampflok.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.ndr.de/geschichte/chronologie/modelleisenbahnen-und-engel-weihnachten-in-60ern,weihnachtendamals-100.html",
+        "publishedAt": "2026-12-24T04:00:00+00:00",
+        "subtopics": [
+          "Hamburg",
+          "Conflict"
+        ],
+        "sources": [
+          {
+            "name": "NDR",
+            "url": "https://www.ndr.de/geschichte/chronologie/modelleisenbahnen-und-engel-weihnachten-in-60ern,weihnachtendamals-100.html",
+            "publishedAt": "2026-12-24T04:00:00+00:00",
+            "tier": 1
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": false,
+        "score": 6.436,
+        "firstSeen": "2026-12-24T13:10:31.255121+00:00"
       },
       {
         "id": "811f18b3bc1e",
@@ -542,7 +570,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.693,
+        "score": 6.382,
         "firstSeen": "2026-12-23T13:01:38.505925+00:00"
       },
       {
@@ -577,7 +605,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.616,
+        "score": 6.319,
         "firstSeen": "2026-12-23T13:01:38.505925+00:00"
       },
       {
@@ -612,7 +640,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.355,
+        "score": 6.106,
         "firstSeen": "2026-12-22T22:42:40.036642+00:00"
       },
       {
@@ -647,7 +675,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.33,
+        "score": 6.085,
         "firstSeen": "2026-12-22T22:42:40.036642+00:00"
       },
       {
@@ -682,7 +710,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.309,
+        "score": 6.068,
         "firstSeen": "2026-12-22T22:42:40.036642+00:00"
       },
       {
@@ -712,7 +740,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.266,
+        "score": 6.033,
         "firstSeen": "2026-12-22T22:42:40.036642+00:00"
       },
       {
@@ -747,7 +775,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.191,
+        "score": 5.972,
         "firstSeen": "2026-12-22T13:25:17.026792+00:00"
       },
       {
@@ -776,37 +804,8 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.174,
+        "score": 5.958,
         "firstSeen": "2026-12-22T13:25:17.026792+00:00"
-      },
-      {
-        "id": "c254a60be5d3",
-        "category": "news",
-        "lang": "de",
-        "title": "Gemeinsames Festmahl gegen die Einsamkeit im Alter",
-        "summary": "Ein Weihnachtsfest in Hamburg bringt Seniorinnen und Senioren zusammen. Mit festlichem Essen, Musik und Geschenken soll ein Zeichen gegen Einsamkeit und Altersarmut gesetzt werden.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.tagesschau.de/inland/gesellschaft/weihnachten-einsamkeit-festmahl-senioren-100.html",
-        "publishedAt": "2026-12-24T09:24:41+00:00",
-        "subtopics": [
-          "Hamburg",
-          "Law & Policy"
-        ],
-        "sources": [
-          {
-            "name": "Tagesschau",
-            "url": "https://www.tagesschau.de/inland/gesellschaft/weihnachten-einsamkeit-festmahl-senioren-100.html",
-            "publishedAt": "2026-12-24T09:24:41+00:00",
-            "tier": 1
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 6.039,
-        "firstSeen": "2026-12-24T13:10:31.255121+00:00"
       },
       {
         "id": "ca20d6cf6375",
@@ -841,7 +840,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.906,
+        "score": 5.74,
         "firstSeen": "2026-12-21T16:30:52.954238+00:00"
       },
       {
@@ -870,7 +869,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.891,
+        "score": 5.727,
         "firstSeen": "2026-12-21T14:07:16.834929+00:00"
       },
       {
@@ -899,7 +898,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.799,
+        "score": 5.652,
         "firstSeen": "2026-12-21T14:07:16.834929+00:00"
       },
       {
@@ -934,8 +933,72 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.763,
+        "score": 5.623,
         "firstSeen": "2026-12-21T14:07:16.834929+00:00"
+      },
+      {
+        "id": "c254a60be5d3",
+        "category": "news",
+        "lang": "de",
+        "title": "Gemeinsames Festmahl gegen die Einsamkeit im Alter",
+        "summary": "Ein Weihnachtsfest in Hamburg bringt Seniorinnen und Senioren zusammen. Mit festlichem Essen, Musik und Geschenken soll ein Zeichen gegen Einsamkeit und Altersarmut gesetzt werden.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.tagesschau.de/inland/gesellschaft/weihnachten-einsamkeit-festmahl-senioren-100.html",
+        "publishedAt": "2026-12-24T09:24:41+00:00",
+        "subtopics": [
+          "Hamburg",
+          "Law & Policy"
+        ],
+        "sources": [
+          {
+            "name": "Tagesschau",
+            "url": "https://www.tagesschau.de/inland/gesellschaft/weihnachten-einsamkeit-festmahl-senioren-100.html",
+            "publishedAt": "2026-12-24T09:24:41+00:00",
+            "tier": 1
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": false,
+        "score": 5.59,
+        "firstSeen": "2026-12-24T13:10:31.255121+00:00"
+      },
+      {
+        "id": "66f3cb14fc8c",
+        "category": "news",
+        "lang": "de",
+        "title": "Özdemir drängt auf Kooperation für Arbeitsgruppe zu AfD-Verbotsverfahren",
+        "summary": "Seit der Bundesrat für eine Arbeitsgruppe zur Prüfung eines AfD-Verbotsverfahrens gestimmt hat, bremst Innenminister Dobrindt. Ministerpräsident Özdemir hält den Konflikt für lösbar.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-debatte-100.html",
+        "publishedAt": "2026-12-20T11:36:08+00:00",
+        "subtopics": [
+          "Germany",
+          "Government"
+        ],
+        "sources": [
+          {
+            "name": "Tagesschau",
+            "url": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-debatte-100.html",
+            "publishedAt": "2026-12-20T11:36:08+00:00",
+            "tier": 1
+          },
+          {
+            "name": "Tagesschau",
+            "url": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-debatte-100.html",
+            "publishedAt": "2026-12-20T11:36:08+00:00",
+            "tier": 1
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": false,
+        "score": 5.493,
+        "firstSeen": "2026-12-20T11:34:37.207367+00:00"
       },
       {
         "id": "714bd361dd63",
@@ -970,43 +1033,8 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.661,
+        "score": 5.355,
         "firstSeen": "2026-12-23T13:01:38.505925+00:00"
-      },
-      {
-        "id": "66f3cb14fc8c",
-        "category": "news",
-        "lang": "de",
-        "title": "Özdemir drängt auf Kooperation für Arbeitsgruppe zu AfD-Verbotsverfahren",
-        "summary": "Seit der Bundesrat für eine Arbeitsgruppe zur Prüfung eines AfD-Verbotsverfahrens gestimmt hat, bremst Innenminister Dobrindt. Ministerpräsident Özdemir hält den Konflikt für lösbar.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-debatte-100.html",
-        "publishedAt": "2026-12-20T11:36:08+00:00",
-        "subtopics": [
-          "Germany",
-          "Government"
-        ],
-        "sources": [
-          {
-            "name": "Tagesschau",
-            "url": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-debatte-100.html",
-            "publishedAt": "2026-12-20T11:36:08+00:00",
-            "tier": 1
-          },
-          {
-            "name": "Tagesschau",
-            "url": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-debatte-100.html",
-            "publishedAt": "2026-12-20T11:36:08+00:00",
-            "tier": 1
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 5.604,
-        "firstSeen": "2026-12-20T11:34:37.207367+00:00"
       },
       {
         "id": "8e90a88689c1",
@@ -1034,43 +1062,8 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.412,
+        "score": 5.336,
         "firstSeen": "2026-12-19T11:26:35.730821+00:00"
-      },
-      {
-        "id": "1188172f024c",
-        "category": "news",
-        "lang": "de",
-        "title": "Kosten für Pflege: Kommunen müssen weiter einspringen",
-        "summary": "2020 beschloss der Bund ein Gesetz, das Angehörige von Pflegebedürftigen finanziell entlastet. Die Kosten tragen die Kommunen.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.tagesschau.de/inland/innenpolitik/bundesverfassungsgericht-elternunterhalt-100.html",
-        "publishedAt": "2026-12-22T18:54:11+00:00",
-        "subtopics": [
-          "Germany",
-          "Law & Policy"
-        ],
-        "sources": [
-          {
-            "name": "Tagesschau",
-            "url": "https://www.tagesschau.de/inland/innenpolitik/bundesverfassungsgericht-elternunterhalt-100.html",
-            "publishedAt": "2026-12-22T18:54:11+00:00",
-            "tier": 1
-          },
-          {
-            "name": "Tagesschau",
-            "url": "https://www.tagesschau.de/inland/innenpolitik/bundesverfassungsgericht-elternunterhalt-100.html",
-            "publishedAt": "2026-12-22T18:54:11+00:00",
-            "tier": 1
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 5.375,
-        "firstSeen": "2026-12-22T22:42:40.036642+00:00"
       },
       {
         "id": "4ad734bc0662",
@@ -1104,7 +1097,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.329,
+        "score": 5.269,
         "firstSeen": "2026-12-18T21:32:42.032628+00:00"
       },
       {
@@ -1139,7 +1132,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.325,
+        "score": 5.265,
         "firstSeen": "2026-12-18T21:32:42.032628+00:00"
       },
       {
@@ -1168,37 +1161,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.316,
-        "firstSeen": "2026-12-18T21:32:42.032628+00:00"
-      },
-      {
-        "id": "34138b77b749",
-        "category": "news",
-        "lang": "de",
-        "title": "Ex-Kanzler Schröder lässt Position bei russischer Supermarktkette Hyperglobus ruhen",
-        "summary": "Erst vor zwei Monaten hatte er die Position im Aufsichtsrat der russischen Supermarktkette Hyperglobus angetreten - jetzt zieht Altkanzler Schröder sich wieder zurück. Grund sind neue EU-Sanktionen gegen Russland.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.tagesschau.de/inland/gerhard-schroeder-hyperglobus-100.html",
-        "publishedAt": "2026-12-18T14:30:40+00:00",
-        "subtopics": [
-          "EU",
-          "Germany",
-          "Government"
-        ],
-        "sources": [
-          {
-            "name": "Tagesschau",
-            "url": "https://www.tagesschau.de/inland/gerhard-schroeder-hyperglobus-100.html",
-            "publishedAt": "2026-12-18T14:30:40+00:00",
-            "tier": 1
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 5.309,
+        "score": 5.257,
         "firstSeen": "2026-12-18T21:32:42.032628+00:00"
       },
       {
@@ -1228,28 +1191,34 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.303,
+        "score": 5.247,
         "firstSeen": "2026-12-18T13:33:37.933484+00:00"
       },
       {
-        "id": "16d6fe8f5eec",
+        "id": "1188172f024c",
         "category": "news",
         "lang": "de",
-        "title": "Nach Zugeständnissen der Regierung: Bundesrat beschließt Spritpreisdeckel",
-        "summary": "Der Bundesrat hat dem Spritpreisdeckel zum neuen Jahr zugestimmt. Zuvor hatte die Bundesregierung den Ländern noch Zugeständnisse gemacht und damit einen Vermittlungsausschuss verhindert.",
+        "title": "Kosten für Pflege: Kommunen müssen weiter einspringen",
+        "summary": "2020 beschloss der Bund ein Gesetz, das Angehörige von Pflegebedürftigen finanziell entlastet. Die Kosten tragen die Kommunen.",
         "needsSummary": true,
         "readMore": null,
-        "url": "https://www.tagesschau.de/inland/innenpolitik/bundesrat-spritpreisdeckel-zustimmung-100.html",
-        "publishedAt": "2026-12-18T10:23:08+00:00",
+        "url": "https://www.tagesschau.de/inland/innenpolitik/bundesverfassungsgericht-elternunterhalt-100.html",
+        "publishedAt": "2026-12-22T18:54:11+00:00",
         "subtopics": [
           "Germany",
-          "Government"
+          "Law & Policy"
         ],
         "sources": [
           {
             "name": "Tagesschau",
-            "url": "https://www.tagesschau.de/inland/innenpolitik/bundesrat-spritpreisdeckel-zustimmung-100.html",
-            "publishedAt": "2026-12-18T10:23:08+00:00",
+            "url": "https://www.tagesschau.de/inland/innenpolitik/bundesverfassungsgericht-elternunterhalt-100.html",
+            "publishedAt": "2026-12-22T18:54:11+00:00",
+            "tier": 1
+          },
+          {
+            "name": "Tagesschau",
+            "url": "https://www.tagesschau.de/inland/innenpolitik/bundesverfassungsgericht-elternunterhalt-100.html",
+            "publishedAt": "2026-12-22T18:54:11+00:00",
             "tier": 1
           }
         ],
@@ -1257,8 +1226,8 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.29,
-        "firstSeen": "2026-12-18T11:56:11.209873+00:00"
+        "score": 5.122,
+        "firstSeen": "2026-12-22T22:42:40.036642+00:00"
       },
       {
         "id": "1bb8785a3c4f",
@@ -1292,7 +1261,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 4.95,
+        "score": 4.886,
         "firstSeen": "2026-12-19T11:26:35.730821+00:00"
       },
       {
@@ -1321,7 +1290,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 4.927,
+        "score": 4.554,
         "firstSeen": "2026-12-24T13:10:31.255121+00:00"
       },
       {
@@ -1356,7 +1325,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 4.318,
+        "score": 4.26,
         "firstSeen": "2026-12-18T21:32:42.032628+00:00"
       },
       {
@@ -1379,19 +1348,13 @@
             "url": "https://www.tagesschau.de/inland/innenpolitik/bundestag-aenderung-wehrpflichtgesetz-100.html",
             "publishedAt": "2026-12-18T14:05:26+00:00",
             "tier": 1
-          },
-          {
-            "name": "Tagesschau",
-            "url": "https://www.tagesschau.de/inland/innenpolitik/bundestag-aenderung-wehrpflichtgesetz-100.html",
-            "publishedAt": "2026-12-18T14:05:26+00:00",
-            "tier": 1
           }
         ],
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 4.307,
+        "score": 4.25,
         "firstSeen": "2026-12-18T21:32:42.032628+00:00"
       }
     ],
@@ -1424,7 +1387,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 12.705,
+        "score": 12.672,
         "firstSeen": "2026-12-10T21:54:52.617841+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": true,
@@ -1459,7 +1422,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 9.861,
+        "score": 9.785,
         "firstSeen": "2026-12-17T13:55:53.308155+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": true
@@ -1491,7 +1454,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 7.57,
+        "score": 7.447,
         "firstSeen": "2026-12-21T23:59:47.708301+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": false
@@ -1521,7 +1484,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.806,
+        "score": 6.668,
         "firstSeen": "2026-12-22T13:25:17.026792+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": false
@@ -1553,7 +1516,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.731,
+        "score": 6.663,
         "firstSeen": "2026-12-16T16:39:13.939621+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": false
@@ -1583,7 +1546,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.57,
+        "score": 6.447,
         "firstSeen": "2026-12-21T23:59:47.708301+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": false
@@ -1615,7 +1578,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.269,
+        "score": 6.231,
         "firstSeen": "2026-11-06T14:44:19.438149+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": false
@@ -1647,7 +1610,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.205,
+        "score": 6.172,
         "firstSeen": "2026-12-10T21:54:52.617841+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": false
@@ -1677,8 +1640,39 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.731,
+        "score": 5.663,
         "firstSeen": "2026-12-16T16:39:13.939621+00:00",
+        "evidence": "peer_reviewed",
+        "matridermRelevant": false
+      },
+      {
+        "id": "f6cee5202ba7",
+        "category": "medical",
+        "lang": "en",
+        "title": "Standard of Care vs Suprathel® in Pediatric Burn Patients",
+        "summary": "The goal of this clinical trial was to learn if Suprathel works to treat second-degree burns on the face in children younger than 15 years old. A second-degree burn damages the top layer of skin and part of the layer below it.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://clinicaltrials.gov/study/NCT07983196",
+        "publishedAt": "2026-12-09T00:00:00+00:00",
+        "subtopics": [
+          "Burns",
+          "Clinical study"
+        ],
+        "sources": [
+          {
+            "name": "ClinicalTrials.gov",
+            "url": "https://clinicaltrials.gov/study/NCT07983196",
+            "publishedAt": "2026-12-09T00:00:00+00:00",
+            "tier": 2
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": false,
+        "score": 4.819,
+        "firstSeen": "2026-12-09T19:54:29.833271+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": false
       },
@@ -1708,29 +1702,58 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 4.862,
+        "score": 4.694,
         "firstSeen": "2026-12-23T22:31:29.454142+00:00",
         "evidence": "trade_press",
         "matridermRelevant": false
       },
       {
-        "id": "f6cee5202ba7",
+        "id": "33a275869975",
         "category": "medical",
         "lang": "en",
-        "title": "Standard of Care vs Suprathel® in Pediatric Burn Patients",
-        "summary": "The goal of this clinical trial was to learn if Suprathel works to treat second-degree burns on the face in children younger than 15 years old. A second-degree burn damages the top layer of skin and part of the layer below it.",
+        "title": "GE HealthCare names CEO of MR and women’s health",
+        "summary": "Jyoti Gera started the new role this week after leading the company’s cardiovascular and interventional solutions business.",
         "needsSummary": true,
         "readMore": null,
-        "url": "https://clinicaltrials.gov/study/NCT07983196",
+        "url": "https://www.medtechdive.com/news/ge-healthcare-names-ceo-of-mr-and-womens-health/886306/",
+        "publishedAt": "2026-12-18T16:04:32+00:00",
+        "subtopics": [
+          "Cardiovascular"
+        ],
+        "sources": [
+          {
+            "name": "MedTech Dive",
+            "url": "https://www.medtechdive.com/news/ge-healthcare-names-ceo-of-mr-and-womens-health/886306/",
+            "publishedAt": "2026-12-18T16:04:32+00:00",
+            "tier": 5
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": false,
+        "score": 3.824,
+        "firstSeen": "2026-12-18T21:32:42.032628+00:00",
+        "evidence": "trade_press",
+        "matridermRelevant": false
+      },
+      {
+        "id": "a879b00ac985",
+        "category": "medical",
+        "lang": "en",
+        "title": "Vestibular Implantation in Older Adults",
+        "summary": "Although cochlear implants can restore hearing to individuals who have lost cochlear hair cell function, there is no widely available, adequately effective treatment for individuals suffering chronic imbalance, postural instability and unsteady vision due to…",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://clinicaltrials.gov/study/NCT05676944",
         "publishedAt": "2026-12-09T00:00:00+00:00",
         "subtopics": [
-          "Burns",
-          "Clinical study"
+          "Orthopaedics"
         ],
         "sources": [
           {
             "name": "ClinicalTrials.gov",
-            "url": "https://clinicaltrials.gov/study/NCT07983196",
+            "url": "https://clinicaltrials.gov/study/NCT05676944",
             "publishedAt": "2026-12-09T00:00:00+00:00",
             "tier": 2
           }
@@ -1739,7 +1762,37 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 4.848,
+        "score": 2.919,
+        "firstSeen": "2026-12-09T19:54:29.833271+00:00",
+        "evidence": "peer_reviewed",
+        "matridermRelevant": false
+      },
+      {
+        "id": "f2628ad19da7",
+        "category": "medical",
+        "lang": "en",
+        "title": "Vestibular Implantation to Treat Adult-Onset Bilateral Vestibular Hypofunction",
+        "summary": "Although cochlear implants can restore hearing to individuals who have lost cochlear hair cell function, there is no widely available, adequately effective treatment for individuals suffering chronic imbalance, postural instability and unsteady vision due to…",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://clinicaltrials.gov/study/NCT05674786",
+        "publishedAt": "2026-12-09T00:00:00+00:00",
+        "subtopics": [
+          "Orthopaedics"
+        ],
+        "sources": [
+          {
+            "name": "ClinicalTrials.gov",
+            "url": "https://clinicaltrials.gov/study/NCT05674786",
+            "publishedAt": "2026-12-09T00:00:00+00:00",
+            "tier": 2
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": false,
+        "score": 2.919,
         "firstSeen": "2026-12-09T19:54:29.833271+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": false
@@ -1777,69 +1830,9 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 2.948,
+        "score": 2.781,
         "firstSeen": "2026-12-23T22:31:29.454142+00:00",
         "evidence": "trade_press",
-        "matridermRelevant": false
-      },
-      {
-        "id": "a879b00ac985",
-        "category": "medical",
-        "lang": "en",
-        "title": "Vestibular Implantation in Older Adults",
-        "summary": "Although cochlear implants can restore hearing to individuals who have lost cochlear hair cell function, there is no widely available, adequately effective treatment for individuals suffering chronic imbalance, postural instability and unsteady vision due to…",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://clinicaltrials.gov/study/NCT05676944",
-        "publishedAt": "2026-12-09T00:00:00+00:00",
-        "subtopics": [
-          "Orthopaedics"
-        ],
-        "sources": [
-          {
-            "name": "ClinicalTrials.gov",
-            "url": "https://clinicaltrials.gov/study/NCT05676944",
-            "publishedAt": "2026-12-09T00:00:00+00:00",
-            "tier": 2
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 2.948,
-        "firstSeen": "2026-12-09T19:54:29.833271+00:00",
-        "evidence": "peer_reviewed",
-        "matridermRelevant": false
-      },
-      {
-        "id": "f2628ad19da7",
-        "category": "medical",
-        "lang": "en",
-        "title": "Vestibular Implantation to Treat Adult-Onset Bilateral Vestibular Hypofunction",
-        "summary": "Although cochlear implants can restore hearing to individuals who have lost cochlear hair cell function, there is no widely available, adequately effective treatment for individuals suffering chronic imbalance, postural instability and unsteady vision due to…",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://clinicaltrials.gov/study/NCT05674786",
-        "publishedAt": "2026-12-09T00:00:00+00:00",
-        "subtopics": [
-          "Orthopaedics"
-        ],
-        "sources": [
-          {
-            "name": "ClinicalTrials.gov",
-            "url": "https://clinicaltrials.gov/study/NCT05674786",
-            "publishedAt": "2026-12-09T00:00:00+00:00",
-            "tier": 2
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 2.948,
-        "firstSeen": "2026-12-09T19:54:29.833271+00:00",
-        "evidence": "peer_reviewed",
         "matridermRelevant": false
       },
       {
@@ -1867,13 +1860,78 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 2.644,
+        "score": 2.549,
         "firstSeen": "2026-12-18T21:32:42.032628+00:00",
         "evidence": "trade_press",
         "matridermRelevant": false
       }
     ],
     "growth": [
+      {
+        "id": "4355db63ce5c",
+        "category": "growth",
+        "lang": "en",
+        "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+        "summary": "Datasette Edit (Datasette Advent Day 23) Datasette Edit (at edit.datasette.io ) provides a new way to use Datasette that's designed to help create, modify, and clean SQLite database files. Datasette Edit evolved from Datasette Lite - Datasette in your…",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+        "publishedAt": "2026-12-25T11:31:54+00:00",
+        "subtopics": [
+          "AI & smart tools",
+          "Leadership",
+          "Persuasion & negotiation"
+        ],
+        "sources": [
+          {
+            "name": "Simon Willison",
+            "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+            "publishedAt": "2026-12-25T11:31:54+00:00",
+            "tier": 3
+          },
+          {
+            "name": "Simon Willison",
+            "url": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
+            "publishedAt": "2026-12-23T23:55:15+00:00",
+            "tier": 3
+          },
+          {
+            "name": "Simon Willison",
+            "url": "https://simonwillison.net/2026/Dec/21/datasette-files/",
+            "publishedAt": "2026-12-21T20:27:51+00:00",
+            "tier": 3
+          },
+          {
+            "name": "Simon Willison",
+            "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
+            "publishedAt": "2026-12-16T23:54:15+00:00",
+            "tier": 3
+          }
+        ],
+        "developing": true,
+        "latestUpdate": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+        "earlier": [
+          {
+            "title": "Datasette Edit (Datasette Advent Day 23)",
+            "source": "Simon Willison",
+            "publishedAt": "2026-12-23T23:55:15+00:00"
+          },
+          {
+            "title": "Datasette Files (Datasette Advent Day 21)",
+            "source": "Simon Willison",
+            "publishedAt": "2026-12-21T20:27:51+00:00"
+          },
+          {
+            "title": "Datasette Enrichments (Datasette Advent Day 16)",
+            "source": "Simon Willison",
+            "publishedAt": "2026-12-16T23:54:15+00:00"
+          }
+        ],
+        "isNew": false,
+        "score": 5.436,
+        "firstSeen": "2026-12-17T21:45:04.010507+00:00",
+        "kind": "article"
+      },
       {
         "id": "43ce98e33239",
         "category": "growth",
@@ -1899,7 +1957,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.598,
+        "score": 5.23,
         "firstSeen": "2026-12-23T22:31:29.454142+00:00",
         "kind": "video",
         "video": {
@@ -1909,71 +1967,6 @@
           "watchUrl": "https://www.youtube.com/watch?v=q9x_eHEMX2c",
           "channel": "TED"
         }
-      },
-      {
-        "id": "4355db63ce5c",
-        "category": "growth",
-        "lang": "en",
-        "title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
-        "summary": "Datasette Edit (Datasette Advent Day 23) Datasette Edit (at edit.datasette.io ) provides a new way to use Datasette that's designed to help create, modify, and clean SQLite database files. Datasette Edit evolved from Datasette Lite - Datasette in your…",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
-        "publishedAt": "2026-12-24T22:58:15+00:00",
-        "subtopics": [
-          "AI & smart tools",
-          "Leadership",
-          "Persuasion & negotiation"
-        ],
-        "sources": [
-          {
-            "name": "Simon Willison",
-            "url": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
-            "publishedAt": "2026-12-24T22:58:15+00:00",
-            "tier": 3
-          },
-          {
-            "name": "Simon Willison",
-            "url": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
-            "publishedAt": "2026-12-23T23:55:15+00:00",
-            "tier": 3
-          },
-          {
-            "name": "Simon Willison",
-            "url": "https://simonwillison.net/2026/Dec/21/datasette-files/",
-            "publishedAt": "2026-12-21T20:27:51+00:00",
-            "tier": 3
-          },
-          {
-            "name": "Simon Willison",
-            "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
-            "publishedAt": "2026-12-16T23:54:15+00:00",
-            "tier": 3
-          }
-        ],
-        "developing": true,
-        "latestUpdate": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
-        "earlier": [
-          {
-            "title": "Datasette Edit (Datasette Advent Day 23)",
-            "source": "Simon Willison",
-            "publishedAt": "2026-12-23T23:55:15+00:00"
-          },
-          {
-            "title": "Datasette Files (Datasette Advent Day 21)",
-            "source": "Simon Willison",
-            "publishedAt": "2026-12-21T20:27:51+00:00"
-          },
-          {
-            "title": "Datasette Enrichments (Datasette Advent Day 16)",
-            "source": "Simon Willison",
-            "publishedAt": "2026-12-16T23:54:15+00:00"
-          }
-        ],
-        "isNew": false,
-        "score": 5.484,
-        "firstSeen": "2026-12-17T21:45:04.010507+00:00",
-        "kind": "article"
       },
       {
         "id": "1b4114ac26e3",
@@ -2000,7 +1993,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.26,
+        "score": 4.808,
         "firstSeen": "2026-12-24T13:10:31.255121+00:00",
         "kind": "article"
       },
@@ -2029,37 +2022,8 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 4.71,
+        "score": 4.359,
         "firstSeen": "2026-12-23T22:31:29.454142+00:00",
-        "kind": "article"
-      },
-      {
-        "id": "dadf51b10417",
-        "category": "growth",
-        "lang": "en",
-        "title": "The Download: Science’s existential AI crisis and the right to know",
-        "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. How AI is creating an existential crisis in science AI has swept across science, logging discoveries and igniting worry…",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/",
-        "publishedAt": "2026-12-23T13:10:00+00:00",
-        "subtopics": [
-          "AI & smart tools"
-        ],
-        "sources": [
-          {
-            "name": "MIT Technology Review",
-            "url": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/",
-            "publishedAt": "2026-12-23T13:10:00+00:00",
-            "tier": 2
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 4.605,
-        "firstSeen": "2026-12-23T14:35:18.762031+00:00",
         "kind": "article"
       },
       {
@@ -2089,7 +2053,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 4.598,
+        "score": 4.359,
         "firstSeen": "2026-12-22T22:42:40.036642+00:00",
         "kind": "video",
         "video": {
@@ -2126,7 +2090,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 4.522,
+        "score": 4.352,
         "firstSeen": "2026-12-21T16:30:52.954238+00:00",
         "kind": "video",
         "video": {
@@ -2136,6 +2100,35 @@
           "watchUrl": "https://www.youtube.com/watch?v=rctEOVDSdYw",
           "channel": "TED"
         }
+      },
+      {
+        "id": "dadf51b10417",
+        "category": "growth",
+        "lang": "en",
+        "title": "The Download: Science’s existential AI crisis and the right to know",
+        "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. How AI is creating an existential crisis in science AI has swept across science, logging discoveries and igniting worry…",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/",
+        "publishedAt": "2026-12-23T13:10:00+00:00",
+        "subtopics": [
+          "AI & smart tools"
+        ],
+        "sources": [
+          {
+            "name": "MIT Technology Review",
+            "url": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/",
+            "publishedAt": "2026-12-23T13:10:00+00:00",
+            "tier": 2
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": false,
+        "score": 4.272,
+        "firstSeen": "2026-12-23T14:35:18.762031+00:00",
+        "kind": "article"
       },
       {
         "id": "43d7c1b19828",
@@ -2162,7 +2155,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 4.245,
+        "score": 4.126,
         "firstSeen": "2026-12-20T21:02:23.716346+00:00",
         "kind": "video",
         "video": {
@@ -2170,6 +2163,42 @@
           "thumbUrl": "https://i2.ytimg.com/vi/U4C3aJNQ1wI/hqdefault.jpg",
           "duration": null,
           "watchUrl": "https://www.youtube.com/watch?v=U4C3aJNQ1wI",
+          "channel": "TED"
+        }
+      },
+      {
+        "id": "cc06c0eda2bd",
+        "category": "growth",
+        "lang": "en",
+        "title": "Can AI Show Us How Language Works? | Jennifer Hu | TED",
+        "summary": "Language is central to nearly every moment of our lives, yet researchers know surprisingly little about how it works. Using AI models as a new kind of lab for studying how humans learn language, computational cognitive scientist Jennifer Hu shows where…",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.youtube.com/watch?v=qdA2RsUHUFA",
+        "publishedAt": "2026-12-19T16:00:25+00:00",
+        "subtopics": [
+          "AI & smart tools"
+        ],
+        "sources": [
+          {
+            "name": "TED",
+            "url": "https://www.youtube.com/watch?v=qdA2RsUHUFA",
+            "publishedAt": "2026-12-19T16:00:25+00:00",
+            "tier": 2
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": false,
+        "score": 3.968,
+        "firstSeen": "2026-12-19T20:50:33.146224+00:00",
+        "kind": "video",
+        "video": {
+          "id": "qdA2RsUHUFA",
+          "thumbUrl": "https://i2.ytimg.com/vi/qdA2RsUHUFA/hqdefault.jpg",
+          "duration": null,
+          "watchUrl": "https://www.youtube.com/watch?v=qdA2RsUHUFA",
           "channel": "TED"
         }
       },
@@ -2199,9 +2228,83 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 4.234,
+        "score": 3.915,
         "firstSeen": "2026-12-23T13:01:38.505925+00:00",
         "kind": "article"
+      },
+      {
+        "id": "8094adc9626e",
+        "category": "growth",
+        "lang": "en",
+        "title": "PSA for parents: You have influence over your child’s future, but you don’t have control #TEDTalks",
+        "summary": "Parents, take a deep breath: how your kids turn out isn't fully on you. Of course, parenting plays an important role in shaping who children become, but psychologist Yuko Munakata offers an alternative, research-backed reality that highlights how it's just…",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.youtube.com/shorts/LQg9BIJgdZU",
+        "publishedAt": "2026-12-24T18:00:01+00:00",
+        "subtopics": [
+          "Psychology",
+          "Persuasion & negotiation"
+        ],
+        "sources": [
+          {
+            "name": "TED",
+            "url": "https://www.youtube.com/shorts/LQg9BIJgdZU",
+            "publishedAt": "2026-12-24T18:00:01+00:00",
+            "tier": 2
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": false,
+        "score": 3.88,
+        "firstSeen": "2026-12-24T22:27:35.464851+00:00",
+        "kind": "video",
+        "video": {
+          "id": "LQg9BIJgdZU",
+          "thumbUrl": "https://i1.ytimg.com/vi/LQg9BIJgdZU/hqdefault.jpg",
+          "duration": null,
+          "watchUrl": "https://www.youtube.com/watch?v=LQg9BIJgdZU",
+          "channel": "TED"
+        }
+      },
+      {
+        "id": "13fa851d56e8",
+        "category": "growth",
+        "lang": "en",
+        "title": "What does it take to keep AI in check? AI safety expert Melissa Rad gives us some tips in #TEDTalks",
+        "summary": "What does it take to keep AI in check? AI safety expert Melissa Rad shares how she stays up to date with policy and handles risk — plus her advice for anyone looking to enter this field.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.youtube.com/shorts/T_mWyOxGuYI",
+        "publishedAt": "2026-12-18T20:00:29+00:00",
+        "subtopics": [
+          "AI & smart tools",
+          "Personal finance"
+        ],
+        "sources": [
+          {
+            "name": "TED",
+            "url": "https://www.youtube.com/shorts/T_mWyOxGuYI",
+            "publishedAt": "2026-12-18T20:00:29+00:00",
+            "tier": 2
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": false,
+        "score": 3.873,
+        "firstSeen": "2026-12-18T21:32:42.032628+00:00",
+        "kind": "video",
+        "video": {
+          "id": "T_mWyOxGuYI",
+          "thumbUrl": "https://i1.ytimg.com/vi/T_mWyOxGuYI/hqdefault.jpg",
+          "duration": null,
+          "watchUrl": "https://www.youtube.com/watch?v=T_mWyOxGuYI",
+          "channel": "TED"
+        }
       },
       {
         "id": "c79ba50963ca",
@@ -2228,45 +2331,9 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 4.063,
+        "score": 3.83,
         "firstSeen": "2026-12-22T14:45:07.189205+00:00",
         "kind": "article"
-      },
-      {
-        "id": "cc06c0eda2bd",
-        "category": "growth",
-        "lang": "en",
-        "title": "Can AI Show Us How Language Works? | Jennifer Hu | TED",
-        "summary": "Language is central to nearly every moment of our lives, yet researchers know surprisingly little about how it works. Using AI models as a new kind of lab for studying how humans learn language, computational cognitive scientist Jennifer Hu shows where…",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.youtube.com/watch?v=qdA2RsUHUFA",
-        "publishedAt": "2026-12-19T16:00:25+00:00",
-        "subtopics": [
-          "AI & smart tools"
-        ],
-        "sources": [
-          {
-            "name": "TED",
-            "url": "https://www.youtube.com/watch?v=qdA2RsUHUFA",
-            "publishedAt": "2026-12-19T16:00:25+00:00",
-            "tier": 2
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 4.051,
-        "firstSeen": "2026-12-19T20:50:33.146224+00:00",
-        "kind": "video",
-        "video": {
-          "id": "qdA2RsUHUFA",
-          "thumbUrl": "https://i2.ytimg.com/vi/qdA2RsUHUFA/hqdefault.jpg",
-          "duration": null,
-          "watchUrl": "https://www.youtube.com/watch?v=qdA2RsUHUFA",
-          "channel": "TED"
-        }
       },
       {
         "id": "936530825d2e",
@@ -2293,7 +2360,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 4.004,
+        "score": 3.783,
         "firstSeen": "2026-12-22T13:25:17.026792+00:00",
         "kind": "article"
       },
@@ -2322,7 +2389,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.982,
+        "score": 3.71,
         "firstSeen": "2026-12-23T13:01:38.505925+00:00",
         "kind": "article"
       },
@@ -2351,111 +2418,8 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.981,
+        "score": 3.708,
         "firstSeen": "2026-12-23T13:01:38.505925+00:00",
-        "kind": "article"
-      },
-      {
-        "id": "13fa851d56e8",
-        "category": "growth",
-        "lang": "en",
-        "title": "What does it take to keep AI in check? AI safety expert Melissa Rad gives us some tips in #TEDTalks",
-        "summary": "What does it take to keep AI in check? AI safety expert Melissa Rad shares how she stays up to date with policy and handles risk — plus her advice for anyone looking to enter this field.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.youtube.com/shorts/T_mWyOxGuYI",
-        "publishedAt": "2026-12-18T20:00:29+00:00",
-        "subtopics": [
-          "AI & smart tools",
-          "Personal finance"
-        ],
-        "sources": [
-          {
-            "name": "TED",
-            "url": "https://www.youtube.com/shorts/T_mWyOxGuYI",
-            "publishedAt": "2026-12-18T20:00:29+00:00",
-            "tier": 2
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 3.935,
-        "firstSeen": "2026-12-18T21:32:42.032628+00:00",
-        "kind": "video",
-        "video": {
-          "id": "T_mWyOxGuYI",
-          "thumbUrl": "https://i1.ytimg.com/vi/T_mWyOxGuYI/hqdefault.jpg",
-          "duration": null,
-          "watchUrl": "https://www.youtube.com/watch?v=T_mWyOxGuYI",
-          "channel": "TED"
-        }
-      },
-      {
-        "id": "8094adc9626e",
-        "category": "growth",
-        "lang": "en",
-        "title": "PSA for parents: You have influence over your child’s future, but you don’t have control #TEDTalks",
-        "summary": "Parents, take a deep breath: how your kids turn out isn't fully on you. Of course, parenting plays an important role in shaping who children become, but psychologist Yuko Munakata offers an alternative, research-backed reality that highlights how it's just…",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.youtube.com/shorts/LQg9BIJgdZU",
-        "publishedAt": "2026-12-24T18:00:01+00:00",
-        "subtopics": [
-          "Psychology",
-          "Persuasion & negotiation"
-        ],
-        "sources": [
-          {
-            "name": "TED",
-            "url": "https://www.youtube.com/shorts/LQg9BIJgdZU",
-            "publishedAt": "2026-12-24T18:00:01+00:00",
-            "tier": 2
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 3.894,
-        "firstSeen": "2026-12-24T22:27:35.464851+00:00",
-        "kind": "video",
-        "video": {
-          "id": "LQg9BIJgdZU",
-          "thumbUrl": "https://i1.ytimg.com/vi/LQg9BIJgdZU/hqdefault.jpg",
-          "duration": null,
-          "watchUrl": "https://www.youtube.com/watch?v=LQg9BIJgdZU",
-          "channel": "TED"
-        }
-      },
-      {
-        "id": "10f7e4f30134",
-        "category": "growth",
-        "lang": "en",
-        "title": "Why biologists sense an AI reckoning ahead",
-        "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
-        "publishedAt": "2026-12-21T19:26:41+00:00",
-        "subtopics": [
-          "AI & smart tools"
-        ],
-        "sources": [
-          {
-            "name": "MIT Technology Review",
-            "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
-            "publishedAt": "2026-12-21T19:26:41+00:00",
-            "tier": 2
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 3.77,
-        "firstSeen": "2026-12-21T23:59:47.708301+00:00",
         "kind": "article"
       },
       {
@@ -2483,7 +2447,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.715,
+        "score": 3.703,
         "firstSeen": "2026-12-16T16:39:13.939621+00:00",
         "kind": "video",
         "video": {
@@ -2519,7 +2483,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.701,
+        "score": 3.69,
         "firstSeen": "2026-12-16T01:51:45.315679+00:00",
         "kind": "video",
         "video": {
@@ -2555,7 +2519,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.695,
+        "score": 3.684,
         "firstSeen": "2026-12-16T01:51:45.315679+00:00",
         "kind": "video",
         "video": {
@@ -2564,6 +2528,42 @@
           "duration": null,
           "watchUrl": "https://www.youtube.com/watch?v=XWT_poqg3PM",
           "channel": "TED"
+        }
+      },
+      {
+        "id": "46f9660d7407",
+        "category": "growth",
+        "lang": "en",
+        "title": "The Best Startup Ideas Pick You",
+        "summary": "Steve Wozniak wanted a computer. Zuck wanted to see what all his friends were up to.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.youtube.com/shorts/b4smxP8kHJo",
+        "publishedAt": "2026-12-15T22:13:03+00:00",
+        "subtopics": [
+          "Entrepreneurship"
+        ],
+        "sources": [
+          {
+            "name": "Y Combinator",
+            "url": "https://www.youtube.com/shorts/b4smxP8kHJo",
+            "publishedAt": "2026-12-15T22:13:03+00:00",
+            "tier": 3
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": false,
+        "score": 3.389,
+        "firstSeen": "2026-12-16T01:51:45.315679+00:00",
+        "kind": "video",
+        "video": {
+          "id": "b4smxP8kHJo",
+          "thumbUrl": "https://i3.ytimg.com/vi/b4smxP8kHJo/hqdefault.jpg",
+          "duration": null,
+          "watchUrl": "https://www.youtube.com/watch?v=b4smxP8kHJo",
+          "channel": "Y Combinator"
         }
       },
       {
@@ -2592,7 +2592,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.538,
+        "score": 3.347,
         "firstSeen": "2026-12-22T01:09:50.581647+00:00",
         "kind": "article"
       },
@@ -2623,73 +2623,8 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.535,
+        "score": 3.344,
         "firstSeen": "2026-12-21T23:59:47.708301+00:00",
-        "kind": "article"
-      },
-      {
-        "id": "46f9660d7407",
-        "category": "growth",
-        "lang": "en",
-        "title": "The Best Startup Ideas Pick You",
-        "summary": "Steve Wozniak wanted a computer. Zuck wanted to see what all his friends were up to.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.youtube.com/shorts/b4smxP8kHJo",
-        "publishedAt": "2026-12-15T22:13:03+00:00",
-        "subtopics": [
-          "Entrepreneurship"
-        ],
-        "sources": [
-          {
-            "name": "Y Combinator",
-            "url": "https://www.youtube.com/shorts/b4smxP8kHJo",
-            "publishedAt": "2026-12-15T22:13:03+00:00",
-            "tier": 3
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 3.4,
-        "firstSeen": "2026-12-16T01:51:45.315679+00:00",
-        "kind": "video",
-        "video": {
-          "id": "b4smxP8kHJo",
-          "thumbUrl": "https://i3.ytimg.com/vi/b4smxP8kHJo/hqdefault.jpg",
-          "duration": null,
-          "watchUrl": "https://www.youtube.com/watch?v=b4smxP8kHJo",
-          "channel": "Y Combinator"
-        }
-      },
-      {
-        "id": "7ffa6156e451",
-        "category": "growth",
-        "lang": "en",
-        "title": "Fetching and streaming user-provided URLs with safehttpx",
-        "summary": "Research: Fetching and streaming user-provided URLs with safehttpx Making user-initiated HTTP requests from inside a web application is a surprisingly gnarly problem. You need to consider attacks like Server-side request forgery , where an attacker uses your…",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://simonwillison.net/2026/Dec/21/safehttpx-evaluation/",
-        "publishedAt": "2026-12-21T04:55:00+00:00",
-        "subtopics": [
-          "AI & smart tools"
-        ],
-        "sources": [
-          {
-            "name": "Simon Willison",
-            "url": "https://simonwillison.net/2026/Dec/21/safehttpx-evaluation/",
-            "publishedAt": "2026-12-21T04:55:00+00:00",
-            "tier": 3
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 3.281,
-        "firstSeen": "2026-12-23T13:01:38.505925+00:00",
         "kind": "article"
       },
       {
@@ -2717,7 +2652,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.217,
+        "score": 3.209,
         "firstSeen": "2026-12-05T00:35:25.315067+00:00",
         "kind": "video",
         "video": {
@@ -2753,7 +2688,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.211,
+        "score": 3.203,
         "firstSeen": "2026-12-05T00:35:25.315067+00:00",
         "kind": "video",
         "video": {
@@ -2763,6 +2698,35 @@
           "watchUrl": "https://www.youtube.com/watch?v=O2NZbIlHUB4",
           "channel": "Y Combinator"
         }
+      },
+      {
+        "id": "7ffa6156e451",
+        "category": "growth",
+        "lang": "en",
+        "title": "Fetching and streaming user-provided URLs with safehttpx",
+        "summary": "Research: Fetching and streaming user-provided URLs with safehttpx Making user-initiated HTTP requests from inside a web application is a surprisingly gnarly problem. You need to consider attacks like Server-side request forgery , where an attacker uses your…",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://simonwillison.net/2026/Dec/21/safehttpx-evaluation/",
+        "publishedAt": "2026-12-21T04:55:00+00:00",
+        "subtopics": [
+          "AI & smart tools"
+        ],
+        "sources": [
+          {
+            "name": "Simon Willison",
+            "url": "https://simonwillison.net/2026/Dec/21/safehttpx-evaluation/",
+            "publishedAt": "2026-12-21T04:55:00+00:00",
+            "tier": 3
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": false,
+        "score": 3.138,
+        "firstSeen": "2026-12-23T13:01:38.505925+00:00",
+        "kind": "article"
       },
       {
         "id": "e928bb520a50",
@@ -2789,7 +2753,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.038,
+        "score": 3.025,
         "firstSeen": "2026-12-22T13:25:17.026792+00:00",
         "kind": "article"
       },
@@ -2818,7 +2782,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.008,
+        "score": 2.914,
         "firstSeen": "2026-12-21T14:07:16.834929+00:00",
         "kind": "article"
       },
@@ -2847,96 +2811,8 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 2.992,
+        "score": 2.902,
         "firstSeen": "2026-12-20T11:34:37.207367+00:00",
-        "kind": "article"
-      },
-      {
-        "id": "8555768d3c68",
-        "category": "growth",
-        "lang": "en",
-        "title": "Quoting Hang Xu",
-        "summary": "Unlike previous methods of building products from simple MVPs to big and complex products, Al design tools go broad and complex first, thus requiring the designer to actively scale it back down. [...] Instead of deciding what to build, designers will make…",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://simonwillison.net/2026/Dec/18/hang-xu/",
-        "publishedAt": "2026-12-18T08:03:51+00:00",
-        "subtopics": [
-          "AI & smart tools"
-        ],
-        "sources": [
-          {
-            "name": "Simon Willison",
-            "url": "https://simonwillison.net/2026/Dec/18/hang-xu/",
-            "publishedAt": "2026-12-18T08:03:51+00:00",
-            "tier": 3
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 2.78,
-        "firstSeen": "2026-12-18T11:56:11.209873+00:00",
-        "kind": "article"
-      },
-      {
-        "id": "e73420fba4ba",
-        "category": "growth",
-        "lang": "en",
-        "title": "llm-openai-via-codex 0.1a1",
-        "summary": "Release: llm-openai-via-codex 0.1a1 I fixed this plugin for compatibility with the latest LLM releases. It uses your existing OpenAI Codex/ChatGPT session to provide access to models that are then billed to your existing subscription.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
-        "publishedAt": "2026-12-18T07:10:13+00:00",
-        "subtopics": [
-          "AI & smart tools"
-        ],
-        "sources": [
-          {
-            "name": "Simon Willison",
-            "url": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
-            "publishedAt": "2026-12-18T07:10:13+00:00",
-            "tier": 3
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 2.777,
-        "firstSeen": "2026-12-18T11:56:11.209873+00:00",
-        "kind": "article"
-      },
-      {
-        "id": "bd65a0cba885",
-        "category": "growth",
-        "lang": "en",
-        "title": "Quoting Gilad Edelman",
-        "summary": "The victims here are the writers who don’t cheat, the ones who choose their own words the old-fashioned way—which is to say, at excruciating emotional cost—and set them down, one after the other, until finally, maybe, they’ve got something good enough to…",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://simonwillison.net/2026/Dec/18/gilad-edelman/",
-        "publishedAt": "2026-12-18T00:27:27+00:00",
-        "subtopics": [
-          "AI & smart tools",
-          "Psychology"
-        ],
-        "sources": [
-          {
-            "name": "Simon Willison",
-            "url": "https://simonwillison.net/2026/Dec/18/gilad-edelman/",
-            "publishedAt": "2026-12-18T00:27:27+00:00",
-            "tier": 3
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 2.75,
-        "firstSeen": "2026-12-18T11:56:11.209873+00:00",
         "kind": "article"
       },
       {
@@ -2966,7 +2842,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 2.741,
+        "score": 2.728,
         "firstSeen": "2026-12-22T14:45:07.189205+00:00",
         "kind": "article"
       },
@@ -2995,7 +2871,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 2.63,
+        "score": 2.619,
         "firstSeen": "2026-12-17T12:17:29.022106+00:00",
         "kind": "article"
       },
@@ -3024,8 +2900,136 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 2.622,
+        "score": 2.61,
         "firstSeen": "2026-12-17T21:45:04.010507+00:00",
+        "kind": "article"
+      },
+      {
+        "id": "e2251370b079",
+        "category": "growth",
+        "lang": "en",
+        "title": "What it Took to Be Warren Buffett",
+        "summary": "Warren Buffett died last week at the age of 96. In the aftermath of his passing I was left wondering, \"What do I say about Buffett that hasn't already been said?\" Of course, I could tell you how he compounded money at 19.7% per year for over 60 years while…",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://ofdollarsanddata.com/what-it-took-to-be-warren-buffett/",
+        "publishedAt": "2026-12-08T12:45:08+00:00",
+        "subtopics": [
+          "Productivity & systems",
+          "Personal finance",
+          "Psychology"
+        ],
+        "sources": [
+          {
+            "name": "Of Dollars And Data",
+            "url": "https://ofdollarsanddata.com/what-it-took-to-be-warren-buffett/",
+            "publishedAt": "2026-12-08T12:45:08+00:00",
+            "tier": 3
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": false,
+        "score": 2.461,
+        "firstSeen": "2026-12-08T17:36:12.946601+00:00",
+        "kind": "article"
+      },
+      {
+        "id": "b88301ac2e25",
+        "category": "growth",
+        "lang": "en",
+        "title": "What Income Makes You Rich? [2025 Latest Data]",
+        "summary": "Have you ever wondered what it really means to be rich? Is it a certain salary?",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://ofdollarsanddata.com/what-is-considered-rich/",
+        "publishedAt": "2026-12-01T08:15:33+00:00",
+        "subtopics": [
+          "Communication",
+          "Relationships"
+        ],
+        "sources": [
+          {
+            "name": "Of Dollars And Data",
+            "url": "https://ofdollarsanddata.com/what-is-considered-rich/",
+            "publishedAt": "2026-12-01T08:15:33+00:00",
+            "tier": 3
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": false,
+        "score": 2.36,
+        "firstSeen": "2026-12-02T01:05:02.818586+00:00",
+        "kind": "article"
+      },
+      {
+        "id": "126aa063fc33",
+        "category": "growth",
+        "lang": "en",
+        "title": "View the I-Frame vs. S-Frame Roundtable Discussion",
+        "summary": "Applied behavioral scientists believe their work can influence people’s lives for the better. But what is the most effective way to make that happen?",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://behavioralscientist.org/view-the-i-frame-vs-s-frame-roundtable-discussion/",
+        "publishedAt": "2026-10-15T10:09:45+00:00",
+        "subtopics": [
+          "Productivity & systems",
+          "Communication",
+          "Presentation & speaking"
+        ],
+        "sources": [
+          {
+            "name": "Behavioral Scientist",
+            "url": "https://behavioralscientist.org/view-the-i-frame-vs-s-frame-roundtable-discussion/",
+            "publishedAt": "2026-10-15T10:09:45+00:00",
+            "tier": 2
+          },
+          {
+            "name": "Behavioral Scientist",
+            "url": "https://behavioralscientist.org/frontiers-a-roundtable-discussion-on-the-i-frame-vs-s-frame-debate/",
+            "publishedAt": "2026-10-06T22:08:36+00:00",
+            "tier": 2
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": false,
+        "score": 2.325,
+        "firstSeen": "2026-10-07T12:34:32.938707+00:00",
+        "kind": "article"
+      },
+      {
+        "id": "82954c342088",
+        "category": "growth",
+        "lang": "en",
+        "title": "Is It Better to Rent Forever?",
+        "summary": "With nominal U.S. home prices near record highs and 30-year fixed-rate mortgages exceeding 7%, many prospective homebuyers are debating: should I buy a home or keep renting?",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://ofdollarsanddata.com/is-it-better-to-rent-forever/",
+        "publishedAt": "2026-11-24T12:45:40+00:00",
+        "subtopics": [
+          "Personal finance",
+          "Behaviour change"
+        ],
+        "sources": [
+          {
+            "name": "Of Dollars And Data",
+            "url": "https://ofdollarsanddata.com/is-it-better-to-rent-forever/",
+            "publishedAt": "2026-11-24T12:45:40+00:00",
+            "tier": 3
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": false,
+        "score": 2.28,
+        "firstSeen": "2026-11-24T16:54:51.322543+00:00",
         "kind": "article"
       }
     ]
@@ -3064,7 +3068,7 @@
     {
       "id": "tagesschau-wirtschaft",
       "ok": true,
-      "items": 23,
+      "items": 24,
       "error": null
     },
     {
@@ -3207,9 +3211,9 @@
     }
   ],
   "filteredOut": {
-    "football": 60,
-    "news": 73,
-    "medical": 14,
-    "growth": 43
+    "football": 52,
+    "news": 70,
+    "medical": 13,
+    "growth": 47
   }
 }
