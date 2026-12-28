@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T15:29:11.389034+00:00",
+  "generatedAt": "2026-12-28T17:26:39.443213+00:00",
   "windowsDays": {
     "football": 3,
     "news": 7,
@@ -33,8 +33,8 @@
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
-        "isNew": true,
-        "score": 13.658,
+        "isNew": false,
+        "score": 13.484,
         "firstSeen": "2026-12-28T15:29:11.389034+00:00",
         "transfer": "RUMOUR"
       },
@@ -64,8 +64,8 @@
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
-        "isNew": true,
-        "score": 7.85,
+        "isNew": false,
+        "score": 7.662,
         "firstSeen": "2026-12-28T15:29:11.389034+00:00"
       },
       {
@@ -93,8 +93,8 @@
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
-        "isNew": true,
-        "score": 7.752,
+        "isNew": false,
+        "score": 7.572,
         "firstSeen": "2026-12-28T15:29:11.389034+00:00"
       },
       {
@@ -129,45 +129,10 @@
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
-        "isNew": true,
-        "score": 7.48,
+        "isNew": false,
+        "score": 7.317,
         "firstSeen": "2026-12-28T15:29:11.389034+00:00",
         "transfer": "RUMOUR"
-      },
-      {
-        "id": "bff9ef153e37",
-        "category": "football",
-        "lang": "en",
-        "title": "Rashford scores stunner as Man Utd beat Forest",
-        "summary": "Manchester United climb out of the relegation zone after picking up just their third win of the season at the expense of Nottingham Forest at Old Trafford.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.bbc.co.uk/sport/football/videos/cr3wg3339eeyo?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-27T21:32:23+00:00",
-        "subtopics": [
-          "Premier League",
-          "Results"
-        ],
-        "sources": [
-          {
-            "name": "BBC Sport",
-            "url": "https://www.bbc.co.uk/sport/football/videos/cr3wg3339eeyo?at_medium=RSS&at_campaign=rss",
-            "publishedAt": "2026-12-27T21:32:23+00:00",
-            "tier": 2
-          },
-          {
-            "name": "Sky Sports",
-            "url": "https://www.skysports.com/watch/video/13627915/manchester-united-2-0-nottingham-forest-premier-league-highlights",
-            "publishedAt": "2026-12-27T18:31:00+00:00",
-            "tier": 2
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 7.409,
-        "firstSeen": "2026-12-27T21:51:30.512456+00:00"
       },
       {
         "id": "322386e2fc9e",
@@ -200,29 +165,29 @@
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
-        "isNew": true,
-        "score": 6.694,
+        "isNew": false,
+        "score": 6.583,
         "firstSeen": "2026-12-28T15:29:11.389034+00:00"
       },
       {
-        "id": "01b64259780a",
+        "id": "67a4567057ff",
         "category": "football",
         "lang": "en",
-        "title": "Dowman may prove answer to Arteta’s problems but Carragher’s canteen warning rings true | Ed Aarons",
-        "summary": "Teenager could not take his chance against Crystal Palace with the champions needing to find inspiration Never one to leave a stone unturned after celebrating his seventh anniversary in charge, Mikel Arteta has spent the last couple of weeks canvassing…",
+        "title": "Sutton's predictions v superstar DJ Paul Oakenfold",
+        "summary": "BBC Sport football expert Chris Sutton takes on superstar DJ Paul Oakenfold, plus the BBC readers and AI, with his predictions for the midweek Premier League fixtures.",
         "needsSummary": true,
         "readMore": null,
-        "url": "https://www.theguardian.com/football/2026/dec/27/max-dowman-arsenal-crystal-palace-premier-league",
-        "publishedAt": "2026-12-27T22:44:30+00:00",
+        "url": "https://www.bbc.co.uk/sport/football/articles/c6700jl72718o?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-28T16:21:26+00:00",
         "subtopics": [
-          "Champions League",
-          "Results"
+          "Premier League",
+          "Upcoming"
         ],
         "sources": [
           {
-            "name": "The Guardian",
-            "url": "https://www.theguardian.com/football/2026/dec/27/max-dowman-arsenal-crystal-palace-premier-league",
-            "publishedAt": "2026-12-27T22:44:30+00:00",
+            "name": "BBC Sport",
+            "url": "https://www.bbc.co.uk/sport/football/articles/c6700jl72718o?at_medium=RSS&at_campaign=rss",
+            "publishedAt": "2026-12-28T16:21:26+00:00",
             "tier": 2
           }
         ],
@@ -230,14 +195,14 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": true,
-        "score": 6.677,
-        "firstSeen": "2026-12-28T15:29:11.389034+00:00"
+        "score": 5.889,
+        "firstSeen": "2026-12-28T17:26:39.443213+00:00"
       },
       {
         "id": "d233f83a85ba",
         "category": "football",
         "lang": "en",
-        "title": "Why Gomez is the Premier League's most unique player",
+        "title": "Why Gomez is the Premier League's most unusual player",
         "summary": "Alvaro Arbeloa had warned his Fulham players to be wary of Brighton's diagonal passes out to Diego Gomez. \"We knew that they like to play long to the right side and try to win the second ball,\" he said afterwards.",
         "needsSummary": true,
         "readMore": null,
@@ -258,8 +223,8 @@
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
-        "isNew": true,
-        "score": 5.936,
+        "isNew": false,
+        "score": 5.775,
         "firstSeen": "2026-12-28T15:29:11.389034+00:00"
       },
       {
@@ -288,7 +253,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.314,
+        "score": 5.294,
         "firstSeen": "2026-12-25T23:15:49.450830+00:00"
       },
       {
@@ -316,8 +281,8 @@
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
-        "isNew": true,
-        "score": 5.214,
+        "isNew": false,
+        "score": 5.101,
         "firstSeen": "2026-12-28T15:29:11.389034+00:00"
       },
       {
@@ -346,7 +311,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.109,
+        "score": 5.003,
         "firstSeen": "2026-12-27T21:51:30.512456+00:00"
       },
       {
@@ -375,7 +340,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.087,
+        "score": 4.983,
         "firstSeen": "2026-12-27T21:51:30.512456+00:00"
       },
       {
@@ -404,7 +369,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.083,
+        "score": 4.979,
         "firstSeen": "2026-12-27T21:51:30.512456+00:00"
       },
       {
@@ -433,7 +398,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.005,
+        "score": 4.906,
         "firstSeen": "2026-12-27T21:51:30.512456+00:00"
       },
       {
@@ -462,66 +427,8 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 4.266,
+        "score": 4.216,
         "firstSeen": "2026-12-27T12:36:28.777975+00:00"
-      },
-      {
-        "id": "9519f384c379",
-        "category": "football",
-        "lang": "en",
-        "title": "'You have to think to change something' - Maresca on Donnarumma error",
-        "summary": "Enzo Maresca admits he is considering Gianluigi Donnarumma's future as Manchester City's starting goalkeeper, after the Italian made another mistake which led to a goal during his side's 2-1 win over Newcastle United in the Premier League.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.bbc.co.uk/sport/football/videos/cmn55rd2pvp2o?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-26T23:02:03+00:00",
-        "subtopics": [
-          "Premier League",
-          "Results"
-        ],
-        "sources": [
-          {
-            "name": "BBC Sport",
-            "url": "https://www.bbc.co.uk/sport/football/videos/cmn55rd2pvp2o?at_medium=RSS&at_campaign=rss",
-            "publishedAt": "2026-12-26T23:02:03+00:00",
-            "tier": 2
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 4.236,
-        "firstSeen": "2026-12-27T12:36:28.777975+00:00"
-      },
-      {
-        "id": "1d2aab183101",
-        "category": "football",
-        "lang": "en",
-        "title": "Everton need to find way out of run we're in - Moyes",
-        "summary": "David Moyes reacts to his side suffering a third-straight defeat in the Premier League, as Everton are beaten 2-0 by Sunderland at the Hill Dickinson Stadium.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.bbc.co.uk/sport/football/videos/cr7885g9p498o?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-26T17:37:58+00:00",
-        "subtopics": [
-          "Premier League",
-          "Results"
-        ],
-        "sources": [
-          {
-            "name": "BBC Sport",
-            "url": "https://www.bbc.co.uk/sport/football/videos/cr7885g9p498o?at_medium=RSS&at_campaign=rss",
-            "publishedAt": "2026-12-26T17:37:58+00:00",
-            "tier": 2
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 4.11,
-        "firstSeen": "2026-12-26T21:20:54.226935+00:00"
       },
       {
         "id": "172bb06ae0f5",
@@ -549,11 +456,47 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 4.101,
+        "score": 4.062,
         "firstSeen": "2026-12-26T21:20:54.226935+00:00"
       }
     ],
     "news": [
+      {
+        "id": "747ccdd59414",
+        "category": "news",
+        "lang": "de",
+        "title": "Marktbericht: DAX setzt Rally trotz US-Angriffs auf Kuba fort",
+        "summary": "Der US-Angriff auf Kuba und neue Spannungen im Chipstreit mit China sorgen für Unsicherheit an den Börsen. Der DAX zeigte sich dennoch robust.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-kuba-100.html",
+        "publishedAt": "2026-12-28T17:15:45+00:00",
+        "subtopics": [
+          "US",
+          "Germany",
+          "Conflict"
+        ],
+        "sources": [
+          {
+            "name": "Tagesschau",
+            "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-kuba-100.html",
+            "publishedAt": "2026-12-28T17:15:45+00:00",
+            "tier": 1
+          },
+          {
+            "name": "Tagesschau",
+            "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-kuba-100.html",
+            "publishedAt": "2026-12-28T17:15:45+00:00",
+            "tier": 1
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": true,
+        "score": 7.992,
+        "firstSeen": "2026-12-28T17:26:39.443213+00:00"
+      },
       {
         "id": "11683de71cea",
         "category": "news",
@@ -579,8 +522,8 @@
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
-        "isNew": true,
-        "score": 7.944,
+        "isNew": false,
+        "score": 7.86,
         "firstSeen": "2026-12-28T15:29:11.389034+00:00"
       },
       {
@@ -604,19 +547,13 @@
             "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/us-angriff-kuba-maerkte-100.html",
             "publishedAt": "2026-12-28T12:23:34+00:00",
             "tier": 1
-          },
-          {
-            "name": "Tagesschau",
-            "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/us-angriff-kuba-maerkte-100.html",
-            "publishedAt": "2026-12-28T12:23:34+00:00",
-            "tier": 1
           }
         ],
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
-        "isNew": true,
-        "score": 7.865,
+        "isNew": false,
+        "score": 7.783,
         "firstSeen": "2026-12-28T15:29:11.389034+00:00"
       },
       {
@@ -644,8 +581,8 @@
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
-        "isNew": true,
-        "score": 7.725,
+        "isNew": false,
+        "score": 7.647,
         "firstSeen": "2026-12-28T15:29:11.389034+00:00"
       },
       {
@@ -685,8 +622,8 @@
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
-        "isNew": true,
-        "score": 7.68,
+        "isNew": false,
+        "score": 7.603,
         "firstSeen": "2026-12-28T15:29:11.389034+00:00"
       },
       {
@@ -714,8 +651,8 @@
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
-        "isNew": true,
-        "score": 7.553,
+        "isNew": false,
+        "score": 7.468,
         "firstSeen": "2026-12-28T15:29:11.389034+00:00"
       },
       {
@@ -750,7 +687,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 7.383,
+        "score": 7.303,
         "firstSeen": "2026-12-27T21:51:30.512456+00:00"
       },
       {
@@ -779,7 +716,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 7.324,
+        "score": 7.246,
         "firstSeen": "2026-12-27T12:36:28.777975+00:00"
       },
       {
@@ -808,8 +745,36 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 7.28,
+        "score": 7.203,
         "firstSeen": "2026-12-21T14:07:16.834929+00:00"
+      },
+      {
+        "id": "e10835b030b5",
+        "category": "news",
+        "lang": "de",
+        "title": "Rettungseinsatz am Hamburger Hauptbahnhof: Mehrere Gleise gesperrt",
+        "summary": "Die Ursache für den Einsatz ist derzeit noch unklar.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.ndr.de/nachrichten/hamburg/rettungseinsatz-am-hamburger-hauptbahnhof-mehrere-gleise-gesperrt,kurzehh-5284.html",
+        "publishedAt": "2026-12-28T17:21:09+00:00",
+        "subtopics": [
+          "Hamburg"
+        ],
+        "sources": [
+          {
+            "name": "NDR",
+            "url": "https://www.ndr.de/nachrichten/hamburg/rettungseinsatz-am-hamburger-hauptbahnhof-mehrere-gleise-gesperrt,kurzehh-5284.html",
+            "publishedAt": "2026-12-28T17:21:09+00:00",
+            "tier": 1
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": true,
+        "score": 6.596,
+        "firstSeen": "2026-12-28T17:26:39.443213+00:00"
       },
       {
         "id": "57b4ffd4fd97",
@@ -848,9 +813,38 @@
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
-        "isNew": true,
-        "score": 6.647,
+        "isNew": false,
+        "score": 6.571,
         "firstSeen": "2026-12-28T15:29:11.389034+00:00"
+      },
+      {
+        "id": "3d2fecb66bb7",
+        "category": "news",
+        "lang": "de",
+        "title": "Hamburgs Finanzsenator Dressel kritisiert Bund wegen Steuerpolitik",
+        "summary": "Der SPD-Politiker spricht von einem \"Armutszeugnis\", weil sich die schwarz-rote Bundesregierung bei der Reform der Einkommensteuer gegenseitig blockiere.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.ndr.de/nachrichten/hamburg/hamburgs-finanzsenator-dressel-kritisiert-bund-wegen-steuerpolitik,steuer-204.html",
+        "publishedAt": "2026-12-28T15:35:35+00:00",
+        "subtopics": [
+          "Hamburg",
+          "Law & Policy"
+        ],
+        "sources": [
+          {
+            "name": "NDR",
+            "url": "https://www.ndr.de/nachrichten/hamburg/hamburgs-finanzsenator-dressel-kritisiert-bund-wegen-steuerpolitik,steuer-204.html",
+            "publishedAt": "2026-12-28T15:35:35+00:00",
+            "tier": 1
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": true,
+        "score": 6.518,
+        "firstSeen": "2026-12-28T17:26:39.443213+00:00"
       },
       {
         "id": "c2b0277ff939",
@@ -884,7 +878,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.925,
+        "score": 5.898,
         "firstSeen": "2026-12-25T12:59:29.396544+00:00"
       },
       {
@@ -919,7 +913,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.912,
+        "score": 5.857,
         "firstSeen": "2026-12-27T12:36:28.777975+00:00"
       },
       {
@@ -948,7 +942,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.535,
+        "score": 5.52,
         "firstSeen": "2026-12-25T12:59:29.396544+00:00"
       },
       {
@@ -983,7 +977,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.492,
+        "score": 5.449,
         "firstSeen": "2026-12-26T21:20:54.226935+00:00"
       },
       {
@@ -1012,7 +1006,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.435,
+        "score": 5.423,
         "firstSeen": "2026-12-23T13:01:38.505925+00:00"
       },
       {
@@ -1047,7 +1041,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.365,
+        "score": 5.354,
         "firstSeen": "2026-12-22T22:42:40.036642+00:00"
       },
       {
@@ -1082,7 +1076,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.358,
+        "score": 5.348,
         "firstSeen": "2026-12-22T22:42:40.036642+00:00"
       },
       {
@@ -1117,7 +1111,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.352,
+        "score": 5.342,
         "firstSeen": "2026-12-22T22:42:40.036642+00:00"
       },
       {
@@ -1147,7 +1141,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.341,
+        "score": 5.331,
         "firstSeen": "2026-12-22T22:42:40.036642+00:00"
       },
       {
@@ -1182,7 +1176,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.321,
+        "score": 5.312,
         "firstSeen": "2026-12-22T13:25:17.026792+00:00"
       },
       {
@@ -1218,7 +1212,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.282,
+        "score": 5.245,
         "firstSeen": "2026-12-26T12:21:42.834776+00:00"
       },
       {
@@ -1248,7 +1242,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 4.447,
+        "score": 4.435,
         "firstSeen": "2026-12-23T13:01:38.505925+00:00"
       },
       {
@@ -1283,7 +1277,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 4.37,
+        "score": 4.36,
         "firstSeen": "2026-12-22T22:42:40.036642+00:00"
       },
       {
@@ -1312,7 +1306,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 4.257,
+        "score": 4.238,
         "firstSeen": "2026-12-24T13:10:31.255121+00:00"
       }
     ],
@@ -1344,7 +1338,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 9.45,
+        "score": 9.443,
         "firstSeen": "2026-12-17T13:55:53.308155+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": true
@@ -1375,8 +1369,8 @@
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
-        "isNew": true,
-        "score": 8.478,
+        "isNew": false,
+        "score": 8.451,
         "firstSeen": "2026-12-28T15:29:11.389034+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": false
@@ -1407,7 +1401,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 8.478,
+        "score": 8.451,
         "firstSeen": "2026-10-22T12:43:18.265463+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": false
@@ -1437,8 +1431,8 @@
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
-        "isNew": true,
-        "score": 7.178,
+        "isNew": false,
+        "score": 7.151,
         "firstSeen": "2026-12-28T15:29:11.389034+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": false
@@ -1470,7 +1464,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.907,
+        "score": 6.896,
         "firstSeen": "2026-12-21T23:59:47.708301+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": false
@@ -1502,7 +1496,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.366,
+        "score": 6.359,
         "firstSeen": "2026-12-16T16:39:13.939621+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": false
@@ -1532,8 +1526,8 @@
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
-        "isNew": true,
-        "score": 6.278,
+        "isNew": false,
+        "score": 6.251,
         "firstSeen": "2026-12-28T15:29:11.389034+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": false
@@ -1562,8 +1556,8 @@
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
-        "isNew": true,
-        "score": 6.178,
+        "isNew": false,
+        "score": 6.151,
         "firstSeen": "2026-12-28T15:29:11.389034+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": false
@@ -1592,8 +1586,8 @@
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
-        "isNew": true,
-        "score": 6.178,
+        "isNew": false,
+        "score": 6.151,
         "firstSeen": "2026-12-28T15:29:11.389034+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": false
@@ -1625,7 +1619,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.067,
+        "score": 6.064,
         "firstSeen": "2026-11-06T14:44:19.438149+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": false
@@ -1655,7 +1649,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.06,
+        "score": 6.047,
         "firstSeen": "2026-12-22T13:25:17.026792+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": false
@@ -1687,7 +1681,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.026,
+        "score": 6.023,
         "firstSeen": "2026-12-10T21:54:52.617841+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": false
@@ -1717,7 +1711,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.907,
+        "score": 5.896,
         "firstSeen": "2026-12-21T23:59:47.708301+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": false
@@ -1747,7 +1741,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.366,
+        "score": 5.359,
         "firstSeen": "2026-12-16T16:39:13.939621+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": false
@@ -1778,7 +1772,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.954,
+        "score": 3.938,
         "firstSeen": "2026-12-23T22:31:29.454142+00:00",
         "evidence": "trade_press",
         "matridermRelevant": false
@@ -1808,7 +1802,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.415,
+        "score": 3.406,
         "firstSeen": "2026-12-18T21:32:42.032628+00:00",
         "evidence": "trade_press",
         "matridermRelevant": false
@@ -1838,7 +1832,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 2.133,
+        "score": 2.124,
         "firstSeen": "2026-12-18T21:32:42.032628+00:00",
         "evidence": "trade_press",
         "matridermRelevant": false
@@ -1876,7 +1870,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 2.045,
+        "score": 2.029,
         "firstSeen": "2026-12-23T22:31:29.454142+00:00",
         "evidence": "trade_press",
         "matridermRelevant": false
@@ -1908,7 +1902,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 4.667,
+        "score": 4.636,
         "firstSeen": "2026-12-25T22:26:29.835446+00:00",
         "kind": "video",
         "video": {
@@ -1945,7 +1939,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 4.49,
+        "score": 4.433,
         "firstSeen": "2026-12-27T12:36:28.777975+00:00",
         "kind": "article"
       },
@@ -1974,7 +1968,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 4.437,
+        "score": 4.382,
         "firstSeen": "2026-12-27T12:36:28.777975+00:00",
         "kind": "article"
       },
@@ -2003,7 +1997,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 4.138,
+        "score": 4.123,
         "firstSeen": "2026-12-23T22:31:29.454142+00:00",
         "kind": "video",
         "video": {
@@ -2015,39 +2009,39 @@
         }
       },
       {
-        "id": "7e75c80a0b3f",
+        "id": "9cc322daaec0",
         "category": "growth",
         "lang": "en",
-        "title": "Clean Energy Got 99% Cheaper. Why Aren’t We Using It More? | Tom Steyer, Amy Harder | TED",
-        "summary": "Energy from solar, wind and batteries now undercuts fossil fuels on price across much of the world. So why is the US racing to build natural gas plants to power the AI boom?",
+        "title": "Why Your Best Investment Choice Is to Go Clean | Emmanuel Lagarrigue | TED",
+        "summary": "Climate investor Emmanuel Lagarrigue says there's one idea he can't accept: that solving climate change has to come at a cost. As the leader of a multibillion-dollar global fund that invests in climate solutions, he busts the myth of the “green premium” and…",
         "needsSummary": true,
         "readMore": null,
-        "url": "https://www.youtube.com/watch?v=rctEOVDSdYw",
-        "publishedAt": "2026-12-21T16:00:30+00:00",
+        "url": "https://www.youtube.com/watch?v=bOYrhStFEAA",
+        "publishedAt": "2026-12-28T16:00:00+00:00",
         "subtopics": [
-          "AI & smart tools",
+          "Leadership",
           "Personal finance"
         ],
         "sources": [
           {
             "name": "TED",
-            "url": "https://www.youtube.com/watch?v=rctEOVDSdYw",
-            "publishedAt": "2026-12-21T16:00:30+00:00",
+            "url": "https://www.youtube.com/watch?v=bOYrhStFEAA",
+            "publishedAt": "2026-12-28T16:00:00+00:00",
             "tier": 2
           }
         ],
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
-        "isNew": false,
-        "score": 3.848,
-        "firstSeen": "2026-12-21T16:30:52.954238+00:00",
+        "isNew": true,
+        "score": 3.898,
+        "firstSeen": "2026-12-28T17:26:39.443213+00:00",
         "kind": "video",
         "video": {
-          "id": "rctEOVDSdYw",
-          "thumbUrl": "https://i3.ytimg.com/vi/rctEOVDSdYw/hqdefault.jpg",
+          "id": "bOYrhStFEAA",
+          "thumbUrl": "https://i3.ytimg.com/vi/bOYrhStFEAA/hqdefault.jpg",
           "duration": null,
-          "watchUrl": "https://www.youtube.com/watch?v=rctEOVDSdYw",
+          "watchUrl": "https://www.youtube.com/watch?v=bOYrhStFEAA",
           "channel": "TED"
         }
       },
@@ -2077,7 +2071,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.808,
+        "score": 3.806,
         "firstSeen": "2026-12-24T22:27:35.464851+00:00",
         "kind": "video",
         "video": {
@@ -2113,7 +2107,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.76,
+        "score": 3.724,
         "firstSeen": "2026-12-26T12:21:42.834776+00:00",
         "kind": "article"
       },
@@ -2144,7 +2138,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.649,
+        "score": 3.639,
         "firstSeen": "2026-12-22T22:42:40.036642+00:00",
         "kind": "video",
         "video": {
@@ -2180,8 +2174,37 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.532,
+        "score": 3.502,
         "firstSeen": "2026-12-25T22:26:29.835446+00:00",
+        "kind": "article"
+      },
+      {
+        "id": "1b4114ac26e3",
+        "category": "growth",
+        "lang": "en",
+        "title": "AI is giving people an extreme case of future shock",
+        "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what…",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+        "publishedAt": "2026-12-24T10:00:00+00:00",
+        "subtopics": [
+          "AI & smart tools"
+        ],
+        "sources": [
+          {
+            "name": "MIT Technology Review",
+            "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+            "publishedAt": "2026-12-24T10:00:00+00:00",
+            "tier": 2
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": false,
+        "score": 3.444,
+        "firstSeen": "2026-12-24T13:10:31.255121+00:00",
         "kind": "article"
       },
       {
@@ -2234,37 +2257,8 @@
           }
         ],
         "isNew": false,
-        "score": 3.469,
+        "score": 3.441,
         "firstSeen": "2026-12-26T13:55:33.102435+00:00",
-        "kind": "article"
-      },
-      {
-        "id": "1b4114ac26e3",
-        "category": "growth",
-        "lang": "en",
-        "title": "AI is giving people an extreme case of future shock",
-        "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what…",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
-        "publishedAt": "2026-12-24T10:00:00+00:00",
-        "subtopics": [
-          "AI & smart tools"
-        ],
-        "sources": [
-          {
-            "name": "MIT Technology Review",
-            "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
-            "publishedAt": "2026-12-24T10:00:00+00:00",
-            "tier": 2
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 3.463,
-        "firstSeen": "2026-12-24T13:10:31.255121+00:00",
         "kind": "article"
       },
       {
@@ -2292,7 +2286,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.332,
+        "score": 3.331,
         "firstSeen": "2026-12-16T01:51:45.315679+00:00",
         "kind": "video",
         "video": {
@@ -2328,7 +2322,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.314,
+        "score": 3.3,
         "firstSeen": "2026-12-23T22:31:29.454142+00:00",
         "kind": "article"
       },
@@ -2357,7 +2351,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.286,
+        "score": 3.272,
         "firstSeen": "2026-12-23T14:35:18.762031+00:00",
         "kind": "article"
       },
@@ -2386,7 +2380,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.167,
+        "score": 3.166,
         "firstSeen": "2026-12-05T00:35:25.315067+00:00",
         "kind": "video",
         "video": {
@@ -2422,7 +2416,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.162,
+        "score": 3.161,
         "firstSeen": "2026-12-05T00:35:25.315067+00:00",
         "kind": "video",
         "video": {
@@ -2458,7 +2452,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.14,
+        "score": 3.13,
         "firstSeen": "2026-12-22T14:45:07.189205+00:00",
         "kind": "article"
       },
@@ -2488,7 +2482,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 2.967,
+        "score": 2.954,
         "firstSeen": "2026-12-23T13:01:38.505925+00:00",
         "kind": "article"
       },
@@ -2517,7 +2511,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 2.899,
+        "score": 2.888,
         "firstSeen": "2026-12-23T13:01:38.505925+00:00",
         "kind": "article"
       },
@@ -2546,7 +2540,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 2.899,
+        "score": 2.887,
         "firstSeen": "2026-12-23T13:01:38.505925+00:00",
         "kind": "article"
       },
@@ -2576,7 +2570,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 2.779,
+        "score": 2.771,
         "firstSeen": "2026-12-22T01:09:50.581647+00:00",
         "kind": "article"
       },
@@ -2607,7 +2601,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 2.779,
+        "score": 2.771,
         "firstSeen": "2026-12-21T23:59:47.708301+00:00",
         "kind": "article"
       },
@@ -2638,7 +2632,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 2.659,
+        "score": 2.658,
         "firstSeen": "2026-12-22T14:45:07.189205+00:00",
         "kind": "article"
       },
@@ -2667,7 +2661,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 2.56,
+        "score": 2.558,
         "firstSeen": "2026-12-17T12:17:29.022106+00:00",
         "kind": "article"
       },
@@ -2698,7 +2692,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 2.415,
+        "score": 2.414,
         "firstSeen": "2026-12-08T17:36:12.946601+00:00",
         "kind": "article"
       },
@@ -2728,7 +2722,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 2.322,
+        "score": 2.321,
         "firstSeen": "2026-12-02T01:05:02.818586+00:00",
         "kind": "article"
       },
@@ -2758,7 +2752,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 2.249,
+        "score": 2.248,
         "firstSeen": "2026-11-24T16:54:51.322543+00:00",
         "kind": "article"
       },
@@ -2787,7 +2781,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 2.203,
+        "score": 2.202,
         "firstSeen": "2026-11-19T15:10:34.976582+00:00",
         "kind": "article"
       },
@@ -2909,7 +2903,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 2.095,
+        "score": 2.094,
         "firstSeen": "2026-11-03T14:48:50.268381+00:00",
         "kind": "article"
       },
@@ -2970,7 +2964,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 2.032,
+        "score": 2.031,
         "firstSeen": "2026-10-20T10:52:48.540736+00:00",
         "kind": "article"
       },
@@ -3041,7 +3035,7 @@
     {
       "id": "tagesschau-wirtschaft",
       "ok": true,
-      "items": 18,
+      "items": 19,
       "error": null
     },
     {
@@ -3184,8 +3178,8 @@
     }
   ],
   "filteredOut": {
-    "football": 52,
-    "news": 62,
+    "football": 56,
+    "news": 59,
     "medical": 11,
     "growth": 55
   }
