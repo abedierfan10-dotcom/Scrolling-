@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T13:36:56.943896+00:00",
+  "generatedAt": "2026-12-30T14:50:29.605693+00:00",
   "windowsDays": {
     "football": 3,
     "news": 7,
@@ -32,8 +32,8 @@
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
-        "isNew": true,
-        "score": 11.945,
+        "isNew": false,
+        "score": 11.843,
         "firstSeen": "2026-12-30T13:36:56.943896+00:00"
       },
       {
@@ -61,8 +61,8 @@
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
-        "isNew": true,
-        "score": 9.146,
+        "isNew": false,
+        "score": 9.036,
         "firstSeen": "2026-12-30T13:36:56.943896+00:00"
       },
       {
@@ -91,7 +91,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.721,
+        "score": 6.65,
         "firstSeen": "2026-12-29T23:01:35.443492+00:00"
       },
       {
@@ -127,7 +127,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.5,
+        "score": 5.479,
         "firstSeen": "2026-12-28T15:29:11.389034+00:00",
         "transfer": "RUMOUR"
       },
@@ -157,7 +157,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.304,
+        "score": 5.229,
         "firstSeen": "2026-12-29T23:01:35.443492+00:00"
       },
       {
@@ -186,7 +186,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.274,
+        "score": 5.2,
         "firstSeen": "2026-12-29T23:01:35.443492+00:00"
       },
       {
@@ -215,7 +215,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.274,
+        "score": 5.2,
         "firstSeen": "2026-12-29T23:01:35.443492+00:00"
       },
       {
@@ -244,7 +244,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.267,
+        "score": 5.193,
         "firstSeen": "2026-12-29T23:01:35.443492+00:00"
       },
       {
@@ -273,7 +273,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.214,
+        "score": 5.143,
         "firstSeen": "2026-12-29T23:01:35.443492+00:00"
       },
       {
@@ -302,11 +302,46 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.623,
+        "score": 3.597,
         "firstSeen": "2026-12-28T17:26:39.443213+00:00"
       }
     ],
     "news": [
+      {
+        "id": "86ed95221ea4",
+        "category": "news",
+        "lang": "de",
+        "title": "Marktbericht: DAX beendet Börsenjahr mit deutlichem Plus",
+        "summary": "Ein Börsenjahr mit vielen Überraschungen geht zu Ende. Der DAX hat sich zum Schluss noch einmal kräftig nach oben gearbeitet.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-endspurt-100.html",
+        "publishedAt": "2026-12-30T14:15:59+00:00",
+        "subtopics": [
+          "Germany",
+          "Markets"
+        ],
+        "sources": [
+          {
+            "name": "Tagesschau",
+            "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-endspurt-100.html",
+            "publishedAt": "2026-12-30T14:15:59+00:00",
+            "tier": 1
+          },
+          {
+            "name": "Tagesschau",
+            "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-endspurt-100.html",
+            "publishedAt": "2026-12-30T14:15:59+00:00",
+            "tier": 1
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": false,
+        "score": 7.974,
+        "firstSeen": "2026-12-30T13:36:56.943896+00:00"
+      },
       {
         "id": "0b799f5dc196",
         "category": "news",
@@ -332,8 +367,8 @@
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
-        "isNew": true,
-        "score": 7.943,
+        "isNew": false,
+        "score": 7.89,
         "firstSeen": "2026-12-30T13:36:56.943896+00:00"
       },
       {
@@ -361,8 +396,8 @@
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
-        "isNew": true,
-        "score": 7.939,
+        "isNew": false,
+        "score": 7.886,
         "firstSeen": "2026-12-30T13:36:56.943896+00:00"
       },
       {
@@ -396,8 +431,8 @@
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
-        "isNew": true,
-        "score": 7.899,
+        "isNew": false,
+        "score": 7.846,
         "firstSeen": "2026-12-30T13:36:56.943896+00:00"
       },
       {
@@ -431,43 +466,8 @@
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
-        "isNew": true,
-        "score": 7.817,
-        "firstSeen": "2026-12-30T13:36:56.943896+00:00"
-      },
-      {
-        "id": "86ed95221ea4",
-        "category": "news",
-        "lang": "de",
-        "title": "Marktbericht: DAX startet kleinen Endspurt",
-        "summary": "Fast sah es so aus, als könnte dem DAX zum Jahresende die Puste ausgehen. Doch allen Unkenrufen zum Trotz konnte der Deutsche Aktienindex zu Handelsbeginn leicht zulegen.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-endspurt-100.html",
-        "publishedAt": "2026-12-30T08:58:05+00:00",
-        "subtopics": [
-          "Germany",
-          "Markets"
-        ],
-        "sources": [
-          {
-            "name": "Tagesschau",
-            "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-endspurt-100.html",
-            "publishedAt": "2026-12-30T08:58:05+00:00",
-            "tier": 1
-          },
-          {
-            "name": "Tagesschau",
-            "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-endspurt-100.html",
-            "publishedAt": "2026-12-30T08:58:05+00:00",
-            "tier": 1
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": true,
-        "score": 7.8,
+        "isNew": false,
+        "score": 7.766,
         "firstSeen": "2026-12-30T13:36:56.943896+00:00"
       },
       {
@@ -495,37 +495,8 @@
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
-        "isNew": true,
-        "score": 7.723,
-        "firstSeen": "2026-12-30T13:36:56.943896+00:00"
-      },
-      {
-        "id": "aba4f6b1915e",
-        "category": "news",
-        "lang": "de",
-        "title": "Illegale Böller-Explosion in Hamburger Hausflur: Türen beschädigt",
-        "summary": "Nach Angaben des Lagezentrums war die Detonation so stark, dass Wohnungstüren teilweise aus der Verankerung gerissen wurden.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.ndr.de/nachrichten/hamburg/illegale-boeller-explosion-in-hamburger-hausflur-tueren-beschaedigt,kurzehh-5292.html",
-        "publishedAt": "2026-12-30T05:12:43+00:00",
-        "subtopics": [
-          "Hamburg",
-          "Conflict"
-        ],
-        "sources": [
-          {
-            "name": "NDR",
-            "url": "https://www.ndr.de/nachrichten/hamburg/illegale-boeller-explosion-in-hamburger-hausflur-tueren-beschaedigt,kurzehh-5292.html",
-            "publishedAt": "2026-12-30T05:12:43+00:00",
-            "tier": 1
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": true,
-        "score": 7.247,
+        "isNew": false,
+        "score": 7.674,
         "firstSeen": "2026-12-30T13:36:56.943896+00:00"
       },
       {
@@ -560,7 +531,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 7.143,
+        "score": 7.105,
         "firstSeen": "2026-12-29T15:34:04.423610+00:00"
       },
       {
@@ -590,7 +561,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 7.061,
+        "score": 7.024,
         "firstSeen": "2026-12-29T14:28:47.832642+00:00"
       },
       {
@@ -625,7 +596,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 7.051,
+        "score": 7.014,
         "firstSeen": "2026-12-29T14:28:47.832642+00:00"
       },
       {
@@ -654,7 +625,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.962,
+        "score": 6.926,
         "firstSeen": "2026-12-29T14:28:47.832642+00:00"
       },
       {
@@ -689,7 +660,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.93,
+        "score": 6.895,
         "firstSeen": "2026-12-29T14:28:47.832642+00:00"
       },
       {
@@ -724,7 +695,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.836,
+        "score": 6.796,
         "firstSeen": "2026-12-29T01:27:03.009135+00:00"
       },
       {
@@ -753,7 +724,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.81,
+        "score": 6.77,
         "firstSeen": "2026-12-29T23:01:35.443492+00:00"
       },
       {
@@ -782,7 +753,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.81,
+        "score": 6.77,
         "firstSeen": "2026-12-29T14:28:47.832642+00:00"
       },
       {
@@ -811,7 +782,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.59,
+        "score": 6.561,
         "firstSeen": "2026-12-29T01:27:03.009135+00:00"
       },
       {
@@ -838,8 +809,8 @@
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
-        "isNew": true,
-        "score": 6.535,
+        "isNew": false,
+        "score": 6.482,
         "firstSeen": "2026-12-30T13:36:56.943896+00:00"
       },
       {
@@ -868,7 +839,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.482,
+        "score": 6.455,
         "firstSeen": "2026-12-28T15:29:11.389034+00:00"
       },
       {
@@ -896,8 +867,8 @@
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
-        "isNew": true,
-        "score": 6.421,
+        "isNew": false,
+        "score": 6.37,
         "firstSeen": "2026-12-30T13:36:56.943896+00:00"
       },
       {
@@ -926,7 +897,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.372,
+        "score": 6.347,
         "firstSeen": "2026-12-28T15:29:11.389034+00:00"
       },
       {
@@ -961,7 +932,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.349,
+        "score": 6.325,
         "firstSeen": "2026-12-28T15:29:11.389034+00:00"
       },
       {
@@ -988,8 +959,8 @@
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
-        "isNew": true,
-        "score": 6.298,
+        "isNew": false,
+        "score": 6.249,
         "firstSeen": "2026-12-30T13:36:56.943896+00:00"
       },
       {
@@ -1029,8 +1000,8 @@
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
-        "isNew": true,
-        "score": 6.022,
+        "isNew": false,
+        "score": 5.973,
         "firstSeen": "2026-12-30T13:36:56.943896+00:00"
       },
       {
@@ -1071,7 +1042,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.97,
+        "score": 5.934,
         "firstSeen": "2026-12-29T14:28:47.832642+00:00"
       },
       {
@@ -1100,7 +1071,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.709,
+        "score": 5.658,
         "firstSeen": "2026-12-29T23:01:35.443492+00:00"
       },
       {
@@ -1135,7 +1106,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.465,
+        "score": 5.457,
         "firstSeen": "2026-12-25T12:59:29.396544+00:00"
       },
       {
@@ -1170,7 +1141,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.332,
+        "score": 5.308,
         "firstSeen": "2026-12-28T15:29:11.389034+00:00"
       },
       {
@@ -1205,7 +1176,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 4.963,
+        "score": 4.945,
         "firstSeen": "2026-12-27T12:36:28.777975+00:00"
       },
       {
@@ -1240,7 +1211,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 4.751,
+        "score": 4.738,
         "firstSeen": "2026-12-26T21:20:54.226935+00:00"
       },
       {
@@ -1276,7 +1247,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 4.645,
+        "score": 4.634,
         "firstSeen": "2026-12-26T12:21:42.834776+00:00"
       },
       {
@@ -1305,7 +1276,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.931,
+        "score": 3.925,
         "firstSeen": "2026-12-24T13:10:31.255121+00:00"
       }
     ],
@@ -1337,7 +1308,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 9.297,
+        "score": 9.293,
         "firstSeen": "2026-12-17T13:55:53.308155+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": true
@@ -1368,7 +1339,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 7.91,
+        "score": 7.897,
         "firstSeen": "2026-10-22T12:43:18.265463+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": false
@@ -1400,7 +1371,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 7.91,
+        "score": 7.897,
         "firstSeen": "2026-12-28T15:29:11.389034+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": false
@@ -1431,7 +1402,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 7.189,
+        "score": 7.174,
         "firstSeen": "2026-12-29T14:28:47.832642+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": false
@@ -1463,7 +1434,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.66,
+        "score": 6.655,
         "firstSeen": "2026-12-21T23:59:47.708301+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": false
@@ -1494,7 +1465,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.61,
+        "score": 6.597,
         "firstSeen": "2026-12-28T15:29:11.389034+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": false
@@ -1526,7 +1497,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.23,
+        "score": 6.226,
         "firstSeen": "2026-12-16T16:39:13.939621+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": false
@@ -1558,7 +1529,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.992,
+        "score": 5.99,
         "firstSeen": "2026-11-06T14:44:19.438149+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": false
@@ -1588,7 +1559,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.782,
+        "score": 5.775,
         "firstSeen": "2026-12-22T13:25:17.026792+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": false
@@ -1619,7 +1590,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.71,
+        "score": 5.697,
         "firstSeen": "2026-12-28T15:29:11.389034+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": false
@@ -1649,7 +1620,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.66,
+        "score": 5.655,
         "firstSeen": "2026-12-21T23:59:47.708301+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": false
@@ -1679,7 +1650,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.61,
+        "score": 5.597,
         "firstSeen": "2026-12-28T15:29:11.389034+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": false
@@ -1709,7 +1680,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.61,
+        "score": 5.597,
         "firstSeen": "2026-12-28T15:29:11.389034+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": false
@@ -1739,7 +1710,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.23,
+        "score": 5.226,
         "firstSeen": "2026-12-16T16:39:13.939621+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": false
@@ -1770,7 +1741,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.616,
+        "score": 3.608,
         "firstSeen": "2026-12-23T22:31:29.454142+00:00",
         "evidence": "trade_press",
         "matridermRelevant": false
@@ -1800,7 +1771,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.228,
+        "score": 3.223,
         "firstSeen": "2026-12-18T21:32:42.032628+00:00",
         "evidence": "trade_press",
         "matridermRelevant": false
@@ -1830,7 +1801,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 1.942,
+        "score": 1.937,
         "firstSeen": "2026-12-18T21:32:42.032628+00:00",
         "evidence": "trade_press",
         "matridermRelevant": false
@@ -1868,7 +1839,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 1.709,
+        "score": 1.701,
         "firstSeen": "2026-12-23T22:31:29.454142+00:00",
         "evidence": "trade_press",
         "matridermRelevant": false
@@ -1899,8 +1870,8 @@
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
-        "isNew": true,
-        "score": 5.461,
+        "isNew": false,
+        "score": 5.408,
         "firstSeen": "2026-12-30T13:36:56.943896+00:00",
         "kind": "article"
       },
@@ -1928,8 +1899,8 @@
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
-        "isNew": true,
-        "score": 5.004,
+        "isNew": false,
+        "score": 4.959,
         "firstSeen": "2026-12-30T13:36:56.943896+00:00",
         "kind": "article"
       },
@@ -1957,8 +1928,8 @@
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
-        "isNew": true,
-        "score": 4.998,
+        "isNew": false,
+        "score": 4.953,
         "firstSeen": "2026-12-30T13:36:56.943896+00:00",
         "kind": "article"
       },
@@ -1995,7 +1966,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 4.822,
+        "score": 4.78,
         "firstSeen": "2026-12-21T14:07:16.834929+00:00",
         "kind": "article"
       },
@@ -2024,7 +1995,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 4.789,
+        "score": 4.753,
         "firstSeen": "2026-12-29T14:28:47.832642+00:00",
         "kind": "article"
       },
@@ -2055,7 +2026,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 4.572,
+        "score": 4.535,
         "firstSeen": "2026-12-29T14:28:47.832642+00:00",
         "kind": "article"
       },
@@ -2084,7 +2055,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 4.137,
+        "score": 4.127,
         "firstSeen": "2026-12-25T22:26:29.835446+00:00",
         "kind": "video",
         "video": {
@@ -2121,7 +2092,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.88,
+        "score": 3.879,
         "firstSeen": "2026-12-29T23:01:35.443492+00:00",
         "kind": "video",
         "video": {
@@ -2157,7 +2128,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.871,
+        "score": 3.866,
         "firstSeen": "2026-12-23T22:31:29.454142+00:00",
         "kind": "video",
         "video": {
@@ -2194,7 +2165,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.854,
+        "score": 3.853,
         "firstSeen": "2026-12-28T17:26:39.443213+00:00",
         "kind": "video",
         "video": {
@@ -2231,7 +2202,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.766,
+        "score": 3.765,
         "firstSeen": "2026-12-24T22:27:35.464851+00:00",
         "kind": "video",
         "video": {
@@ -2269,7 +2240,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.577,
+        "score": 3.576,
         "firstSeen": "2026-12-29T15:34:04.423610+00:00",
         "kind": "video",
         "video": {
@@ -2306,7 +2277,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.502,
+        "score": 3.484,
         "firstSeen": "2026-12-27T12:36:28.777975+00:00",
         "kind": "article"
       },
@@ -2335,7 +2306,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.475,
+        "score": 3.458,
         "firstSeen": "2026-12-27T12:36:28.777975+00:00",
         "kind": "article"
       },
@@ -2364,7 +2335,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.299,
+        "score": 3.298,
         "firstSeen": "2026-12-16T01:51:45.315679+00:00",
         "kind": "video",
         "video": {
@@ -2436,7 +2407,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.138,
+        "score": 3.137,
         "firstSeen": "2026-12-05T00:35:25.315067+00:00",
         "kind": "video",
         "video": {
@@ -2446,35 +2417,6 @@
           "watchUrl": "https://www.youtube.com/watch?v=O2NZbIlHUB4",
           "channel": "Y Combinator"
         }
-      },
-      {
-        "id": "dd8a7e0f9141",
-        "category": "growth",
-        "lang": "en",
-        "title": "Quoting Sholto Douglas, Anthropic",
-        "summary": "5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see pic 2 ) - we are making progress, but haven't fixed the…",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
-        "publishedAt": "2026-12-26T05:10:47+00:00",
-        "subtopics": [
-          "AI & smart tools"
-        ],
-        "sources": [
-          {
-            "name": "Simon Willison",
-            "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
-            "publishedAt": "2026-12-26T05:10:47+00:00",
-            "tier": 3
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 3.134,
-        "firstSeen": "2026-12-26T12:21:42.834776+00:00",
-        "kind": "article"
       },
       {
         "id": "1b4114ac26e3",
@@ -2501,8 +2443,37 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.134,
+        "score": 3.127,
         "firstSeen": "2026-12-24T13:10:31.255121+00:00",
+        "kind": "article"
+      },
+      {
+        "id": "dd8a7e0f9141",
+        "category": "growth",
+        "lang": "en",
+        "title": "Quoting Sholto Douglas, Anthropic",
+        "summary": "5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see pic 2 ) - we are making progress, but haven't fixed the…",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+        "publishedAt": "2026-12-26T05:10:47+00:00",
+        "subtopics": [
+          "AI & smart tools"
+        ],
+        "sources": [
+          {
+            "name": "Simon Willison",
+            "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+            "publishedAt": "2026-12-26T05:10:47+00:00",
+            "tier": 3
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": false,
+        "score": 3.123,
+        "firstSeen": "2026-12-26T12:21:42.834776+00:00",
         "kind": "article"
       },
       {
@@ -2530,7 +2501,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.072,
+        "score": 3.07,
         "firstSeen": "2026-12-29T14:28:47.832642+00:00",
         "kind": "article"
       },
@@ -2559,7 +2530,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.019,
+        "score": 3.01,
         "firstSeen": "2026-12-25T22:26:29.835446+00:00",
         "kind": "article"
       },
@@ -2613,7 +2584,7 @@
           }
         ],
         "isNew": false,
-        "score": 2.988,
+        "score": 2.979,
         "firstSeen": "2026-12-26T13:55:33.102435+00:00",
         "kind": "article"
       },
@@ -2644,7 +2615,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 2.62,
+        "score": 2.619,
         "firstSeen": "2026-12-22T14:45:07.189205+00:00",
         "kind": "article"
       },
@@ -2673,7 +2644,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 2.525,
+        "score": 2.524,
         "firstSeen": "2026-12-17T12:17:29.022106+00:00",
         "kind": "article"
       },
@@ -2704,45 +2675,8 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 2.388,
+        "score": 2.387,
         "firstSeen": "2026-12-08T17:36:12.946601+00:00",
-        "kind": "article"
-      },
-      {
-        "id": "126aa063fc33",
-        "category": "growth",
-        "lang": "en",
-        "title": "View the I-Frame vs. S-Frame Roundtable Discussion",
-        "summary": "Applied behavioral scientists believe their work can influence people’s lives for the better. But what is the most effective way to make that happen?",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://behavioralscientist.org/view-the-i-frame-vs-s-frame-roundtable-discussion/",
-        "publishedAt": "2026-10-15T10:09:45+00:00",
-        "subtopics": [
-          "Productivity & systems",
-          "Communication",
-          "Presentation & speaking"
-        ],
-        "sources": [
-          {
-            "name": "Behavioral Scientist",
-            "url": "https://behavioralscientist.org/view-the-i-frame-vs-s-frame-roundtable-discussion/",
-            "publishedAt": "2026-10-15T10:09:45+00:00",
-            "tier": 2
-          },
-          {
-            "name": "Behavioral Scientist",
-            "url": "https://behavioralscientist.org/frontiers-a-roundtable-discussion-on-the-i-frame-vs-s-frame-debate/",
-            "publishedAt": "2026-10-06T22:08:36+00:00",
-            "tier": 2
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 2.309,
-        "firstSeen": "2026-10-07T12:34:32.938707+00:00",
         "kind": "article"
       },
       {
@@ -2771,7 +2705,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 2.3,
+        "score": 2.299,
         "firstSeen": "2026-12-02T01:05:02.818586+00:00",
         "kind": "article"
       },
@@ -2801,7 +2735,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 2.231,
+        "score": 2.23,
         "firstSeen": "2026-11-24T16:54:51.322543+00:00",
         "kind": "article"
       },
@@ -2922,7 +2856,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 2.095,
+        "score": 2.094,
         "firstSeen": "2026-11-05T13:55:33.610822+00:00",
         "kind": "article"
       },
@@ -2952,7 +2886,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 2.085,
+        "score": 2.084,
         "firstSeen": "2026-11-03T14:48:50.268381+00:00",
         "kind": "article"
       },
@@ -3154,9 +3088,9 @@
     },
     {
       "id": "behavioral-scientist",
-      "ok": true,
-      "items": 10,
-      "error": null
+      "ok": false,
+      "items": 0,
+      "error": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "id": "onefutureuseful",
@@ -3196,8 +3130,8 @@
     }
   ],
   "filteredOut": {
-    "football": 64,
-    "news": 54,
+    "football": 63,
+    "news": 55,
     "medical": 11,
     "growth": 54
   }
