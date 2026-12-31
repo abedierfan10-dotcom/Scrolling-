@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T23:14:13.567351+00:00",
+  "generatedAt": "2026-12-31T00:15:24.102838+00:00",
   "windowsDays": {
     "football": 3,
     "news": 7,
@@ -33,7 +33,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 11.251,
+        "score": 11.19,
         "firstSeen": "2026-12-30T13:36:56.943896+00:00"
       },
       {
@@ -41,20 +41,26 @@
         "category": "football",
         "lang": "en",
         "title": "Brooks helps Bournemouth beat Crystal Palace to end winless run",
-        "summary": "David Brooks scores his first Premier League goal in 12 months to help Bournemouth beat Crystal Palace 2-0 at Selhurst Park in the Premier League, to end a run of seven games without a win across all competitions.",
+        "summary": "Just when Thomas Frank thought Crystal Palace were starting to find their groove, a damaging defeat by a resurgent Bournemouth sucked the wind out of their sails. Marco Rose’s side were good value for their first victory in eight matches in all competitions…",
         "needsSummary": true,
         "readMore": null,
         "url": "https://www.bbc.co.uk/sport/football/videos/cq8j4kkkkrpzo?at_medium=RSS&at_campaign=rss",
         "publishedAt": "2026-12-30T22:33:08+00:00",
         "subtopics": [
           "Premier League",
-          "Results"
+          "Transfers"
         ],
         "sources": [
           {
             "name": "BBC Sport",
             "url": "https://www.bbc.co.uk/sport/football/videos/cq8j4kkkkrpzo?at_medium=RSS&at_campaign=rss",
             "publishedAt": "2026-12-30T22:33:08+00:00",
+            "tier": 2
+          },
+          {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/football/2026/dec/30/crystal-palace-bournemouth-premier-league-match-report",
+            "publishedAt": "2026-12-30T22:01:00+00:00",
             "tier": 2
           },
           {
@@ -67,9 +73,10 @@
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
-        "isNew": true,
-        "score": 8.729,
-        "firstSeen": "2026-12-30T23:14:13.567351+00:00"
+        "isNew": false,
+        "score": 9.428,
+        "firstSeen": "2026-12-30T23:14:13.567351+00:00",
+        "transfer": "RUMOUR"
       },
       {
         "id": "4a0481c04b58",
@@ -102,8 +109,8 @@
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
-        "isNew": true,
-        "score": 8.722,
+        "isNew": false,
+        "score": 8.621,
         "firstSeen": "2026-12-30T23:14:13.567351+00:00"
       },
       {
@@ -132,7 +139,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 8.395,
+        "score": 8.329,
         "firstSeen": "2026-12-30T13:36:56.943896+00:00"
       },
       {
@@ -160,8 +167,8 @@
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
-        "isNew": true,
-        "score": 7.853,
+        "isNew": false,
+        "score": 7.753,
         "firstSeen": "2026-12-30T23:14:13.567351+00:00"
       },
       {
@@ -189,39 +196,125 @@
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
-        "isNew": true,
-        "score": 7.821,
+        "isNew": false,
+        "score": 7.723,
         "firstSeen": "2026-12-30T23:14:13.567351+00:00"
       },
       {
-        "id": "a6abf9d36b7c",
+        "id": "e7cbf81c855d",
         "category": "football",
         "lang": "en",
-        "title": "Transfer Centre LIVE! 'Bellingham signs Real Madrid contract extension'",
-        "summary": "",
+        "title": "Coventry can't afford defensive errors - Warnock",
+        "summary": "Match of the Day pundit Stephen Warnock highlights \"error after error\" in the Coventry City defence as Frank Lampard's side suffer a 3-1 home defeat to Brentford in the Premier League.",
         "needsSummary": true,
         "readMore": null,
-        "url": "https://www.skysports.com/football/live-blog/11095/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
-        "publishedAt": "2026-12-30T15:29:00+00:00",
+        "url": "https://www.bbc.co.uk/sport/football/videos/cwr7788rl9llo?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-31T00:08:36+00:00",
         "subtopics": [
-          "La Liga",
-          "Transfers"
+          "Premier League",
+          "Results"
         ],
         "sources": [
           {
-            "name": "Sky Sports",
-            "url": "https://www.skysports.com/football/live-blog/11095/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
-            "publishedAt": "2026-12-30T15:29:00+00:00",
+            "name": "BBC Sport",
+            "url": "https://www.bbc.co.uk/sport/football/videos/cwr7788rl9llo?at_medium=RSS&at_campaign=rss",
+            "publishedAt": "2026-12-31T00:08:36+00:00",
             "tier": 2
           }
         ],
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
-        "isNew": false,
-        "score": 7.292,
-        "firstSeen": "2026-10-16T20:27:30.951362+00:00",
-        "transfer": "RUMOUR"
+        "isNew": true,
+        "score": 6.488,
+        "firstSeen": "2026-12-31T00:15:24.102838+00:00"
+      },
+      {
+        "id": "f5ff38cc912c",
+        "category": "football",
+        "lang": "en",
+        "title": "How Alisson and Nyoni inspired Liverpool's comeback win over Villa",
+        "summary": "Match of the Day pundits Joe Hart and Stephen Warnock praise Alisson's \"never give up\" mentality and Trey Nyoni's ability to \"learn on the job\" as the duo inspire Liverpool to come from two goals down to beat Aston Villa 5-2 at Villa Park in the Premier…",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.bbc.co.uk/sport/football/videos/cq999pnzr3r7o?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-30T23:59:26+00:00",
+        "subtopics": [
+          "Premier League",
+          "Results"
+        ],
+        "sources": [
+          {
+            "name": "BBC Sport",
+            "url": "https://www.bbc.co.uk/sport/football/videos/cq999pnzr3r7o?at_medium=RSS&at_campaign=rss",
+            "publishedAt": "2026-12-30T23:59:26+00:00",
+            "tier": 2
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": true,
+        "score": 6.472,
+        "firstSeen": "2026-12-31T00:15:24.102838+00:00"
+      },
+      {
+        "id": "397164d3aac3",
+        "category": "football",
+        "lang": "en",
+        "title": "Man Utd starting to play like a Pochettino team - Hart",
+        "summary": "Match of the Day pundit Joe Hart believes Manchester United are starting to implement Mauricio Pochettino's principles of play, highlighting their ability to press as a team in the 2-0 win over Sunderland in the Premier League.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.bbc.co.uk/sport/football/videos/c6m224nj3n0jo?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-30T23:56:18+00:00",
+        "subtopics": [
+          "Premier League",
+          "Results"
+        ],
+        "sources": [
+          {
+            "name": "BBC Sport",
+            "url": "https://www.bbc.co.uk/sport/football/videos/c6m224nj3n0jo?at_medium=RSS&at_campaign=rss",
+            "publishedAt": "2026-12-30T23:56:18+00:00",
+            "tier": 2
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": true,
+        "score": 6.467,
+        "firstSeen": "2026-12-31T00:15:24.102838+00:00"
+      },
+      {
+        "id": "7b60017106c1",
+        "category": "football",
+        "lang": "en",
+        "title": "'I don't agree' - VAR frustrates Emery after Mings red card",
+        "summary": "Aston Villa manager Unai Emery bemoans the role of VAR after Tyrone Mings is sent off in the first half of their 5-2 defeat to Liverpool in the Premier League.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.bbc.co.uk/sport/football/videos/c3x225gggg2ro?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-30T23:32:50+00:00",
+        "subtopics": [
+          "Premier League",
+          "Results"
+        ],
+        "sources": [
+          {
+            "name": "BBC Sport",
+            "url": "https://www.bbc.co.uk/sport/football/videos/c3x225gggg2ro?at_medium=RSS&at_campaign=rss",
+            "publishedAt": "2026-12-30T23:32:50+00:00",
+            "tier": 2
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": true,
+        "score": 6.427,
+        "firstSeen": "2026-12-31T00:15:24.102838+00:00"
       },
       {
         "id": "a83bb0c3dd13",
@@ -248,8 +341,8 @@
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
-        "isNew": true,
-        "score": 6.494,
+        "isNew": false,
+        "score": 6.389,
         "firstSeen": "2026-12-30T23:14:13.567351+00:00"
       },
       {
@@ -277,8 +370,8 @@
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
-        "isNew": true,
-        "score": 6.489,
+        "isNew": false,
+        "score": 6.385,
         "firstSeen": "2026-12-30T23:14:13.567351+00:00"
       },
       {
@@ -306,8 +399,8 @@
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
-        "isNew": true,
-        "score": 6.472,
+        "isNew": false,
+        "score": 6.369,
         "firstSeen": "2026-12-30T23:14:13.567351+00:00"
       },
       {
@@ -335,8 +428,8 @@
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
-        "isNew": true,
-        "score": 6.465,
+        "isNew": false,
+        "score": 6.362,
         "firstSeen": "2026-12-30T23:14:13.567351+00:00"
       },
       {
@@ -364,8 +457,8 @@
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
-        "isNew": true,
-        "score": 6.436,
+        "isNew": false,
+        "score": 6.334,
         "firstSeen": "2026-12-30T23:14:13.567351+00:00"
       },
       {
@@ -393,8 +486,8 @@
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
-        "isNew": true,
-        "score": 6.422,
+        "isNew": false,
+        "score": 6.32,
         "firstSeen": "2026-12-30T23:14:13.567351+00:00"
       },
       {
@@ -402,7 +495,7 @@
         "category": "football",
         "lang": "en",
         "title": "Chiesa leads stunning Liverpool comeback victory as Mings red costs Aston Villa",
-        "summary": "On the opening day of last season, Federico Chiesa popped up to regain Liverpool the lead over Bournemouth with only a couple of minutes of normal time remaining. Liverpool won 4-2 that August night.",
+        "summary": "On the opening day of last season, Federico Chiesa popped up to restore Liverpool’s lead over Bournemouth with only a couple of minutes of normal time remaining. Liverpool won 4-2 that August night .",
         "needsSummary": true,
         "readMore": null,
         "url": "https://www.theguardian.com/football/2026/dec/30/aston-villa-liverpool-premier-league-match-report",
@@ -422,8 +515,8 @@
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
-        "isNew": true,
-        "score": 6.416,
+        "isNew": false,
+        "score": 6.315,
         "firstSeen": "2026-12-30T23:14:13.567351+00:00"
       },
       {
@@ -431,7 +524,7 @@
         "category": "football",
         "lang": "en",
         "title": "Rogers and João Pedro seal dominant Chelsea win at Ipswich after Caicedo double",
-        "summary": "Two years to the day, Ipswich had celebrated their sole home league win of a doomed campaign when beating Chelsea. To be in a similar struggle is disheartening.",
+        "summary": "Two years ago to the day, Ipswich had celebrated their sole home league win of a doomed campaign when beating Chelsea. To be in a similar struggle is disheartening.",
         "needsSummary": true,
         "readMore": null,
         "url": "https://www.theguardian.com/football/2026/dec/30/ipswich-chelsea-premier-league-match-report",
@@ -451,29 +544,29 @@
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
-        "isNew": true,
-        "score": 6.413,
+        "isNew": false,
+        "score": 6.312,
         "firstSeen": "2026-12-30T23:14:13.567351+00:00"
       },
       {
-        "id": "7f172a68a330",
+        "id": "6c5a269c422e",
         "category": "football",
         "lang": "en",
-        "title": "Match of the Day: Premier League highlights",
-        "summary": "All the goals from the final round of Premier League fixtures in 2026.",
+        "title": "Arsenal top, Spurs 15th again - how a 2026 Premier League table would look",
+        "summary": "The Premier League is done for 2026 - but what would a league table for the calendar year look like?",
         "needsSummary": true,
         "readMore": null,
-        "url": "https://www.bbc.co.uk/iplayer/episode/m0035zxm?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-31T00:06:04+00:00",
+        "url": "https://www.bbc.co.uk/sport/football/articles/cr622x74pg6xo?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-30T23:56:42+00:00",
         "subtopics": [
           "Premier League",
-          "Upcoming"
+          "Tables"
         ],
         "sources": [
           {
             "name": "BBC Sport",
-            "url": "https://www.bbc.co.uk/iplayer/episode/m0035zxm?at_medium=RSS&at_campaign=rss",
-            "publishedAt": "2026-12-31T00:06:04+00:00",
+            "url": "https://www.bbc.co.uk/sport/football/articles/cr622x74pg6xo?at_medium=RSS&at_campaign=rss",
+            "publishedAt": "2026-12-30T23:56:42+00:00",
             "tier": 2
           }
         ],
@@ -481,8 +574,8 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": true,
-        "score": 6.0,
-        "firstSeen": "2026-12-30T23:14:13.567351+00:00"
+        "score": 5.968,
+        "firstSeen": "2026-12-31T00:15:24.102838+00:00"
       },
       {
         "id": "55682d63cbcd",
@@ -517,7 +610,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.358,
+        "score": 5.345,
         "firstSeen": "2026-12-28T15:29:11.389034+00:00",
         "transfer": "RUMOUR"
       },
@@ -547,7 +640,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 4.792,
+        "score": 4.747,
         "firstSeen": "2026-12-29T23:01:35.443492+00:00"
       },
       {
@@ -576,7 +669,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 4.77,
+        "score": 4.726,
         "firstSeen": "2026-12-29T23:01:35.443492+00:00"
       },
       {
@@ -605,7 +698,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 4.77,
+        "score": 4.726,
         "firstSeen": "2026-12-29T23:01:35.443492+00:00"
       }
     ],
@@ -641,8 +734,8 @@
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
-        "isNew": true,
-        "score": 7.99,
+        "isNew": false,
+        "score": 7.945,
         "firstSeen": "2026-12-30T23:14:13.567351+00:00"
       },
       {
@@ -676,8 +769,8 @@
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
-        "isNew": true,
-        "score": 7.801,
+        "isNew": false,
+        "score": 7.759,
         "firstSeen": "2026-12-30T23:14:13.567351+00:00"
       },
       {
@@ -705,8 +798,8 @@
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
-        "isNew": true,
-        "score": 7.79,
+        "isNew": false,
+        "score": 7.748,
         "firstSeen": "2026-12-30T23:14:13.567351+00:00"
       },
       {
@@ -740,8 +833,8 @@
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
-        "isNew": true,
-        "score": 7.79,
+        "isNew": false,
+        "score": 7.748,
         "firstSeen": "2026-12-30T23:14:13.567351+00:00"
       },
       {
@@ -770,8 +863,8 @@
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
-        "isNew": true,
-        "score": 7.679,
+        "isNew": false,
+        "score": 7.639,
         "firstSeen": "2026-12-30T23:14:13.567351+00:00"
       },
       {
@@ -806,7 +899,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 7.625,
+        "score": 7.586,
         "firstSeen": "2026-12-30T13:36:56.943896+00:00"
       },
       {
@@ -835,7 +928,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 7.55,
+        "score": 7.512,
         "firstSeen": "2026-12-30T13:36:56.943896+00:00"
       },
       {
@@ -864,7 +957,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 7.547,
+        "score": 7.509,
         "firstSeen": "2026-12-30T13:36:56.943896+00:00"
       },
       {
@@ -899,7 +992,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 7.512,
+        "score": 7.474,
         "firstSeen": "2026-12-30T13:36:56.943896+00:00"
       },
       {
@@ -934,7 +1027,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 7.441,
+        "score": 7.405,
         "firstSeen": "2026-12-30T13:36:56.943896+00:00"
       },
       {
@@ -963,7 +1056,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 7.428,
+        "score": 7.385,
         "firstSeen": "2026-12-30T13:36:56.943896+00:00"
       },
       {
@@ -992,7 +1085,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 7.36,
+        "score": 7.324,
         "firstSeen": "2026-12-30T13:36:56.943896+00:00"
       },
       {
@@ -1020,8 +1113,8 @@
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
-        "isNew": true,
-        "score": 7.307,
+        "isNew": false,
+        "score": 7.266,
         "firstSeen": "2026-12-30T23:14:13.567351+00:00"
       },
       {
@@ -1049,8 +1142,8 @@
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
-        "isNew": true,
-        "score": 7.295,
+        "isNew": false,
+        "score": 7.254,
         "firstSeen": "2026-12-30T23:14:13.567351+00:00"
       },
       {
@@ -1085,7 +1178,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.857,
+        "score": 6.829,
         "firstSeen": "2026-12-29T15:34:04.423610+00:00"
       },
       {
@@ -1115,7 +1208,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.786,
+        "score": 6.759,
         "firstSeen": "2026-12-29T14:28:47.832642+00:00"
       },
       {
@@ -1150,7 +1243,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.778,
+        "score": 6.751,
         "firstSeen": "2026-12-29T14:28:47.832642+00:00"
       },
       {
@@ -1184,8 +1277,8 @@
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
-        "isNew": true,
-        "score": 6.776,
+        "isNew": false,
+        "score": 6.735,
         "firstSeen": "2026-12-30T23:14:13.567351+00:00"
       },
       {
@@ -1214,7 +1307,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.7,
+        "score": 6.674,
         "firstSeen": "2026-12-29T14:28:47.832642+00:00"
       },
       {
@@ -1249,7 +1342,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.673,
+        "score": 6.647,
         "firstSeen": "2026-12-29T14:28:47.832642+00:00"
       },
       {
@@ -1278,7 +1371,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.284,
+        "score": 6.265,
         "firstSeen": "2026-12-28T15:29:11.389034+00:00"
       },
       {
@@ -1307,7 +1400,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.189,
+        "score": 6.171,
         "firstSeen": "2026-12-28T15:29:11.389034+00:00"
       },
       {
@@ -1342,7 +1435,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.169,
+        "score": 6.152,
         "firstSeen": "2026-12-28T15:29:11.389034+00:00"
       },
       {
@@ -1370,7 +1463,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.144,
+        "score": 6.106,
         "firstSeen": "2026-12-30T13:36:56.943896+00:00"
       },
       {
@@ -1399,7 +1492,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.044,
+        "score": 6.008,
         "firstSeen": "2026-12-30T13:36:56.943896+00:00"
       },
       {
@@ -1428,7 +1521,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.89,
+        "score": 5.845,
         "firstSeen": "2026-12-29T23:01:35.443492+00:00"
       },
       {
@@ -1469,7 +1562,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.707,
+        "score": 5.681,
         "firstSeen": "2026-12-29T14:28:47.832642+00:00"
       },
       {
@@ -1510,7 +1603,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.659,
+        "score": 5.624,
         "firstSeen": "2026-12-30T13:36:56.943896+00:00"
       },
       {
@@ -1545,7 +1638,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.403,
+        "score": 5.397,
         "firstSeen": "2026-12-25T12:59:29.396544+00:00"
       },
       {
@@ -1580,7 +1673,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.155,
+        "score": 5.137,
         "firstSeen": "2026-12-28T15:29:11.389034+00:00"
       },
       {
@@ -1615,7 +1708,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 4.834,
+        "score": 4.822,
         "firstSeen": "2026-12-27T12:36:28.777975+00:00"
       },
       {
@@ -1650,7 +1743,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 4.651,
+        "score": 4.641,
         "firstSeen": "2026-12-26T21:20:54.226935+00:00"
       },
       {
@@ -1686,7 +1779,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 4.559,
+        "score": 4.551,
         "firstSeen": "2026-12-26T12:21:42.834776+00:00"
       },
       {
@@ -1715,7 +1808,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.887,
+        "score": 3.882,
         "firstSeen": "2026-12-24T13:10:31.255121+00:00"
       }
     ],
@@ -1747,7 +1840,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 9.269,
+        "score": 9.266,
         "firstSeen": "2026-12-17T13:55:53.308155+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": true
@@ -1778,7 +1871,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 7.807,
+        "score": 7.796,
         "firstSeen": "2026-10-22T12:43:18.265463+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": false
@@ -1810,7 +1903,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 7.807,
+        "score": 7.796,
         "firstSeen": "2026-12-28T15:29:11.389034+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": false
@@ -1841,7 +1934,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 7.073,
+        "score": 7.061,
         "firstSeen": "2026-12-29T14:28:47.832642+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": false
@@ -1873,7 +1966,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.616,
+        "score": 6.611,
         "firstSeen": "2026-12-21T23:59:47.708301+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": false
@@ -1904,7 +1997,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.507,
+        "score": 6.496,
         "firstSeen": "2026-12-28T15:29:11.389034+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": false
@@ -1936,7 +2029,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.205,
+        "score": 6.202,
         "firstSeen": "2026-12-16T16:39:13.939621+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": false
@@ -1968,7 +2061,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.978,
+        "score": 5.977,
         "firstSeen": "2026-11-06T14:44:19.438149+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": false
@@ -1998,7 +2091,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.731,
+        "score": 5.726,
         "firstSeen": "2026-12-22T13:25:17.026792+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": false
@@ -2028,7 +2121,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.616,
+        "score": 5.611,
         "firstSeen": "2026-12-21T23:59:47.708301+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": false
@@ -2059,7 +2152,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.607,
+        "score": 5.596,
         "firstSeen": "2026-12-28T15:29:11.389034+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": false
@@ -2089,7 +2182,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.507,
+        "score": 5.496,
         "firstSeen": "2026-12-28T15:29:11.389034+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": false
@@ -2119,7 +2212,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.507,
+        "score": 5.496,
         "firstSeen": "2026-12-28T15:29:11.389034+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": false
@@ -2149,7 +2242,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.205,
+        "score": 5.202,
         "firstSeen": "2026-12-16T16:39:13.939621+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": false
@@ -2180,8 +2273,38 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.555,
+        "score": 3.548,
         "firstSeen": "2026-12-23T22:31:29.454142+00:00",
+        "evidence": "trade_press",
+        "matridermRelevant": false
+      },
+      {
+        "id": "33a275869975",
+        "category": "medical",
+        "lang": "en",
+        "title": "GE HealthCare names CEO of MR and women’s health",
+        "summary": "Jyoti Gera started the new role this week after leading the company’s cardiovascular and interventional solutions business.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.medtechdive.com/news/ge-healthcare-names-ceo-of-mr-and-womens-health/886306/",
+        "publishedAt": "2026-12-18T16:04:32+00:00",
+        "subtopics": [
+          "Cardiovascular"
+        ],
+        "sources": [
+          {
+            "name": "MedTech Dive",
+            "url": "https://www.medtechdive.com/news/ge-healthcare-names-ceo-of-mr-and-womens-health/886306/",
+            "publishedAt": "2026-12-18T16:04:32+00:00",
+            "tier": 5
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": false,
+        "score": 3.19,
+        "firstSeen": "2026-12-18T21:32:42.032628+00:00",
         "evidence": "trade_press",
         "matridermRelevant": false
       },
@@ -2210,7 +2333,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 1.907,
+        "score": 1.904,
         "firstSeen": "2026-12-18T21:32:42.032628+00:00",
         "evidence": "trade_press",
         "matridermRelevant": false
@@ -2248,7 +2371,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 1.648,
+        "score": 1.641,
         "firstSeen": "2026-12-23T22:31:29.454142+00:00",
         "evidence": "trade_press",
         "matridermRelevant": false
@@ -2279,8 +2402,8 @@
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
-        "isNew": true,
-        "score": 6.294,
+        "isNew": false,
+        "score": 6.253,
         "firstSeen": "2026-12-30T23:14:13.567351+00:00",
         "kind": "video",
         "video": {
@@ -2316,7 +2439,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.066,
+        "score": 5.027,
         "firstSeen": "2026-12-30T13:36:56.943896+00:00",
         "kind": "article"
       },
@@ -2345,7 +2468,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 4.67,
+        "score": 4.637,
         "firstSeen": "2026-12-30T13:36:56.943896+00:00",
         "kind": "article"
       },
@@ -2374,7 +2497,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 4.665,
+        "score": 4.633,
         "firstSeen": "2026-12-30T13:36:56.943896+00:00",
         "kind": "article"
       },
@@ -2403,7 +2526,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 4.524,
+        "score": 4.498,
         "firstSeen": "2026-12-29T14:28:47.832642+00:00",
         "kind": "article"
       },
@@ -2440,7 +2563,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 4.513,
+        "score": 4.482,
         "firstSeen": "2026-12-21T14:07:16.834929+00:00",
         "kind": "article"
       },
@@ -2471,7 +2594,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 4.296,
+        "score": 4.269,
         "firstSeen": "2026-12-29T14:28:47.832642+00:00",
         "kind": "article"
       },
@@ -2500,7 +2623,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 4.065,
+        "score": 4.058,
         "firstSeen": "2026-12-25T22:26:29.835446+00:00",
         "kind": "video",
         "video": {
@@ -2537,7 +2660,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.87,
+        "score": 3.869,
         "firstSeen": "2026-12-29T23:01:35.443492+00:00",
         "kind": "video",
         "video": {
@@ -2574,7 +2697,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.844,
+        "score": 3.843,
         "firstSeen": "2026-12-28T17:26:39.443213+00:00",
         "kind": "video",
         "video": {
@@ -2611,7 +2734,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.757,
+        "score": 3.756,
         "firstSeen": "2026-12-24T22:27:35.464851+00:00",
         "kind": "video",
         "video": {
@@ -2649,7 +2772,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.567,
+        "score": 3.566,
         "firstSeen": "2026-12-29T15:34:04.423610+00:00",
         "kind": "video",
         "video": {
@@ -2686,7 +2809,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.368,
+        "score": 3.355,
         "firstSeen": "2026-12-27T12:36:28.777975+00:00",
         "kind": "article"
       },
@@ -2715,7 +2838,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.345,
+        "score": 3.332,
         "firstSeen": "2026-12-27T12:36:28.777975+00:00",
         "kind": "article"
       },
@@ -2744,7 +2867,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.293,
+        "score": 3.292,
         "firstSeen": "2026-12-16T01:51:45.315679+00:00",
         "kind": "video",
         "video": {
@@ -2816,7 +2939,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.133,
+        "score": 3.132,
         "firstSeen": "2026-12-05T00:35:25.315067+00:00",
         "kind": "video",
         "video": {
@@ -2852,7 +2975,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.089,
+        "score": 3.085,
         "firstSeen": "2026-12-24T13:10:31.255121+00:00",
         "kind": "article"
       },
@@ -2881,7 +3004,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.062,
+        "score": 3.061,
         "firstSeen": "2026-12-29T14:28:47.832642+00:00",
         "kind": "article"
       },
@@ -2910,7 +3033,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.05,
+        "score": 3.041,
         "firstSeen": "2026-12-26T12:21:42.834776+00:00",
         "kind": "article"
       },
@@ -2939,7 +3062,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 2.95,
+        "score": 2.943,
         "firstSeen": "2026-12-25T22:26:29.835446+00:00",
         "kind": "article"
       },
@@ -2993,7 +3116,7 @@
           }
         ],
         "isNew": false,
-        "score": 2.923,
+        "score": 2.916,
         "firstSeen": "2026-12-26T13:55:33.102435+00:00",
         "kind": "article"
       },
@@ -3024,7 +3147,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 2.612,
+        "score": 2.611,
         "firstSeen": "2026-12-22T14:45:07.189205+00:00",
         "kind": "article"
       },
@@ -3084,45 +3207,8 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 2.383,
+        "score": 2.382,
         "firstSeen": "2026-12-08T17:36:12.946601+00:00",
-        "kind": "article"
-      },
-      {
-        "id": "126aa063fc33",
-        "category": "growth",
-        "lang": "en",
-        "title": "View the I-Frame vs. S-Frame Roundtable Discussion",
-        "summary": "Applied behavioral scientists believe their work can influence people’s lives for the better. But what is the most effective way to make that happen?",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://behavioralscientist.org/view-the-i-frame-vs-s-frame-roundtable-discussion/",
-        "publishedAt": "2026-10-15T10:09:45+00:00",
-        "subtopics": [
-          "Productivity & systems",
-          "Communication",
-          "Presentation & speaking"
-        ],
-        "sources": [
-          {
-            "name": "Behavioral Scientist",
-            "url": "https://behavioralscientist.org/view-the-i-frame-vs-s-frame-roundtable-discussion/",
-            "publishedAt": "2026-10-15T10:09:45+00:00",
-            "tier": 2
-          },
-          {
-            "name": "Behavioral Scientist",
-            "url": "https://behavioralscientist.org/frontiers-a-roundtable-discussion-on-the-i-frame-vs-s-frame-debate/",
-            "publishedAt": "2026-10-06T22:08:36+00:00",
-            "tier": 2
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 2.307,
-        "firstSeen": "2026-10-07T12:34:32.938707+00:00",
         "kind": "article"
       },
       {
@@ -3272,7 +3358,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 2.122,
+        "score": 2.121,
         "firstSeen": "2026-11-10T14:14:38.715347+00:00",
         "kind": "article"
       },
@@ -3302,7 +3388,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 2.093,
+        "score": 2.092,
         "firstSeen": "2026-11-05T13:55:33.610822+00:00",
         "kind": "article"
       },
@@ -3332,7 +3418,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 2.083,
+        "score": 2.082,
         "firstSeen": "2026-11-03T14:48:50.268381+00:00",
         "kind": "article"
       },
@@ -3534,9 +3620,9 @@
     },
     {
       "id": "behavioral-scientist",
-      "ok": true,
-      "items": 10,
-      "error": null
+      "ok": false,
+      "items": 0,
+      "error": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "id": "onefutureuseful",
@@ -3576,9 +3662,9 @@
     }
   ],
   "filteredOut": {
-    "football": 50,
+    "football": 53,
     "news": 53,
-    "medical": 12,
+    "medical": 10,
     "growth": 54
   }
 }
