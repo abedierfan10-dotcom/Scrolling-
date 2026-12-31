@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T23:06:10.074449+00:00",
+  "generatedAt": "2026-12-31T23:57:42.479971+00:00",
   "windowsDays": {
     "football": 3,
     "news": 7,
@@ -33,8 +33,8 @@
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
-        "isNew": true,
-        "score": 13.789,
+        "isNew": false,
+        "score": 13.707,
         "firstSeen": "2026-12-31T23:06:10.074449+00:00",
         "transfer": "RUMOUR"
       },
@@ -69,8 +69,8 @@
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
-        "isNew": true,
-        "score": 8.183,
+        "isNew": false,
+        "score": 8.113,
         "firstSeen": "2026-12-31T23:06:10.074449+00:00",
         "transfer": "HIGHLY RELIABLE"
       },
@@ -99,40 +99,10 @@
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
-        "isNew": true,
-        "score": 7.489,
+        "isNew": false,
+        "score": 7.415,
         "firstSeen": "2026-12-31T23:06:10.074449+00:00",
         "transfer": "OFFICIAL"
-      },
-      {
-        "id": "4e262dc07fd2",
-        "category": "football",
-        "lang": "en",
-        "title": "Tony Popovic named head coach of South Korean club after Socceroos exit",
-        "summary": "Popovic is the first foreign manager to take charge of Ulsan HD FC He announced his exit following the postponement of the Asian Cup Former Socceroos manager Tony Popovic has been appointed head coach ⁠of South Korea’s Ulsan HD, less than a week after…",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.theguardian.com/football/2027/jan/01/tony-popovic-named-head-coach-of-south-korean-club-after-socceroos-exit",
-        "publishedAt": "2026-12-31T21:28:55+00:00",
-        "subtopics": [
-          "World Cup",
-          "International",
-          "Tables"
-        ],
-        "sources": [
-          {
-            "name": "The Guardian",
-            "url": "https://www.theguardian.com/football/2027/jan/01/tony-popovic-named-head-coach-of-south-korean-club-after-socceroos-exit",
-            "publishedAt": "2026-12-31T21:28:55+00:00",
-            "tier": 2
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": true,
-        "score": 7.336,
-        "firstSeen": "2026-12-31T23:06:10.074449+00:00"
       },
       {
         "id": "f1929b767c9a",
@@ -160,8 +130,38 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 7.327,
+        "score": 7.303,
         "firstSeen": "2026-12-30T13:36:56.943896+00:00"
+      },
+      {
+        "id": "4e262dc07fd2",
+        "category": "football",
+        "lang": "en",
+        "title": "Tony Popovic named head coach of South Korean club after Socceroos exit",
+        "summary": "Popovic is the first foreign manager to take charge of Ulsan HD FC He announced his exit following the postponement of the Asian Cup Former Socceroos manager Tony Popovic has been appointed head coach ⁠of South Korea’s Ulsan HD, less than a week after…",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.theguardian.com/football/2027/jan/01/tony-popovic-named-head-coach-of-south-korean-club-after-socceroos-exit",
+        "publishedAt": "2026-12-31T21:28:55+00:00",
+        "subtopics": [
+          "World Cup",
+          "International",
+          "Tables"
+        ],
+        "sources": [
+          {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/football/2027/jan/01/tony-popovic-named-head-coach-of-south-korean-club-after-socceroos-exit",
+            "publishedAt": "2026-12-31T21:28:55+00:00",
+            "tier": 2
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": false,
+        "score": 7.252,
+        "firstSeen": "2026-12-31T23:06:10.074449+00:00"
       },
       {
         "id": "6896965191bb",
@@ -196,7 +196,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 7.0,
+        "score": 6.942,
         "firstSeen": "2026-12-31T13:50:42.042906+00:00",
         "transfer": "OFFICIAL"
       },
@@ -232,7 +232,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.723,
+        "score": 6.652,
         "firstSeen": "2026-11-03T22:50:39.850589+00:00"
       },
       {
@@ -261,7 +261,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.276,
+        "score": 6.238,
         "firstSeen": "2026-12-30T23:14:13.567351+00:00"
       },
       {
@@ -290,7 +290,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.661,
+        "score": 5.597,
         "firstSeen": "2026-12-31T13:50:42.042906+00:00"
       },
       {
@@ -319,7 +319,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.406,
+        "score": 5.35,
         "firstSeen": "2026-12-31T13:50:42.042906+00:00"
       },
       {
@@ -347,8 +347,8 @@
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
-        "isNew": true,
-        "score": 5.308,
+        "isNew": false,
+        "score": 5.24,
         "firstSeen": "2026-12-31T23:06:10.074449+00:00"
       },
       {
@@ -377,7 +377,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 4.845,
+        "score": 4.805,
         "firstSeen": "2026-12-31T00:15:24.102838+00:00"
       },
       {
@@ -406,7 +406,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 4.805,
+        "score": 4.767,
         "firstSeen": "2026-12-30T23:14:13.567351+00:00"
       },
       {
@@ -435,7 +435,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 4.782,
+        "score": 4.744,
         "firstSeen": "2026-12-30T23:14:13.567351+00:00"
       },
       {
@@ -464,7 +464,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 4.779,
+        "score": 4.742,
         "firstSeen": "2026-12-30T23:14:13.567351+00:00"
       },
       {
@@ -493,7 +493,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 4.776,
+        "score": 4.738,
         "firstSeen": "2026-12-30T23:14:13.567351+00:00"
       },
       {
@@ -522,7 +522,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 4.772,
+        "score": 4.735,
         "firstSeen": "2026-12-30T23:14:13.567351+00:00"
       },
       {
@@ -551,7 +551,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 4.342,
+        "score": 4.303,
         "firstSeen": "2026-12-31T00:15:24.102838+00:00"
       }
     ],
@@ -588,7 +588,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 7.745,
+        "score": 7.71,
         "firstSeen": "2026-12-30T23:14:13.567351+00:00"
       },
       {
@@ -622,8 +622,8 @@
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
-        "isNew": true,
-        "score": 7.691,
+        "isNew": false,
+        "score": 7.657,
         "firstSeen": "2026-12-31T23:06:10.074449+00:00"
       },
       {
@@ -651,8 +651,8 @@
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
-        "isNew": true,
-        "score": 7.679,
+        "isNew": false,
+        "score": 7.645,
         "firstSeen": "2026-12-31T23:06:10.074449+00:00"
       },
       {
@@ -687,7 +687,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 7.48,
+        "score": 7.448,
         "firstSeen": "2026-12-31T13:50:42.042906+00:00"
       },
       {
@@ -722,7 +722,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.964,
+        "score": 6.939,
         "firstSeen": "2026-12-30T23:14:13.567351+00:00"
       },
       {
@@ -751,7 +751,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.956,
+        "score": 6.931,
         "firstSeen": "2026-12-30T23:14:13.567351+00:00"
       },
       {
@@ -786,7 +786,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.956,
+        "score": 6.931,
         "firstSeen": "2026-12-30T23:14:13.567351+00:00"
       },
       {
@@ -816,7 +816,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.878,
+        "score": 6.855,
         "firstSeen": "2026-12-30T23:14:13.567351+00:00"
       },
       {
@@ -851,7 +851,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.84,
+        "score": 6.817,
         "firstSeen": "2026-12-30T13:36:56.943896+00:00"
       },
       {
@@ -880,7 +880,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.788,
+        "score": 6.765,
         "firstSeen": "2026-12-30T13:36:56.943896+00:00"
       },
       {
@@ -909,7 +909,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.786,
+        "score": 6.763,
         "firstSeen": "2026-12-30T13:36:56.943896+00:00"
       },
       {
@@ -944,7 +944,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.761,
+        "score": 6.739,
         "firstSeen": "2026-12-30T13:36:56.943896+00:00"
       },
       {
@@ -979,7 +979,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.712,
+        "score": 6.69,
         "firstSeen": "2026-12-30T13:36:56.943896+00:00"
       },
       {
@@ -1008,7 +1008,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.655,
+        "score": 6.634,
         "firstSeen": "2026-12-30T13:36:56.943896+00:00"
       },
       {
@@ -1037,7 +1037,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.498,
+        "score": 6.474,
         "firstSeen": "2026-12-30T23:14:13.567351+00:00"
       },
       {
@@ -1066,7 +1066,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.489,
+        "score": 6.465,
         "firstSeen": "2026-12-30T23:14:13.567351+00:00"
       },
       {
@@ -1101,7 +1101,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.302,
+        "score": 6.286,
         "firstSeen": "2026-12-29T15:34:04.423610+00:00"
       },
       {
@@ -1131,7 +1131,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.252,
+        "score": 6.236,
         "firstSeen": "2026-12-29T14:28:47.832642+00:00"
       },
       {
@@ -1166,7 +1166,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.246,
+        "score": 6.23,
         "firstSeen": "2026-12-29T14:28:47.832642+00:00"
       },
       {
@@ -1195,7 +1195,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.192,
+        "score": 6.177,
         "firstSeen": "2026-12-29T14:28:47.832642+00:00"
       },
       {
@@ -1230,7 +1230,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.173,
+        "score": 6.158,
         "firstSeen": "2026-12-29T14:28:47.832642+00:00"
       },
       {
@@ -1265,7 +1265,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.946,
+        "score": 5.922,
         "firstSeen": "2026-12-30T23:14:13.567351+00:00"
       },
       {
@@ -1294,7 +1294,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.9,
+        "score": 5.889,
         "firstSeen": "2026-12-28T15:29:11.389034+00:00"
       },
       {
@@ -1323,7 +1323,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.833,
+        "score": 5.823,
         "firstSeen": "2026-12-28T15:29:11.389034+00:00"
       },
       {
@@ -1358,7 +1358,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.82,
+        "score": 5.809,
         "firstSeen": "2026-12-28T15:29:11.389034+00:00"
       },
       {
@@ -1386,8 +1386,8 @@
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
-        "isNew": true,
-        "score": 5.671,
+        "isNew": false,
+        "score": 5.636,
         "firstSeen": "2026-12-31T23:06:10.074449+00:00"
       },
       {
@@ -1416,7 +1416,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.418,
+        "score": 5.386,
         "firstSeen": "2026-12-31T13:50:42.042906+00:00"
       },
       {
@@ -1445,7 +1445,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.314,
+        "score": 5.292,
         "firstSeen": "2026-12-30T13:36:56.943896+00:00"
       },
       {
@@ -1480,7 +1480,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.283,
+        "score": 5.279,
         "firstSeen": "2026-12-25T12:59:29.396544+00:00"
       },
       {
@@ -1521,7 +1521,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.197,
+        "score": 5.181,
         "firstSeen": "2026-12-29T14:28:47.832642+00:00"
       },
       {
@@ -1562,7 +1562,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 4.954,
+        "score": 4.933,
         "firstSeen": "2026-12-30T13:36:56.943896+00:00"
       },
       {
@@ -1597,7 +1597,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 4.809,
+        "score": 4.799,
         "firstSeen": "2026-12-28T15:29:11.389034+00:00"
       },
       {
@@ -1632,7 +1632,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 4.585,
+        "score": 4.577,
         "firstSeen": "2026-12-27T12:36:28.777975+00:00"
       },
       {
@@ -1667,7 +1667,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 4.456,
+        "score": 4.451,
         "firstSeen": "2026-12-26T21:20:54.226935+00:00"
       },
       {
@@ -1703,7 +1703,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 4.392,
+        "score": 4.387,
         "firstSeen": "2026-12-26T12:21:42.834776+00:00"
       }
     ],
@@ -1735,7 +1735,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 9.205,
+        "score": 9.203,
         "firstSeen": "2026-12-17T13:55:53.308155+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": true
@@ -1766,7 +1766,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 7.572,
+        "score": 7.564,
         "firstSeen": "2026-10-22T12:43:18.265463+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": false
@@ -1798,7 +1798,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 7.572,
+        "score": 7.564,
         "firstSeen": "2026-12-28T15:29:11.389034+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": false
@@ -1829,7 +1829,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.808,
+        "score": 6.799,
         "firstSeen": "2026-12-29T14:28:47.832642+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": false
@@ -1861,7 +1861,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.513,
+        "score": 6.51,
         "firstSeen": "2026-12-21T23:59:47.708301+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": false
@@ -1892,7 +1892,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.272,
+        "score": 6.264,
         "firstSeen": "2026-12-28T15:29:11.389034+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": false
@@ -1924,7 +1924,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.149,
+        "score": 6.147,
         "firstSeen": "2026-12-16T16:39:13.939621+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": false
@@ -1956,7 +1956,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.947,
+        "score": 5.946,
         "firstSeen": "2026-11-06T14:44:19.438149+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": false
@@ -1986,7 +1986,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.616,
+        "score": 5.612,
         "firstSeen": "2026-12-22T13:25:17.026792+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": false
@@ -2016,7 +2016,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.513,
+        "score": 5.51,
         "firstSeen": "2026-12-21T23:59:47.708301+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": false
@@ -2047,7 +2047,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.372,
+        "score": 5.364,
         "firstSeen": "2026-12-28T15:29:11.389034+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": false
@@ -2077,7 +2077,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.272,
+        "score": 5.264,
         "firstSeen": "2026-12-28T15:29:11.389034+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": false
@@ -2107,7 +2107,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.272,
+        "score": 5.264,
         "firstSeen": "2026-12-28T15:29:11.389034+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": false
@@ -2137,7 +2137,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.149,
+        "score": 5.147,
         "firstSeen": "2026-12-16T16:39:13.939621+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": false
@@ -2168,7 +2168,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.415,
+        "score": 3.41,
         "firstSeen": "2026-12-23T22:31:29.454142+00:00",
         "evidence": "trade_press",
         "matridermRelevant": false
@@ -2198,7 +2198,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.116,
+        "score": 3.114,
         "firstSeen": "2026-12-18T21:32:42.032628+00:00",
         "evidence": "trade_press",
         "matridermRelevant": false
@@ -2228,7 +2228,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 1.828,
+        "score": 1.826,
         "firstSeen": "2026-12-18T21:32:42.032628+00:00",
         "evidence": "trade_press",
         "matridermRelevant": false
@@ -2266,7 +2266,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 1.508,
+        "score": 1.504,
         "firstSeen": "2026-12-23T22:31:29.454142+00:00",
         "evidence": "trade_press",
         "matridermRelevant": false
@@ -2297,8 +2297,8 @@
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
-        "isNew": true,
-        "score": 6.299,
+        "isNew": false,
+        "score": 6.265,
         "firstSeen": "2026-12-31T23:06:10.074449+00:00",
         "kind": "video",
         "video": {
@@ -2308,6 +2308,36 @@
           "watchUrl": "https://www.youtube.com/watch?v=BydWNvvUuqA",
           "channel": "TED"
         }
+      },
+      {
+        "id": "8b75178096b7",
+        "category": "growth",
+        "lang": "en",
+        "title": "Grok 5 and River-1-Base",
+        "summary": "It's the last day of 2026 and two separate labs are rushing out one last model. SpaceX Super Intelligence (they embraced the \"SI\" embarrassment by renaming from SpaceXSI earlier this year - the name switched in their Terms of Service on October 12th ) just…",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+        "publishedAt": "2026-12-31T23:33:36+00:00",
+        "subtopics": [
+          "AI & smart tools",
+          "Entrepreneurship"
+        ],
+        "sources": [
+          {
+            "name": "Simon Willison",
+            "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+            "publishedAt": "2026-12-31T23:33:36+00:00",
+            "tier": 3
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": true,
+        "score": 5.482,
+        "firstSeen": "2026-12-31T23:57:42.479971+00:00",
+        "kind": "article"
       },
       {
         "id": "7697cbf5ba49",
@@ -2334,7 +2364,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.489,
+        "score": 5.465,
         "firstSeen": "2026-12-30T23:14:13.567351+00:00",
         "kind": "video",
         "video": {
@@ -2370,7 +2400,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 4.299,
+        "score": 4.276,
         "firstSeen": "2026-12-30T13:36:56.943896+00:00",
         "kind": "article"
       },
@@ -2399,7 +2429,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 4.021,
+        "score": 4.002,
         "firstSeen": "2026-12-30T13:36:56.943896+00:00",
         "kind": "article"
       },
@@ -2428,7 +2458,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 4.018,
+        "score": 3.999,
         "firstSeen": "2026-12-30T13:36:56.943896+00:00",
         "kind": "article"
       },
@@ -2457,7 +2487,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 4.008,
+        "score": 3.993,
         "firstSeen": "2026-12-29T14:28:47.832642+00:00",
         "kind": "article"
       },
@@ -2486,7 +2516,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.926,
+        "score": 3.922,
         "firstSeen": "2026-12-25T22:26:29.835446+00:00",
         "kind": "video",
         "video": {
@@ -2530,7 +2560,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.911,
+        "score": 3.893,
         "firstSeen": "2026-12-21T14:07:16.834929+00:00",
         "kind": "article"
       },
@@ -2597,7 +2627,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.821,
+        "score": 3.82,
         "firstSeen": "2026-12-28T17:26:39.443213+00:00",
         "kind": "video",
         "video": {
@@ -2635,7 +2665,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.759,
+        "score": 3.743,
         "firstSeen": "2026-12-29T14:28:47.832642+00:00",
         "kind": "article"
       },
@@ -2665,7 +2695,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.737,
+        "score": 3.736,
         "firstSeen": "2026-12-24T22:27:35.464851+00:00",
         "kind": "video",
         "video": {
@@ -2848,7 +2878,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.109,
+        "score": 3.101,
         "firstSeen": "2026-12-27T12:36:28.777975+00:00",
         "kind": "article"
       },
@@ -2877,7 +2907,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.092,
+        "score": 3.085,
         "firstSeen": "2026-12-27T12:36:28.777975+00:00",
         "kind": "article"
       },
@@ -2906,7 +2936,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.039,
+        "score": 3.038,
         "firstSeen": "2026-12-29T14:28:47.832642+00:00",
         "kind": "article"
       },
@@ -2935,7 +2965,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 2.885,
+        "score": 2.88,
         "firstSeen": "2026-12-26T12:21:42.834776+00:00",
         "kind": "article"
       },
@@ -2964,7 +2994,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 2.816,
+        "score": 2.812,
         "firstSeen": "2026-12-25T22:26:29.835446+00:00",
         "kind": "article"
       },
@@ -3018,7 +3048,7 @@
           }
         ],
         "isNew": false,
-        "score": 2.796,
+        "score": 2.793,
         "firstSeen": "2026-12-26T13:55:33.102435+00:00",
         "kind": "article"
       },
@@ -3078,7 +3108,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 2.593,
+        "score": 2.592,
         "firstSeen": "2026-12-22T14:45:07.189205+00:00",
         "kind": "article"
       },
@@ -3140,43 +3170,6 @@
         "isNew": false,
         "score": 2.369,
         "firstSeen": "2026-12-08T17:36:12.946601+00:00",
-        "kind": "article"
-      },
-      {
-        "id": "126aa063fc33",
-        "category": "growth",
-        "lang": "en",
-        "title": "View the I-Frame vs. S-Frame Roundtable Discussion",
-        "summary": "Applied behavioral scientists believe their work can influence people’s lives for the better. But what is the most effective way to make that happen?",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://behavioralscientist.org/view-the-i-frame-vs-s-frame-roundtable-discussion/",
-        "publishedAt": "2026-10-15T10:09:45+00:00",
-        "subtopics": [
-          "Productivity & systems",
-          "Communication",
-          "Presentation & speaking"
-        ],
-        "sources": [
-          {
-            "name": "Behavioral Scientist",
-            "url": "https://behavioralscientist.org/view-the-i-frame-vs-s-frame-roundtable-discussion/",
-            "publishedAt": "2026-10-15T10:09:45+00:00",
-            "tier": 2
-          },
-          {
-            "name": "Behavioral Scientist",
-            "url": "https://behavioralscientist.org/frontiers-a-roundtable-discussion-on-the-i-frame-vs-s-frame-debate/",
-            "publishedAt": "2026-10-06T22:08:36+00:00",
-            "tier": 2
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 2.304,
-        "firstSeen": "2026-10-07T12:34:32.938707+00:00",
         "kind": "article"
       },
       {
@@ -3326,7 +3319,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 2.116,
+        "score": 2.115,
         "firstSeen": "2026-11-10T14:14:38.715347+00:00",
         "kind": "article"
       },
@@ -3386,7 +3379,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 2.078,
+        "score": 2.077,
         "firstSeen": "2026-11-03T14:48:50.268381+00:00",
         "kind": "article"
       },
@@ -3557,9 +3550,9 @@
     },
     {
       "id": "behavioral-scientist",
-      "ok": true,
-      "items": 10,
-      "error": null
+      "ok": false,
+      "items": 0,
+      "error": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "id": "onefutureuseful",
@@ -3599,9 +3592,9 @@
     }
   ],
   "filteredOut": {
-    "football": 56,
-    "news": 56,
+    "football": 54,
+    "news": 57,
     "medical": 10,
-    "growth": 54
+    "growth": 53
   }
 }
