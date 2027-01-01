@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T15:30:41.104550+00:00",
+  "generatedAt": "2027-01-01T23:13:53.411422+00:00",
   "windowsDays": {
     "football": 3,
     "news": 7,
@@ -34,45 +34,44 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 12.578,
+        "score": 12.207,
         "firstSeen": "2026-12-31T23:06:10.074449+00:00",
         "transfer": "RUMOUR"
       },
       {
-        "id": "666d424daf25",
+        "id": "ab4fa7d97844",
         "category": "football",
         "lang": "en",
-        "title": "Real Madrid agree to sign Gabriel, 16, on three-year deal",
-        "summary": "Real Madrid agree to sign Manchester United's highly rated forward JJ Gabriel on a three-year contract.",
+        "title": "Leeds dominate Everton as Calvert-Lewin haunts former side",
+        "summary": "Leeds’s push for European football continued at pace with another statement victory, as they began the new year with a comfortable win over an Everton side whose winless run in the league has now stretched to nine matches. Daniel Farke’s side enjoyed a…",
         "needsSummary": true,
         "readMore": null,
-        "url": "https://www.bbc.co.uk/sport/football/articles/cjy566g6ggvro?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-31T16:28:02+00:00",
+        "url": "https://www.skysports.com/watch/video/13629236/leeds-united-3-1-everton-premier-league-highlights",
+        "publishedAt": "2027-01-01T22:04:00+00:00",
         "subtopics": [
-          "La Liga",
-          "Transfers"
+          "Premier League",
+          "Results"
         ],
         "sources": [
           {
-            "name": "BBC Sport",
-            "url": "https://www.bbc.co.uk/sport/football/articles/cjy566g6ggvro?at_medium=RSS&at_campaign=rss",
-            "publishedAt": "2026-12-31T16:28:02+00:00",
+            "name": "Sky Sports",
+            "url": "https://www.skysports.com/watch/video/13629236/leeds-united-3-1-everton-premier-league-highlights",
+            "publishedAt": "2027-01-01T22:04:00+00:00",
             "tier": 2
           },
           {
-            "name": "Sky Sports",
-            "url": "https://www.skysports.com/football/news/11095/13628940/jj-gabriel-transfer-news-real-madrid-agree-deal-with-manchester-united-to-sign-16-year-old-starlet",
-            "publishedAt": "2026-12-31T16:14:00+00:00",
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/football/2027/jan/01/everton-leeds-premier-league-match-report",
+            "publishedAt": "2027-01-01T22:03:05+00:00",
             "tier": 2
           }
         ],
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
-        "isNew": false,
-        "score": 7.148,
-        "firstSeen": "2026-12-31T23:06:10.074449+00:00",
-        "transfer": "HIGHLY RELIABLE"
+        "isNew": true,
+        "score": 7.181,
+        "firstSeen": "2027-01-01T23:13:53.411422+00:00"
       },
       {
         "id": "f1929b767c9a",
@@ -100,8 +99,37 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.968,
+        "score": 6.858,
         "firstSeen": "2026-12-30T13:36:56.943896+00:00"
+      },
+      {
+        "id": "a4631d05bade",
+        "category": "football",
+        "lang": "en",
+        "title": "Leeds beat struggling Everton to jump into top four",
+        "summary": "Dominic Calvert-Lewin scores against his former side as Leeds United cruise past struggling Everton to go fourth in the Premier League and pile more pressure on David Moyes.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.bbc.co.uk/sport/football/videos/cwkggnxm5n25o?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2027-01-01T22:39:12+00:00",
+        "subtopics": [
+          "Premier League",
+          "Results"
+        ],
+        "sources": [
+          {
+            "name": "BBC Sport",
+            "url": "https://www.bbc.co.uk/sport/football/videos/cwkggnxm5n25o?at_medium=RSS&at_campaign=rss",
+            "publishedAt": "2027-01-01T22:39:12+00:00",
+            "tier": 2
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": true,
+        "score": 6.44,
+        "firstSeen": "2027-01-01T23:13:53.411422+00:00"
       },
       {
         "id": "dcd7734ff9cc",
@@ -129,16 +157,46 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.408,
+        "score": 6.077,
         "firstSeen": "2026-12-31T23:06:10.074449+00:00",
         "transfer": "OFFICIAL"
+      },
+      {
+        "id": "666d424daf25",
+        "category": "football",
+        "lang": "en",
+        "title": "Real Madrid agree to sign Gabriel, 16, on three-year deal",
+        "summary": "Real Madrid agree to sign Manchester United's highly rated forward JJ Gabriel on a three-year contract.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.bbc.co.uk/sport/football/articles/cjy566g6ggvro?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-31T16:28:02+00:00",
+        "subtopics": [
+          "La Liga",
+          "Transfers"
+        ],
+        "sources": [
+          {
+            "name": "BBC Sport",
+            "url": "https://www.bbc.co.uk/sport/football/articles/cjy566g6ggvro?at_medium=RSS&at_campaign=rss",
+            "publishedAt": "2026-12-31T16:28:02+00:00",
+            "tier": 2
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": false,
+        "score": 6.031,
+        "firstSeen": "2026-12-31T23:06:10.074449+00:00",
+        "transfer": "RUMOUR"
       },
       {
         "id": "6896965191bb",
         "category": "football",
         "lang": "en",
         "title": "January transfer window 2027: what every Women’s Super League club wants",
-        "summary": "From Chelsea to Charlton, the right attacking or defensive reinforcement could make or break the season All the deals from the world’s top six leagues Arsenal Arsenal’s most significant change going into the new year and January transfer window has been…",
+        "summary": "A teenage EFL forward, Real Madrid striker and 6ft 9in goalkeeper feature in our look at who could come and go Transfer window: all the deals from Europe’s top five leagues It was a surprise when Mikel Arteta decided against bringing in an extra attacker in…",
         "needsSummary": true,
         "readMore": null,
         "url": "https://www.theguardian.com/football/2026/dec/31/womens-super-league-january-transfer-window-chelsea-manchester-city-arsenal",
@@ -166,9 +224,9 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.132,
+        "score": 5.865,
         "firstSeen": "2026-12-31T13:50:42.042906+00:00",
-        "transfer": "OFFICIAL"
+        "transfer": "RUMOUR"
       },
       {
         "id": "424ab8f1badc",
@@ -196,7 +254,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 4.826,
+        "score": 4.514,
         "firstSeen": "2027-01-01T14:27:10.782600+00:00"
       },
       {
@@ -225,66 +283,8 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 4.722,
+        "score": 4.435,
         "firstSeen": "2026-12-31T13:50:42.042906+00:00"
-      },
-      {
-        "id": "7445c3bbe192",
-        "category": "football",
-        "lang": "en",
-        "title": "Maguire penalty award at Arsenal was incorrect - panel",
-        "summary": "Manchester United should not have been awarded a penalty in their 3-2 defeat at Arsenal on 2 December, the Premier League's Key Match Incidents Panel rules.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.bbc.co.uk/sport/football/articles/cjlyyzd6nl5lo?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-31T10:02:13+00:00",
-        "subtopics": [
-          "Premier League",
-          "Results"
-        ],
-        "sources": [
-          {
-            "name": "BBC Sport",
-            "url": "https://www.bbc.co.uk/sport/football/articles/cjlyyzd6nl5lo?at_medium=RSS&at_campaign=rss",
-            "publishedAt": "2026-12-31T10:02:13+00:00",
-            "tier": 2
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 4.578,
-        "firstSeen": "2026-12-31T13:50:42.042906+00:00"
-      },
-      {
-        "id": "f3e8a978d06d",
-        "category": "football",
-        "lang": "en",
-        "title": "Sutton's predictions v singer-songwriter & Spurs fan Nippa",
-        "summary": "BBC Sport football expert Chris Sutton takes on singer-songwriter and Spurs fan Nippa, plus the BBC readers and AI, with his predictions for the midweek Premier League fixtures.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.bbc.co.uk/sport/football/articles/cmx22eqvyr2do?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-31T15:32:45+00:00",
-        "subtopics": [
-          "Premier League",
-          "Upcoming"
-        ],
-        "sources": [
-          {
-            "name": "BBC Sport",
-            "url": "https://www.bbc.co.uk/sport/football/articles/cmx22eqvyr2do?at_medium=RSS&at_campaign=rss",
-            "publishedAt": "2026-12-31T15:32:45+00:00",
-            "tier": 2
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 4.305,
-        "firstSeen": "2026-12-31T23:06:10.074449+00:00"
       },
       {
         "id": "e7cbf81c855d",
@@ -312,7 +312,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 4.265,
+        "score": 4.085,
         "firstSeen": "2026-12-31T00:15:24.102838+00:00"
       },
       {
@@ -341,7 +341,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 4.261,
+        "score": 4.082,
         "firstSeen": "2026-12-31T00:15:24.102838+00:00"
       },
       {
@@ -370,7 +370,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 4.259,
+        "score": 4.081,
         "firstSeen": "2026-12-31T13:50:42.042906+00:00"
       },
       {
@@ -399,7 +399,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 4.249,
+        "score": 4.073,
         "firstSeen": "2026-12-31T00:15:24.102838+00:00"
       },
       {
@@ -428,7 +428,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 4.238,
+        "score": 4.065,
         "firstSeen": "2026-12-30T23:14:13.567351+00:00"
       },
       {
@@ -457,28 +457,28 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 4.232,
+        "score": 4.06,
         "firstSeen": "2026-12-30T23:14:13.567351+00:00"
       },
       {
-        "id": "0a7c86ca8ed4",
+        "id": "f3e8a978d06d",
         "category": "football",
         "lang": "en",
-        "title": "Everton left to rue missed chances in goalless draw against Man City",
-        "summary": "Geronimo Rulli enjoys a clean sheet on his Premier League debut, as the Manchester City goalkeeper frustrates Everton at the Hill Dickinson Stadium, as the Premier League match between the two sides finishes goalless.",
+        "title": "Sutton's predictions v singer-songwriter & Spurs fan Nippa",
+        "summary": "BBC Sport football expert Chris Sutton takes on singer-songwriter and Spurs fan Nippa, plus the BBC readers and AI, with his predictions for the midweek Premier League fixtures.",
         "needsSummary": true,
         "readMore": null,
-        "url": "https://www.bbc.co.uk/sport/football/videos/cmx28rrryqqeo?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-29T22:58:30+00:00",
+        "url": "https://www.bbc.co.uk/sport/football/articles/cmx22eqvyr2do?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-31T15:32:45+00:00",
         "subtopics": [
           "Premier League",
-          "Results"
+          "Upcoming"
         ],
         "sources": [
           {
             "name": "BBC Sport",
-            "url": "https://www.bbc.co.uk/sport/football/videos/cmx28rrryqqeo?at_medium=RSS&at_campaign=rss",
-            "publishedAt": "2026-12-29T22:58:30+00:00",
+            "url": "https://www.bbc.co.uk/sport/football/articles/cmx22eqvyr2do?at_medium=RSS&at_campaign=rss",
+            "publishedAt": "2026-12-31T15:32:45+00:00",
             "tier": 2
           }
         ],
@@ -486,28 +486,28 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.819,
-        "firstSeen": "2026-12-29T23:01:35.443492+00:00"
+        "score": 3.998,
+        "firstSeen": "2026-12-31T23:06:10.074449+00:00"
       },
       {
-        "id": "8137d8303bac",
+        "id": "6c5a269c422e",
         "category": "football",
         "lang": "en",
-        "title": "Five-star Leeds thrash Hull to move into top four",
-        "summary": "Leeds United end Hull City's unbeaten home league record this season in emphatic style as the away side win 5-0 to move into the Premier League top four.",
+        "title": "Arsenal top, Spurs 15th again - how a 2026 Premier League table would look",
+        "summary": "The Premier League is done for 2026 - but what would a league table for the calendar year look like?",
         "needsSummary": true,
         "readMore": null,
-        "url": "https://www.bbc.co.uk/sport/football/videos/ck879wwwl4gpo?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-29T22:29:08+00:00",
+        "url": "https://www.bbc.co.uk/sport/football/articles/cr622x74pg6xo?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-30T23:56:42+00:00",
         "subtopics": [
           "Premier League",
-          "Results"
+          "Tables"
         ],
         "sources": [
           {
             "name": "BBC Sport",
-            "url": "https://www.bbc.co.uk/sport/football/videos/ck879wwwl4gpo?at_medium=RSS&at_campaign=rss",
-            "publishedAt": "2026-12-29T22:29:08+00:00",
+            "url": "https://www.bbc.co.uk/sport/football/articles/cr622x74pg6xo?at_medium=RSS&at_campaign=rss",
+            "publishedAt": "2026-12-30T23:56:42+00:00",
             "tier": 2
           }
         ],
@@ -515,40 +515,40 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.814,
-        "firstSeen": "2026-12-29T23:01:35.443492+00:00"
-      },
-      {
-        "id": "8a01761b4403",
-        "category": "football",
-        "lang": "en",
-        "title": "Marmoush scores but Tottenham held at home by Brighton",
-        "summary": "Omar Marmoush responds to recent criticism from his manager Roberto De Zerbi by scoring for Tottenham, but it's not enough for victory, as the home side are held to a 1-1 draw with Brighton in the Premier League.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.bbc.co.uk/sport/football/videos/cr0jx666v1yjo?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-29T22:29:05+00:00",
-        "subtopics": [
-          "Premier League",
-          "Results"
-        ],
-        "sources": [
-          {
-            "name": "BBC Sport",
-            "url": "https://www.bbc.co.uk/sport/football/videos/cr0jx666v1yjo?at_medium=RSS&at_campaign=rss",
-            "publishedAt": "2026-12-29T22:29:05+00:00",
-            "tier": 2
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 3.814,
-        "firstSeen": "2026-12-29T23:01:35.443492+00:00"
+        "score": 3.581,
+        "firstSeen": "2026-12-31T00:15:24.102838+00:00"
       }
     ],
     "news": [
+      {
+        "id": "886dc129b8d0",
+        "category": "news",
+        "lang": "de",
+        "title": "Sturmtief: Stromausfälle in Frankreich - Unwetterwarnungen für Deutschland",
+        "summary": "Ein schwerer Sturm hat Frankreich getroffen, Hunderttausende Haushalte waren ohne Strom. Das Sturmtief zog weiter Richtung Süddeutschland.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.tagesschau.de/inland/unwetter-warnung-sturm-100.html",
+        "publishedAt": "2027-01-01T19:52:14+00:00",
+        "subtopics": [
+          "Germany",
+          "Conflict"
+        ],
+        "sources": [
+          {
+            "name": "Tagesschau",
+            "url": "https://www.tagesschau.de/inland/unwetter-warnung-sturm-100.html",
+            "publishedAt": "2027-01-01T19:52:14+00:00",
+            "tier": 1
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": true,
+        "score": 7.854,
+        "firstSeen": "2027-01-01T23:13:53.411422+00:00"
+      },
       {
         "id": "9fd820860779",
         "category": "news",
@@ -574,8 +574,8 @@
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
-        "isNew": true,
-        "score": 7.973,
+        "isNew": false,
+        "score": 7.65,
         "firstSeen": "2027-01-01T15:30:41.104550+00:00"
       },
       {
@@ -610,7 +610,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 7.823,
+        "score": 7.517,
         "firstSeen": "2027-01-01T14:27:10.782600+00:00"
       },
       {
@@ -640,8 +640,37 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 7.73,
+        "score": 7.434,
         "firstSeen": "2027-01-01T14:27:10.782600+00:00"
+      },
+      {
+        "id": "6827ab98b936",
+        "category": "news",
+        "lang": "de",
+        "title": "Was sich Hamburgs Wirtschaft vom Senat wünscht",
+        "summary": "Beim Jahresschluss der Versammlung Ehrbarer Kaufleute blickt die Wirtschaft aufs neue Jahr - und darauf, was besser laufen könnte.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.ndr.de/fernsehen/sendungen/hamburg_journal/Hamburg-Journal,hamj-17896.html",
+        "publishedAt": "2027-01-01T18:52:50+00:00",
+        "subtopics": [
+          "Hamburg",
+          "Economy"
+        ],
+        "sources": [
+          {
+            "name": "NDR",
+            "url": "https://www.ndr.de/fernsehen/sendungen/hamburg_journal/Hamburg-Journal,hamj-17896.html",
+            "publishedAt": "2027-01-01T18:52:50+00:00",
+            "tier": 1
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": true,
+        "score": 7.412,
+        "firstSeen": "2027-01-01T23:13:53.411422+00:00"
       },
       {
         "id": "c9a7ea38bd92",
@@ -675,7 +704,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 7.631,
+        "score": 7.346,
         "firstSeen": "2027-01-01T14:27:10.782600+00:00"
       },
       {
@@ -705,7 +734,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 7.605,
+        "score": 7.323,
         "firstSeen": "2027-01-01T14:27:10.782600+00:00"
       },
       {
@@ -740,7 +769,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 7.15,
+        "score": 6.917,
         "firstSeen": "2026-12-30T23:14:13.567351+00:00"
       },
       {
@@ -775,7 +804,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 7.108,
+        "score": 6.879,
         "firstSeen": "2026-12-31T23:06:10.074449+00:00"
       },
       {
@@ -804,7 +833,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 7.098,
+        "score": 6.871,
         "firstSeen": "2026-12-31T23:06:10.074449+00:00"
       },
       {
@@ -839,7 +868,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.943,
+        "score": 6.732,
         "firstSeen": "2026-12-31T13:50:42.042906+00:00"
       },
       {
@@ -874,7 +903,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.538,
+        "score": 6.371,
         "firstSeen": "2026-12-30T23:14:13.567351+00:00"
       },
       {
@@ -903,7 +932,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.532,
+        "score": 6.366,
         "firstSeen": "2026-12-30T23:14:13.567351+00:00"
       },
       {
@@ -938,7 +967,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.532,
+        "score": 6.366,
         "firstSeen": "2026-12-30T23:14:13.567351+00:00"
       },
       {
@@ -968,7 +997,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.471,
+        "score": 6.312,
         "firstSeen": "2026-12-30T23:14:13.567351+00:00"
       },
       {
@@ -1003,7 +1032,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.442,
+        "score": 6.285,
         "firstSeen": "2026-12-30T13:36:56.943896+00:00"
       },
       {
@@ -1032,7 +1061,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.401,
+        "score": 6.249,
         "firstSeen": "2026-12-30T13:36:56.943896+00:00"
       },
       {
@@ -1061,7 +1090,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.399,
+        "score": 6.247,
         "firstSeen": "2026-12-30T13:36:56.943896+00:00"
       },
       {
@@ -1096,7 +1125,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.38,
+        "score": 6.23,
         "firstSeen": "2026-12-30T13:36:56.943896+00:00"
       },
       {
@@ -1131,7 +1160,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.341,
+        "score": 6.195,
         "firstSeen": "2026-12-30T13:36:56.943896+00:00"
       },
       {
@@ -1160,7 +1189,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.087,
+        "score": 5.925,
         "firstSeen": "2026-12-30T23:14:13.567351+00:00"
       },
       {
@@ -1189,7 +1218,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.08,
+        "score": 5.919,
         "firstSeen": "2026-12-30T23:14:13.567351+00:00"
       },
       {
@@ -1218,7 +1247,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.02,
+        "score": 5.909,
         "firstSeen": "2026-12-29T15:34:04.423610+00:00"
       },
       {
@@ -1248,7 +1277,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.981,
+        "score": 5.874,
         "firstSeen": "2026-12-29T14:28:47.832642+00:00"
       },
       {
@@ -1283,7 +1312,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.976,
+        "score": 5.87,
         "firstSeen": "2026-12-29T14:28:47.832642+00:00"
       },
       {
@@ -1318,8 +1347,37 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.919,
+        "score": 5.819,
         "firstSeen": "2026-12-29T14:28:47.832642+00:00"
+      },
+      {
+        "id": "226a4b8fe88c",
+        "category": "news",
+        "lang": "de",
+        "title": "Erstes Neujahrsbaby in Hamburg ist ein Junge",
+        "summary": "Kurz nach Jahresbeginn kam im Universitätsklinikum Hamburg-Eppendorf (UKE) ein kleiner Junge zur Welt. Im Albertinen Krankenhaus wurde wenig später ein Mädchen geboren.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.ndr.de/nachrichten/hamburg/erstes-neujahrsbaby-in-hamburg-ist-ein-junge,kurzehh-5308.html",
+        "publishedAt": "2027-01-01T19:06:26+00:00",
+        "subtopics": [
+          "Hamburg",
+          "Healthcare"
+        ],
+        "sources": [
+          {
+            "name": "NDR",
+            "url": "https://www.ndr.de/nachrichten/hamburg/erstes-neujahrsbaby-in-hamburg-ist-ein-junge,kurzehh-5308.html",
+            "publishedAt": "2027-01-01T19:06:26+00:00",
+            "tier": 1
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": true,
+        "score": 5.721,
+        "firstSeen": "2027-01-01T23:13:53.411422+00:00"
       },
       {
         "id": "11683de71cea",
@@ -1347,7 +1405,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.705,
+        "score": 5.629,
         "firstSeen": "2026-12-28T15:29:11.389034+00:00"
       },
       {
@@ -1376,7 +1434,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.653,
+        "score": 5.582,
         "firstSeen": "2026-12-28T15:29:11.389034+00:00"
       },
       {
@@ -1411,7 +1469,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.642,
+        "score": 5.572,
         "firstSeen": "2026-12-28T15:29:11.389034+00:00"
       },
       {
@@ -1446,37 +1504,8 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.525,
+        "score": 5.359,
         "firstSeen": "2026-12-30T23:14:13.567351+00:00"
-      },
-      {
-        "id": "117ed968f941",
-        "category": "news",
-        "lang": "de",
-        "title": "\"Gen Z regelt\"-Demo an Silvester in Hamburg zu Ende gegangen",
-        "summary": "Ein Bündnis aus verschiedenen linken Gruppen hatte zum Protest aufgerufen. Sie verlief weitestgehend friedlich.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.ndr.de/nachrichten/hamburg/gen-z-regelt-demo-an-silvester-in-hamburg-gestartet,genz-324.html",
-        "publishedAt": "2026-12-31T17:46:38+00:00",
-        "subtopics": [
-          "Hamburg",
-          "Protests"
-        ],
-        "sources": [
-          {
-            "name": "NDR",
-            "url": "https://www.ndr.de/nachrichten/hamburg/gen-z-regelt-demo-an-silvester-in-hamburg-gestartet,genz-324.html",
-            "publishedAt": "2026-12-31T17:46:38+00:00",
-            "tier": 1
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 5.071,
-        "firstSeen": "2026-12-31T23:06:10.074449+00:00"
       },
       {
         "id": "5257ad9be648",
@@ -1516,8 +1545,37 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 4.937,
+        "score": 4.836,
         "firstSeen": "2026-12-29T14:28:47.832642+00:00"
+      },
+      {
+        "id": "117ed968f941",
+        "category": "news",
+        "lang": "de",
+        "title": "\"Gen Z regelt\"-Demo an Silvester in Hamburg zu Ende gegangen",
+        "summary": "Ein Bündnis aus verschiedenen linken Gruppen hatte zum Protest aufgerufen. Die Demo verlief weitestgehend friedlich.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.ndr.de/nachrichten/hamburg/gen-z-regelt-demo-an-silvester-in-hamburg-gestartet,genz-324.html",
+        "publishedAt": "2026-12-31T17:46:38+00:00",
+        "subtopics": [
+          "Hamburg",
+          "Protests"
+        ],
+        "sources": [
+          {
+            "name": "NDR",
+            "url": "https://www.ndr.de/nachrichten/hamburg/gen-z-regelt-demo-an-silvester-in-hamburg-gestartet,genz-324.html",
+            "publishedAt": "2026-12-31T17:46:38+00:00",
+            "tier": 1
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": false,
+        "score": 4.835,
+        "firstSeen": "2026-12-31T23:06:10.074449+00:00"
       },
       {
         "id": "5d38580bd925",
@@ -1545,7 +1603,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 4.872,
+        "score": 4.658,
         "firstSeen": "2026-12-31T13:50:42.042906+00:00"
       },
       {
@@ -1580,113 +1638,8 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 4.634,
+        "score": 4.565,
         "firstSeen": "2026-12-28T15:29:11.389034+00:00"
-      },
-      {
-        "id": "870470d6f863",
-        "category": "news",
-        "lang": "de",
-        "title": "Debatte über Facharzttermine: Krankenkassen gegen \"Strafgebühren\"",
-        "summary": "Wer einen Termin beim Facharzt möchte, soll erst eine Überweisung vom Hausarzt brauchen. Ohne Überweisung könnte laut Ärztevertretern eine Gebühr fällig werden.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.tagesschau.de/inland/innenpolitik/strafgebuehren-facharzttermine-krankenkassen-100.html",
-        "publishedAt": "2026-12-30T07:05:29+00:00",
-        "subtopics": [
-          "Germany",
-          "Healthcare"
-        ],
-        "sources": [
-          {
-            "name": "Tagesschau",
-            "url": "https://www.tagesschau.de/inland/innenpolitik/strafgebuehren-facharzttermine-krankenkassen-100.html",
-            "publishedAt": "2026-12-30T07:05:29+00:00",
-            "tier": 1
-          },
-          {
-            "name": "Tagesschau",
-            "url": "https://www.tagesschau.de/inland/innenpolitik/strafgebuehren-facharzttermine-krankenkassen-100.html",
-            "publishedAt": "2026-12-30T07:05:29+00:00",
-            "tier": 1
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 4.596,
-        "firstSeen": "2026-12-30T13:36:56.943896+00:00"
-      },
-      {
-        "id": "fd8fc08c789a",
-        "category": "news",
-        "lang": "de",
-        "title": "Krankenkassen halten Garantie für Facharzttermine für unzureichend",
-        "summary": "Gesundheitsminister Linnemann will, dass Kassenpatienten schneller an Facharzttermine kommen - in dringenden Fällen innerhalb von sieben Werktagen. Dem Spitzenverband der gesetzlichen Krankenkassen reicht das nicht: Er macht neue Vorschläge.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.tagesschau.de/inland/innenpolitik/facharzt-termin-debatte-100.html",
-        "publishedAt": "2026-12-27T09:13:39+00:00",
-        "subtopics": [
-          "Germany",
-          "Law & Policy"
-        ],
-        "sources": [
-          {
-            "name": "Tagesschau",
-            "url": "https://www.tagesschau.de/inland/innenpolitik/facharzt-termin-debatte-100.html",
-            "publishedAt": "2026-12-27T09:13:39+00:00",
-            "tier": 1
-          },
-          {
-            "name": "Tagesschau",
-            "url": "https://www.tagesschau.de/inland/innenpolitik/facharzt-termin-debatte-100.html",
-            "publishedAt": "2026-12-27T09:13:39+00:00",
-            "tier": 1
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 4.458,
-        "firstSeen": "2026-12-27T12:36:28.777975+00:00"
-      },
-      {
-        "id": "1f89f990bc24",
-        "category": "news",
-        "lang": "de",
-        "title": "Diese Änderungen kommen 2027 auf Versicherte zu",
-        "summary": "Von Medikamenten bis zum Klinikaufenthalt: Wie viel müssen gesetzlich Krankenversicherte im neuen Jahr draufzahlen? Eine Übersicht über die wichtigsten Änderungen.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.tagesschau.de/inland/innenpolitik/gesundheit-was-aendert-sich-2027-100.html",
-        "publishedAt": "2026-12-26T16:33:47+00:00",
-        "subtopics": [
-          "Germany",
-          "Law & Policy"
-        ],
-        "sources": [
-          {
-            "name": "Tagesschau",
-            "url": "https://www.tagesschau.de/inland/innenpolitik/gesundheit-was-aendert-sich-2027-100.html",
-            "publishedAt": "2026-12-26T16:33:47+00:00",
-            "tier": 1
-          },
-          {
-            "name": "Tagesschau",
-            "url": "https://www.tagesschau.de/inland/innenpolitik/gesundheit-was-aendert-sich-2027-100.html",
-            "publishedAt": "2026-12-26T16:33:47+00:00",
-            "tier": 1
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 4.358,
-        "firstSeen": "2026-12-26T21:20:54.226935+00:00"
       }
     ],
     "medical": [
@@ -1717,7 +1670,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 9.166,
+        "score": 9.148,
         "firstSeen": "2026-12-17T13:55:53.308155+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": true
@@ -1748,7 +1701,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 7.425,
+        "score": 7.361,
         "firstSeen": "2026-10-22T12:43:18.265463+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": false
@@ -1780,7 +1733,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 7.425,
+        "score": 7.361,
         "firstSeen": "2026-12-28T15:29:11.389034+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": false
@@ -1811,7 +1764,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.644,
+        "score": 6.571,
         "firstSeen": "2026-12-29T14:28:47.832642+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": false
@@ -1843,39 +1796,8 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.45,
+        "score": 6.422,
         "firstSeen": "2026-12-21T23:59:47.708301+00:00",
-        "evidence": "peer_reviewed",
-        "matridermRelevant": false
-      },
-      {
-        "id": "5f6d60f191f6",
-        "category": "medical",
-        "lang": "en",
-        "title": "Study to Evaluate a New Cartilage Regeneration Platform for Knee Cartilage Repair",
-        "summary": "The goal of this clinical trial is to learn if a new treatment works to help regrow knee cartilage in people with knee cartilage damage. The main questions it aims to answer are: Does the treatment help the knee work better and lower pain more than the…",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://clinicaltrials.gov/study/NCT07639424",
-        "publishedAt": "2026-12-28T00:00:00+00:00",
-        "subtopics": [
-          "Diagnostics & imaging",
-          "Clinical study"
-        ],
-        "sources": [
-          {
-            "name": "ClinicalTrials.gov",
-            "url": "https://clinicaltrials.gov/study/NCT07639424",
-            "publishedAt": "2026-12-28T00:00:00+00:00",
-            "tier": 2
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 6.125,
-        "firstSeen": "2026-12-28T15:29:11.389034+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": false
       },
@@ -1906,8 +1828,39 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 6.114,
+        "score": 6.098,
         "firstSeen": "2026-12-16T16:39:13.939621+00:00",
+        "evidence": "peer_reviewed",
+        "matridermRelevant": false
+      },
+      {
+        "id": "5f6d60f191f6",
+        "category": "medical",
+        "lang": "en",
+        "title": "Study to Evaluate a New Cartilage Regeneration Platform for Knee Cartilage Repair",
+        "summary": "The goal of this clinical trial is to learn if a new treatment works to help regrow knee cartilage in people with knee cartilage damage. The main questions it aims to answer are: Does the treatment help the knee work better and lower pain more than the…",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://clinicaltrials.gov/study/NCT07639424",
+        "publishedAt": "2026-12-28T00:00:00+00:00",
+        "subtopics": [
+          "Diagnostics & imaging",
+          "Clinical study"
+        ],
+        "sources": [
+          {
+            "name": "ClinicalTrials.gov",
+            "url": "https://clinicaltrials.gov/study/NCT07639424",
+            "publishedAt": "2026-12-28T00:00:00+00:00",
+            "tier": 2
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": false,
+        "score": 6.061,
+        "firstSeen": "2026-12-28T15:29:11.389034+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": false
       },
@@ -1936,7 +1889,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.545,
+        "score": 5.513,
         "firstSeen": "2026-12-22T13:25:17.026792+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": false
@@ -1966,7 +1919,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.45,
+        "score": 5.422,
         "firstSeen": "2026-12-21T23:59:47.708301+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": false
@@ -1997,67 +1950,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.225,
-        "firstSeen": "2026-12-28T15:29:11.389034+00:00",
-        "evidence": "peer_reviewed",
-        "matridermRelevant": false
-      },
-      {
-        "id": "9f20524326b7",
-        "category": "medical",
-        "lang": "en",
-        "title": "Ultrahypofractionation and Normal Tissue Toxicity",
-        "summary": "This research is being done to see if proton beam radiation therapy (PBT) results in fewer changes to a participant's heart measured with MRI-imaging than conventional or \"photon\" radiation therapy (XRT) for participants with non-metastatic left sided breast…",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://clinicaltrials.gov/study/NCT05912231",
-        "publishedAt": "2026-12-28T00:00:00+00:00",
-        "subtopics": [
-          "Diagnostics & imaging"
-        ],
-        "sources": [
-          {
-            "name": "ClinicalTrials.gov",
-            "url": "https://clinicaltrials.gov/study/NCT05912231",
-            "publishedAt": "2026-12-28T00:00:00+00:00",
-            "tier": 2
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 5.125,
-        "firstSeen": "2026-12-28T15:29:11.389034+00:00",
-        "evidence": "peer_reviewed",
-        "matridermRelevant": false
-      },
-      {
-        "id": "e3220bbc474f",
-        "category": "medical",
-        "lang": "en",
-        "title": "Preventing Brain Injury in Extremely Preterm Infants",
-        "summary": "Babies born extremely early, between 23 weeks 0 days and 28 weeks 6 days of pregnancy, face many medical challenges because the organs are still developing. One of the most serious risks is brain injury, which may affect later development.",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://clinicaltrials.gov/study/NCT08009573",
-        "publishedAt": "2026-12-28T00:00:00+00:00",
-        "subtopics": [
-          "Diagnostics & imaging"
-        ],
-        "sources": [
-          {
-            "name": "ClinicalTrials.gov",
-            "url": "https://clinicaltrials.gov/study/NCT08009573",
-            "publishedAt": "2026-12-28T00:00:00+00:00",
-            "tier": 2
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 5.125,
+        "score": 5.161,
         "firstSeen": "2026-12-28T15:29:11.389034+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": false
@@ -2087,8 +1980,68 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.114,
+        "score": 5.098,
         "firstSeen": "2026-12-16T16:39:13.939621+00:00",
+        "evidence": "peer_reviewed",
+        "matridermRelevant": false
+      },
+      {
+        "id": "9f20524326b7",
+        "category": "medical",
+        "lang": "en",
+        "title": "Ultrahypofractionation and Normal Tissue Toxicity",
+        "summary": "This research is being done to see if proton beam radiation therapy (PBT) results in fewer changes to a participant's heart measured with MRI-imaging than conventional or \"photon\" radiation therapy (XRT) for participants with non-metastatic left sided breast…",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://clinicaltrials.gov/study/NCT05912231",
+        "publishedAt": "2026-12-28T00:00:00+00:00",
+        "subtopics": [
+          "Diagnostics & imaging"
+        ],
+        "sources": [
+          {
+            "name": "ClinicalTrials.gov",
+            "url": "https://clinicaltrials.gov/study/NCT05912231",
+            "publishedAt": "2026-12-28T00:00:00+00:00",
+            "tier": 2
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": false,
+        "score": 5.061,
+        "firstSeen": "2026-12-28T15:29:11.389034+00:00",
+        "evidence": "peer_reviewed",
+        "matridermRelevant": false
+      },
+      {
+        "id": "e3220bbc474f",
+        "category": "medical",
+        "lang": "en",
+        "title": "Preventing Brain Injury in Extremely Preterm Infants",
+        "summary": "Babies born extremely early, between 23 weeks 0 days and 28 weeks 6 days of pregnancy, face many medical challenges because the organs are still developing. One of the most serious risks is brain injury, which may affect later development.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://clinicaltrials.gov/study/NCT08009573",
+        "publishedAt": "2026-12-28T00:00:00+00:00",
+        "subtopics": [
+          "Diagnostics & imaging"
+        ],
+        "sources": [
+          {
+            "name": "ClinicalTrials.gov",
+            "url": "https://clinicaltrials.gov/study/NCT08009573",
+            "publishedAt": "2026-12-28T00:00:00+00:00",
+            "tier": 2
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": false,
+        "score": 5.061,
+        "firstSeen": "2026-12-28T15:29:11.389034+00:00",
         "evidence": "peer_reviewed",
         "matridermRelevant": false
       },
@@ -2118,7 +2071,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.328,
+        "score": 3.289,
         "firstSeen": "2026-12-23T22:31:29.454142+00:00",
         "evidence": "trade_press",
         "matridermRelevant": false
@@ -2148,7 +2101,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.068,
+        "score": 3.047,
         "firstSeen": "2026-12-18T21:32:42.032628+00:00",
         "evidence": "trade_press",
         "matridermRelevant": false
@@ -2178,7 +2131,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 1.779,
+        "score": 1.757,
         "firstSeen": "2026-12-18T21:32:42.032628+00:00",
         "evidence": "trade_press",
         "matridermRelevant": false
@@ -2216,7 +2169,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 1.422,
+        "score": 1.383,
         "firstSeen": "2026-12-23T22:31:29.454142+00:00",
         "evidence": "trade_press",
         "matridermRelevant": false
@@ -2248,7 +2201,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.715,
+        "score": 5.485,
         "firstSeen": "2026-12-31T23:06:10.074449+00:00",
         "kind": "video",
         "video": {
@@ -2284,7 +2237,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 5.08,
+        "score": 4.919,
         "firstSeen": "2026-12-30T23:14:13.567351+00:00",
         "kind": "video",
         "video": {
@@ -2321,72 +2274,43 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 4.866,
+        "score": 4.609,
         "firstSeen": "2026-12-31T23:57:42.479971+00:00",
         "kind": "article"
       },
       {
-        "id": "4a05a257f6c3",
+        "id": "76ea8a45de6c",
         "category": "growth",
         "lang": "en",
-        "title": "Quoting Helen Toner",
-        "summary": "If Google's model weights were not stolen, they should make that crystal clear immediately. The current announcement makes it sound like the weights might indeed have been taken, which would be the first known case of this happening to a leading AI company.",
+        "title": "This year, make sure friendship gets a spot on your calendar #TEDTalks",
+        "summary": "Who could you call at 2am when everything’s gone wrong? Friendship expert Sheridan Voysey believes we’re in a friendship recession, with many of us forgetting how to foster meaningful relationships.",
         "needsSummary": true,
         "readMore": null,
-        "url": "https://simonwillison.net/2026/Dec/30/helen-toner/",
-        "publishedAt": "2026-12-30T12:44:22+00:00",
+        "url": "https://www.youtube.com/shorts/UoHp3hhbXFg",
+        "publishedAt": "2027-01-01T18:00:39+00:00",
         "subtopics": [
-          "AI & smart tools"
-        ],
-        "sources": [
-          {
-            "name": "Simon Willison",
-            "url": "https://simonwillison.net/2026/Dec/30/helen-toner/",
-            "publishedAt": "2026-12-30T12:44:22+00:00",
-            "tier": 3
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 3.909,
-        "firstSeen": "2026-12-30T13:36:56.943896+00:00",
-        "kind": "article"
-      },
-      {
-        "id": "241d4292aa62",
-        "category": "growth",
-        "lang": "en",
-        "title": "If you want to work in the AI space, learn more about language models #TEDTalks",
-        "summary": "If you want to work in the AI space, Genta Winata recommends learning more about language models. He shares some of his journey becoming the Director of Applied Research at Capital One — and what it’s like to be at the intersection of innovation and…",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.youtube.com/shorts/TGdBCAXS3tw",
-        "publishedAt": "2026-12-25T18:00:23+00:00",
-        "subtopics": [
-          "AI & smart tools"
+          "Relationships"
         ],
         "sources": [
           {
             "name": "TED",
-            "url": "https://www.youtube.com/shorts/TGdBCAXS3tw",
-            "publishedAt": "2026-12-25T18:00:23+00:00",
+            "url": "https://www.youtube.com/shorts/UoHp3hhbXFg",
+            "publishedAt": "2027-01-01T18:00:39+00:00",
             "tier": 2
           }
         ],
         "developing": false,
         "latestUpdate": null,
         "earlier": [],
-        "isNew": false,
-        "score": 3.856,
-        "firstSeen": "2026-12-25T22:26:29.835446+00:00",
+        "isNew": true,
+        "score": 3.895,
+        "firstSeen": "2027-01-01T23:13:53.411422+00:00",
         "kind": "video",
         "video": {
-          "id": "TGdBCAXS3tw",
-          "thumbUrl": "https://i1.ytimg.com/vi/TGdBCAXS3tw/hqdefault.jpg",
+          "id": "UoHp3hhbXFg",
+          "thumbUrl": "https://i2.ytimg.com/vi/UoHp3hhbXFg/hqdefault.jpg",
           "duration": null,
-          "watchUrl": "https://www.youtube.com/watch?v=TGdBCAXS3tw",
+          "watchUrl": "https://www.youtube.com/watch?v=UoHp3hhbXFg",
           "channel": "TED"
         }
       },
@@ -2416,7 +2340,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.83,
+        "score": 3.823,
         "firstSeen": "2026-12-29T23:01:35.443492+00:00",
         "kind": "video",
         "video": {
@@ -2453,7 +2377,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.806,
+        "score": 3.799,
         "firstSeen": "2026-12-28T17:26:39.443213+00:00",
         "kind": "video",
         "video": {
@@ -2463,6 +2387,35 @@
           "watchUrl": "https://www.youtube.com/watch?v=bOYrhStFEAA",
           "channel": "TED"
         }
+      },
+      {
+        "id": "4a05a257f6c3",
+        "category": "growth",
+        "lang": "en",
+        "title": "Quoting Helen Toner",
+        "summary": "If Google's model weights were not stolen, they should make that crystal clear immediately. The current announcement makes it sound like the weights might indeed have been taken, which would be the first known case of this happening to a leading AI company.",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://simonwillison.net/2026/Dec/30/helen-toner/",
+        "publishedAt": "2026-12-30T12:44:22+00:00",
+        "subtopics": [
+          "AI & smart tools"
+        ],
+        "sources": [
+          {
+            "name": "Simon Willison",
+            "url": "https://simonwillison.net/2026/Dec/30/helen-toner/",
+            "publishedAt": "2026-12-30T12:44:22+00:00",
+            "tier": 3
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": false,
+        "score": 3.756,
+        "firstSeen": "2026-12-30T13:36:56.943896+00:00",
+        "kind": "article"
       },
       {
         "id": "8094adc9626e",
@@ -2490,7 +2443,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.723,
+        "score": 3.716,
         "firstSeen": "2026-12-24T22:27:35.464851+00:00",
         "kind": "video",
         "video": {
@@ -2526,7 +2479,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.692,
+        "score": 3.562,
         "firstSeen": "2026-12-30T13:36:56.943896+00:00",
         "kind": "article"
       },
@@ -2555,9 +2508,47 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.689,
+        "score": 3.56,
         "firstSeen": "2026-12-30T13:36:56.943896+00:00",
         "kind": "article"
+      },
+      {
+        "id": "0462e2402005",
+        "category": "growth",
+        "lang": "en",
+        "title": "3 Founder Journeys From Taipei To Silicon Valley",
+        "summary": "At Startup School Taipei, YC General Partner Jon Xu sat down with Adeel and Al Yang and Jeff Chang to talk about the three founder's paths that led them to go through Y Combinator and create successful businesses. Chapters: 00:00 — Three YC Founders With…",
+        "needsSummary": true,
+        "readMore": null,
+        "url": "https://www.youtube.com/watch?v=I0FtrWmzwQg",
+        "publishedAt": "2026-12-29T15:00:08+00:00",
+        "subtopics": [
+          "Communication",
+          "Entrepreneurship",
+          "Relationships"
+        ],
+        "sources": [
+          {
+            "name": "Y Combinator",
+            "url": "https://www.youtube.com/watch?v=I0FtrWmzwQg",
+            "publishedAt": "2026-12-29T15:00:08+00:00",
+            "tier": 3
+          }
+        ],
+        "developing": false,
+        "latestUpdate": null,
+        "earlier": [],
+        "isNew": false,
+        "score": 3.52,
+        "firstSeen": "2026-12-29T15:34:04.423610+00:00",
+        "kind": "video",
+        "video": {
+          "id": "I0FtrWmzwQg",
+          "thumbUrl": "https://i2.ytimg.com/vi/I0FtrWmzwQg/hqdefault.jpg",
+          "duration": null,
+          "watchUrl": "https://www.youtube.com/watch?v=I0FtrWmzwQg",
+          "channel": "Y Combinator"
+        }
       },
       {
         "id": "b34e890b7dde",
@@ -2592,47 +2583,9 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.605,
+        "score": 3.485,
         "firstSeen": "2026-12-21T14:07:16.834929+00:00",
         "kind": "article"
-      },
-      {
-        "id": "0462e2402005",
-        "category": "growth",
-        "lang": "en",
-        "title": "3 Founder Journeys From Taipei To Silicon Valley",
-        "summary": "At Startup School Taipei, YC General Partner Jon Xu sat down with Adeel and Al Yang and Jeff Chang to talk about the three founder's paths that led them to go through Y Combinator and create successful businesses. Chapters: 00:00 — Three YC Founders With…",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://www.youtube.com/watch?v=I0FtrWmzwQg",
-        "publishedAt": "2026-12-29T15:00:08+00:00",
-        "subtopics": [
-          "Communication",
-          "Entrepreneurship",
-          "Relationships"
-        ],
-        "sources": [
-          {
-            "name": "Y Combinator",
-            "url": "https://www.youtube.com/watch?v=I0FtrWmzwQg",
-            "publishedAt": "2026-12-29T15:00:08+00:00",
-            "tier": 3
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 3.528,
-        "firstSeen": "2026-12-29T15:34:04.423610+00:00",
-        "kind": "video",
-        "video": {
-          "id": "I0FtrWmzwQg",
-          "thumbUrl": "https://i2.ytimg.com/vi/I0FtrWmzwQg/hqdefault.jpg",
-          "duration": null,
-          "watchUrl": "https://www.youtube.com/watch?v=I0FtrWmzwQg",
-          "channel": "Y Combinator"
-        }
       },
       {
         "id": "d6771b8e845b",
@@ -2661,7 +2614,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.486,
+        "score": 3.379,
         "firstSeen": "2026-12-29T14:28:47.832642+00:00",
         "kind": "article"
       },
@@ -2690,7 +2643,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.266,
+        "score": 3.261,
         "firstSeen": "2026-12-16T01:51:45.315679+00:00",
         "kind": "video",
         "video": {
@@ -2726,7 +2679,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.117,
+        "score": 3.114,
         "firstSeen": "2026-12-05T00:35:25.315067+00:00",
         "kind": "video",
         "video": {
@@ -2762,7 +2715,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 3.113,
+        "score": 3.11,
         "firstSeen": "2026-12-05T00:35:25.315067+00:00",
         "kind": "video",
         "video": {
@@ -2799,7 +2752,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 2.977,
+        "score": 2.925,
         "firstSeen": "2026-12-27T12:36:28.777975+00:00",
         "kind": "article"
       },
@@ -2828,7 +2781,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 2.964,
+        "score": 2.914,
         "firstSeen": "2026-12-27T12:36:28.777975+00:00",
         "kind": "article"
       },
@@ -2857,7 +2810,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 2.802,
+        "score": 2.769,
         "firstSeen": "2026-12-26T12:21:42.834776+00:00",
         "kind": "article"
       },
@@ -2886,37 +2839,8 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 2.771,
+        "score": 2.763,
         "firstSeen": "2026-12-31T13:50:42.042906+00:00",
-        "kind": "article"
-      },
-      {
-        "id": "e0030dd62824",
-        "category": "growth",
-        "lang": "en",
-        "title": "Pelican brass band Christmas carols",
-        "summary": "For Christmas Day, I had Claude (Opus 5.6) create this animated scene of a pelican brass band performing classic Christmas carols to an audience of lollipopping harbor seals. Don't miss the diva pelican hidden in the gift box at the back of the scene!",
-        "needsSummary": true,
-        "readMore": null,
-        "url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
-        "publishedAt": "2026-12-25T15:45:33+00:00",
-        "subtopics": [
-          "AI & smart tools"
-        ],
-        "sources": [
-          {
-            "name": "Simon Willison",
-            "url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
-            "publishedAt": "2026-12-25T15:45:33+00:00",
-            "tier": 3
-          }
-        ],
-        "developing": false,
-        "latestUpdate": null,
-        "earlier": [],
-        "isNew": false,
-        "score": 2.747,
-        "firstSeen": "2026-12-25T22:26:29.835446+00:00",
         "kind": "article"
       },
       {
@@ -2946,7 +2870,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 2.58,
+        "score": 2.574,
         "firstSeen": "2026-12-22T14:45:07.189205+00:00",
         "kind": "article"
       },
@@ -2975,7 +2899,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 2.49,
+        "score": 2.485,
         "firstSeen": "2026-12-17T12:17:29.022106+00:00",
         "kind": "article"
       },
@@ -3006,7 +2930,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 2.361,
+        "score": 2.357,
         "firstSeen": "2026-12-08T17:36:12.946601+00:00",
         "kind": "article"
       },
@@ -3036,7 +2960,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 2.277,
+        "score": 2.274,
         "firstSeen": "2026-12-02T01:05:02.818586+00:00",
         "kind": "article"
       },
@@ -3066,7 +2990,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 2.212,
+        "score": 2.209,
         "firstSeen": "2026-11-24T16:54:51.322543+00:00",
         "kind": "article"
       },
@@ -3095,7 +3019,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 2.171,
+        "score": 2.169,
         "firstSeen": "2026-11-19T15:10:34.976582+00:00",
         "kind": "article"
       },
@@ -3126,7 +3050,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 2.157,
+        "score": 2.155,
         "firstSeen": "2026-11-17T15:26:37.631808+00:00",
         "kind": "article"
       },
@@ -3157,7 +3081,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 2.112,
+        "score": 2.11,
         "firstSeen": "2026-11-10T14:14:38.715347+00:00",
         "kind": "article"
       },
@@ -3187,7 +3111,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 2.084,
+        "score": 2.082,
         "firstSeen": "2026-11-05T13:55:33.610822+00:00",
         "kind": "article"
       },
@@ -3217,7 +3141,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 2.074,
+        "score": 2.073,
         "firstSeen": "2026-11-03T14:48:50.268381+00:00",
         "kind": "article"
       },
@@ -3247,7 +3171,7 @@
         "latestUpdate": null,
         "earlier": [],
         "isNew": false,
-        "score": 2.043,
+        "score": 2.042,
         "firstSeen": "2026-10-27T12:55:00.387721+00:00",
         "kind": "article"
       },
@@ -3421,7 +3345,7 @@
       "id": "behavioral-scientist",
       "ok": false,
       "items": 0,
-      "error": "HTTPError: HTTP Error 403: Forbidden"
+      "error": "HTTPError: HTTP Error 415: Unsupported Media Type"
     },
     {
       "id": "onefutureuseful",
@@ -3461,9 +3385,9 @@
     }
   ],
   "filteredOut": {
-    "football": 61,
-    "news": 59,
+    "football": 60,
+    "news": 57,
     "medical": 10,
-    "growth": 47
+    "growth": 48
   }
 }
